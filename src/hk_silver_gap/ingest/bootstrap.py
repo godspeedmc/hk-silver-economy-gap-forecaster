@@ -16,7 +16,13 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from hk_silver_gap.config import RAW_DIR, REFERENCE_DIR, TopologyConfig, ensure_directories, load_config
+from hk_silver_gap.config import (
+    RAW_DIR,
+    REFERENCE_DIR,
+    TopologyConfig,
+    ensure_directories,
+    load_config,
+)
 
 # Authentic Hong Kong TPU neighborhood blueprints per district (code, name, dlat, dlon, pop_weight, elderly_bias, income_bias)
 TPU_CATALOG: dict[str, list[tuple[str, str, float, float, float, float, float]]] = {
