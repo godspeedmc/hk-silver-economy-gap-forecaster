@@ -459,7 +459,7 @@ def _build_tpu_data(
         eld_w = [e[4] * e[5] for e in entries]
         eld_w_sum = sum(eld_w)
 
-        for (tpu_code, tpu_name, dlat, dlon, pop_w, eld_bias, inc_bias), ew in zip(entries, eld_w, strict=True):
+        for (tpu_code, tpu_name, dlat, dlon, pop_w, _eld_bias, inc_bias), ew in zip(entries, eld_w, strict=True):
             lat = round(d.lat + dlat, 5)
             lon = round(d.lon + dlon, 5)
             pop_2026 = int(round(float(d26["pop_total"]) * (pop_w / w_sum)))
