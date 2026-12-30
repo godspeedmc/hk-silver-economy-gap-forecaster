@@ -1,0 +1,428 @@
+# =============================================================================
+# Hong Kong 18-District Healthcare & Silver Economy Topology Configuration
+# Anchored to C&SD District Population Projections (65+ / 85+), HA 7 Clusters,
+# HA GOPC (74 clinics), DH Elderly Health Centres (18 centres), and SWD RCHEs.
+# =============================================================================
+
+forecast_horizon:
+  base_year: 2026
+  end_year: 2031
+  historical_years: [2024, 2025]
+
+# Utilization benchmarks (annual primary-care visits per capita; RCHE bed incidence per 1,000)
+demand_benchmarks:
+  gopc_visits_per_capita:
+    under_65: 0.42
+    age_65_74: 3.10
+    age_75_84: 4.85
+    age_85_plus: 6.40
+  # Public sector share of primary care consultations (HA GOPC + DH EHC target share)
+  public_primary_care_share: 0.34
+  # RCHE residential care demand rate per 1,000 population in age cohort
+  rche_beds_per_1000:
+    age_65_74: 11.5
+    age_75_84: 48.0
+    age_85_plus: 185.0
+  # Private outpatient clinic economic assumptions (HKD) for site-selection sizing
+  private_clinic_economics:
+    gp_visit_fee_hkd: 480
+    chronic_followup_fee_hkd: 680
+    ehv_annual_voucher_hkd: 2000
+    target_clinic_annual_capacity_visits: 28000
+    private_capture_rate_of_unmet_demand: 0.38
+
+scenarios:
+  baseline:
+    label: "Baseline C&SD Projection"
+    description: "Official C&SD-calibrated 65+ and 85+ district cohort aging trajectory with current funded HA GOPC quotas and SWD RCHE licensed capacity."
+    pop_65_growth_multiplier: 1.00
+    pop_85_growth_multiplier: 1.00
+    acuity_85_visit_multiplier: 1.00
+    acuity_85_bed_multiplier: 1.00
+    gopc_quota_annual_growth: 0.005
+    rche_bed_annual_growth: 0.006
+    private_diversion_relief: 0.00
+
+  high_acuity_85_surge:
+    label: "High-Acuity 85+ Surge"
+    description: "Accelerated longevity & multimorbidity scenario: +18% primary care visit intensity and +22% RCHE dependency among 85+ super-aged residents with flat public staffing."
+    pop_65_growth_multiplier: 1.04
+    pop_85_growth_multiplier: 1.12
+    acuity_85_visit_multiplier: 1.18
+    acuity_85_bed_multiplier: 1.22
+    gopc_quota_annual_growth: 0.000
+    rche_bed_annual_growth: 0.002
+    private_diversion_relief: 0.00
+
+  policy_private_expansion:
+    label: "Policy + Private Clinic Expansion"
+    description: "Phased HA GOPC quota lift (+2.2% YoY), SWD contract RCHE pipeline (+2.0% YoY), and PPP / private medical group clinic expansion capturing 12% of excess demand in underserved TPUs."
+    pop_65_growth_multiplier: 1.00
+    pop_85_growth_multiplier: 1.00
+    acuity_85_visit_multiplier: 0.96
+    acuity_85_bed_multiplier: 0.95
+    gopc_quota_annual_growth: 0.022
+    rche_bed_annual_growth: 0.020
+    private_diversion_relief: 0.12
+
+# Spatial E2SFCA parameters (walking + MTR transit travel time bands in minutes)
+spatial_config:
+  walk_speed_kmh: 4.5
+  feeder_bus_speed_kmh: 16.0
+  mtr_speed_kmh: 38.0
+  mtr_boarding_penalty_min: 4.5
+  mtr_transfer_penalty_min: 4.0
+  # Stepped Gaussian travel-time impedance bands (max_minutes: weight)
+  e2sfca_bands:
+    - max_min: 15.0
+      weight: 1.00
+    - max_min: 30.0
+      weight: 0.60
+    - max_min: 45.0
+      weight: 0.25
+  kmeans_clusters: 4
+  random_state: 42
+
+# 18 Hong Kong Districts anchored to C&SD mid-2024/2026 demographic structure
+districts:
+  - code: CW
+    name: "Central and Western"
+    name_zh: "中西區"
+    region: "Hong Kong Island"
+    ha_cluster: "HKWC"
+    lat: 22.2820
+    lon: 114.1588
+    area_km2: 12.55
+    pop_2024: 236800
+    share_65_2024: 0.228
+    share_85_2024: 0.036
+    cagr_total: -0.002
+    cagr_65_plus: 0.034
+    cagr_85_plus: 0.056
+    gopc_count: 3
+    ehc_count: 1
+    rche_beds_2024: 2650
+    median_household_income_hkd: 42500
+
+  - code: WC
+    name: "Wan Chai"
+    name_zh: "灣仔區"
+    region: "Hong Kong Island"
+    ha_cluster: "HKEC"
+    lat: 22.2783
+    lon: 114.1747
+    area_km2: 10.51
+    pop_2024: 167200
+    share_65_2024: 0.241
+    share_85_2024: 0.041
+    cagr_total: -0.003
+    cagr_65_plus: 0.033
+    cagr_85_plus: 0.058
+    gopc_count: 2
+    ehc_count: 1
+    rche_beds_2024: 1920
+    median_household_income_hkd: 41800
+
+  - code: EST
+    name: "Eastern"
+    name_zh: "東區"
+    region: "Hong Kong Island"
+    ha_cluster: "HKEC"
+    lat: 22.2841
+    lon: 114.2241
+    area_km2: 18.13
+    pop_2024: 525400
+    share_65_2024: 0.264
+    share_85_2024: 0.043
+    cagr_total: -0.004
+    cagr_65_plus: 0.039
+    cagr_85_plus: 0.064
+    gopc_count: 5
+    ehc_count: 1
+    rche_beds_2024: 5480
+    median_household_income_hkd: 34200
+
+  - code: SOU
+    name: "Southern"
+    name_zh: "南區"
+    region: "Hong Kong Island"
+    ha_cluster: "HKWC"
+    lat: 22.2473
+    lon: 114.1588
+    area_km2: 38.84
+    pop_2024: 263500
+    share_65_2024: 0.249
+    share_85_2024: 0.039
+    cagr_total: -0.002
+    cagr_65_plus: 0.037
+    cagr_85_plus: 0.061
+    gopc_count: 3
+    ehc_count: 1
+    rche_beds_2024: 3420
+    median_household_income_hkd: 35600
+
+  - code: YTM
+    name: "Yau Tsim Mong"
+    name_zh: "油尖旺區"
+    region: "Kowloon"
+    ha_cluster: "KCC"
+    lat: 22.3117
+    lon: 114.1707
+    area_km2: 6.99
+    pop_2024: 306400
+    share_65_2024: 0.219
+    share_85_2024: 0.035
+    cagr_total: 0.001
+    cagr_65_plus: 0.036
+    cagr_85_plus: 0.055
+    gopc_count: 3
+    ehc_count: 1
+    rche_beds_2024: 3890
+    median_household_income_hkd: 29500
+
+  - code: SSP
+    name: "Sham Shui Po"
+    name_zh: "深水埗區"
+    region: "Kowloon"
+    ha_cluster: "KWC"
+    lat: 22.3307
+    lon: 114.1622
+    area_km2: 9.36
+    pop_2024: 438200
+    share_65_2024: 0.258
+    share_85_2024: 0.044
+    cagr_total: 0.003
+    cagr_65_plus: 0.044
+    cagr_85_plus: 0.067
+    gopc_count: 4
+    ehc_count: 1
+    rche_beds_2024: 5820
+    median_household_income_hkd: 24200
+
+  - code: KC
+    name: "Kowloon City"
+    name_zh: "九龍城區"
+    region: "Kowloon"
+    ha_cluster: "KCC"
+    lat: 22.3282
+    lon: 114.1915
+    area_km2: 10.02
+    pop_2024: 416800
+    share_65_2024: 0.236
+    share_85_2024: 0.039
+    cagr_total: 0.004
+    cagr_65_plus: 0.038
+    cagr_85_plus: 0.060
+    gopc_count: 4
+    ehc_count: 1
+    rche_beds_2024: 5150
+    median_household_income_hkd: 31800
+
+  - code: WTS
+    name: "Wong Tai Sin"
+    name_zh: "黃大仙區"
+    region: "Kowloon"
+    ha_cluster: "KCC"
+    lat: 22.3420
+    lon: 114.1930
+    area_km2: 9.30
+    pop_2024: 404600
+    share_65_2024: 0.289
+    share_85_2024: 0.051
+    cagr_total: -0.003
+    cagr_65_plus: 0.045
+    cagr_85_plus: 0.072
+    gopc_count: 4
+    ehc_count: 1
+    rche_beds_2024: 4180
+    median_household_income_hkd: 25600
+
+  - code: KT
+    name: "Kwun Tong"
+    name_zh: "觀塘區"
+    region: "Kowloon"
+    ha_cluster: "KEC"
+    lat: 22.3133
+    lon: 114.2258
+    area_km2: 11.27
+    pop_2024: 672800
+    share_65_2024: 0.274
+    share_85_2024: 0.047
+    cagr_total: 0.002
+    cagr_65_plus: 0.046
+    cagr_85_plus: 0.070
+    gopc_count: 5
+    ehc_count: 1
+    rche_beds_2024: 6740
+    median_household_income_hkd: 24900
+
+  - code: KWT
+    name: "Kwai Tsing"
+    name_zh: "葵青區"
+    region: "New Territories"
+    ha_cluster: "KWC"
+    lat: 22.3549
+    lon: 114.1261
+    area_km2: 23.34
+    pop_2024: 491500
+    share_65_2024: 0.261
+    share_85_2024: 0.042
+    cagr_total: -0.002
+    cagr_65_plus: 0.043
+    cagr_85_plus: 0.068
+    gopc_count: 4
+    ehc_count: 1
+    rche_beds_2024: 5490
+    median_household_income_hkd: 26300
+
+  - code: TW
+    name: "Tsuen Wan"
+    name_zh: "荃灣區"
+    region: "New Territories"
+    ha_cluster: "KWC"
+    lat: 22.3713
+    lon: 114.1141
+    area_km2: 61.94
+    pop_2024: 320900
+    share_65_2024: 0.224
+    share_85_2024: 0.034
+    cagr_total: 0.003
+    cagr_65_plus: 0.041
+    cagr_85_plus: 0.063
+    gopc_count: 3
+    ehc_count: 1
+    rche_beds_2024: 3240
+    median_household_income_hkd: 34100
+
+  - code: TM
+    name: "Tuen Mun"
+    name_zh: "屯門區"
+    region: "New Territories"
+    ha_cluster: "NTWC"
+    lat: 22.3908
+    lon: 113.9725
+    area_km2: 83.02
+    pop_2024: 511200
+    share_65_2024: 0.238
+    share_85_2024: 0.035
+    cagr_total: 0.004
+    cagr_65_plus: 0.049
+    cagr_85_plus: 0.075
+    gopc_count: 4
+    ehc_count: 1
+    rche_beds_2024: 5120
+    median_household_income_hkd: 27800
+
+  - code: YL
+    name: "Yuen Long"
+    name_zh: "元朗區"
+    region: "New Territories"
+    ha_cluster: "NTWC"
+    lat: 22.4445
+    lon: 114.0222
+    area_km2: 138.46
+    pop_2024: 678400
+    share_65_2024: 0.201
+    share_85_2024: 0.028
+    cagr_total: 0.008
+    cagr_65_plus: 0.056
+    cagr_85_plus: 0.079
+    gopc_count: 5
+    ehc_count: 1
+    rche_beds_2024: 6420
+    median_household_income_hkd: 28600
+
+  - code: NOR
+    name: "North"
+    name_zh: "北區"
+    region: "New Territories"
+    ha_cluster: "NTEC"
+    lat: 22.4947
+    lon: 114.1381
+    area_km2: 136.51
+    pop_2024: 325800
+    share_65_2024: 0.221
+    share_85_2024: 0.033
+    cagr_total: 0.007
+    cagr_65_plus: 0.052
+    cagr_85_plus: 0.074
+    gopc_count: 4
+    ehc_count: 1
+    rche_beds_2024: 3480
+    median_household_income_hkd: 27100
+
+  - code: TP
+    name: "Tai Po"
+    name_zh: "大埔區"
+    region: "New Territories"
+    ha_cluster: "NTEC"
+    lat: 22.4508
+    lon: 114.1642
+    area_km2: 136.15
+    pop_2024: 317200
+    share_65_2024: 0.242
+    share_85_2024: 0.036
+    cagr_total: 0.003
+    cagr_65_plus: 0.047
+    cagr_85_plus: 0.071
+    gopc_count: 3
+    ehc_count: 1
+    rche_beds_2024: 3390
+    median_household_income_hkd: 31200
+
+  - code: ST
+    name: "Sha Tin"
+    name_zh: "沙田區"
+    region: "New Territories"
+    ha_cluster: "NTEC"
+    lat: 22.3871
+    lon: 114.1953
+    area_km2: 68.71
+    pop_2024: 695600
+    share_65_2024: 0.247
+    share_85_2024: 0.037
+    cagr_total: 0.002
+    cagr_65_plus: 0.046
+    cagr_85_plus: 0.069
+    gopc_count: 5
+    ehc_count: 1
+    rche_beds_2024: 6580
+    median_household_income_hkd: 32900
+
+  - code: SK
+    name: "Sai Kung"
+    name_zh: "西貢區"
+    region: "New Territories"
+    ha_cluster: "KEC"
+    lat: 22.3168
+    lon: 114.2642
+    area_km2: 129.65
+    pop_2024: 492400
+    share_65_2024: 0.209
+    share_85_2024: 0.029
+    cagr_total: 0.006
+    cagr_65_plus: 0.054
+    cagr_85_plus: 0.078
+    gopc_count: 4
+    ehc_count: 1
+    rche_beds_2024: 3120
+    median_household_income_hkd: 37400
+
+  - code: ISL
+    name: "Islands"
+    name_zh: "離島區"
+    region: "New Territories"
+    ha_cluster: "KWC"
+    lat: 22.2889
+    lon: 113.9438
+    area_km2: 176.97
+    pop_2024: 192400
+    share_65_2024: 0.194
+    share_85_2024: 0.026
+    cagr_total: 0.010
+    cagr_65_plus: 0.058
+    cagr_85_plus: 0.080
+    gopc_count: 6
+    ehc_count: 1
+    rche_beds_2024: 1090
+    median_household_income_hkd: 33200

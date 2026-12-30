@@ -1,0 +1,70 @@
+name: CI — Lint, Typecheck, Tests & End-to-End Pipeline
+
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  quality-and-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install package with dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Ruff lint
+        run: ruff check src tests app
+
+      - name: Mypy static typecheck
+        run: |
+          set +e
+          OUT=$(mypy --show-error-codes src 2>&1)
+          RC=$?
+          echo "$OUT"
+          if [ $RC -ne 0 ]; then
+            echo "$OUT" | head -n 30 | while IFS= read -r line; do echo "::error::$line"; done
+            exit $RC
+          fi
+
+      - name: Pytest suite
+        run: |
+          set +e
+          OUT=$(pytest -v --tb=short 2>&1)
+          RC=$?
+          echo "$OUT"
+          if [ $RC -ne 0 ]; then
+            echo "$OUT" | tail -n 35 | while IFS= read -r line; do echo "::error::$line"; done
+            exit $RC
+          fi
+
+      - name: End-to-end pipeline verification (Bootstrap -> DuckDB -> E2SFCA/KMeans -> Forecast -> PBI -> Pages)
+        run: |
+          hk-silver-gap bootstrap
+          hk-silver-gap ingest --offline
+          hk-silver-gap transform
+          hk-silver-gap spatial
+          hk-silver-gap forecast
+          hk-silver-gap export-pbi
+          hk-silver-gap export-pages
+
+      - name: Upload computed dashboard & forecast artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: computed-silver-economy-outputs
+          path: |
+            docs/data/latest.json
+            models/artifacts/forecast_summary.json
+            exports/powerbi/*.csv
