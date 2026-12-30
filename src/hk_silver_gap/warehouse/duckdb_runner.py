@@ -268,6 +268,7 @@ def load_spatial_scores_into_warehouse(
     spatial_df: pd.DataFrame,
     *,
     db_path: Path | None = None,
+    raw_dir: Path | None = None,
     reference_dir: Path | None = None,
     sql_dir: Path | None = None,
 ) -> WarehouseBuildSummary:
@@ -276,7 +277,7 @@ def load_spatial_scores_into_warehouse(
     ref_dir.mkdir(parents=True, exist_ok=True)
     spatial_csv = ref_dir / "tpu_spatial_scores.csv"
     spatial_df.to_csv(spatial_csv, index=False)
-    return build_warehouse(db_path=db_path, reference_dir=ref_dir, sql_dir=sql_dir)
+    return build_warehouse(db_path=db_path, raw_dir=raw_dir, reference_dir=ref_dir, sql_dir=sql_dir)
 
 
 def query_dataframe(sql: str, *, db_path: Path | None = None) -> pd.DataFrame:

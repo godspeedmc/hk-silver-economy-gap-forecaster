@@ -152,6 +152,7 @@ def run_spatial_pipeline(
         load_spatial_scores_into_warehouse(
             clustered_df,
             db_path=db_path or DB_PATH,
+            raw_dir=r_dir,
             reference_dir=ref_dir,
         )
 
