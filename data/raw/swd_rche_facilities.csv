@@ -1,0 +1,806 @@
+rche_id,home_name,district_code,operator_type,care_tier,lat,lon,licensed_beds,subsidized_beds,occupancy_rate,data_source_type
+RCHE_CW_0001,Kennedy Town & Mount Davis Subvented Elderly Home #1,CW,Subvented,care_and_attention,22.27397,114.13011,73,73,0.99,official_snapshot
+RCHE_CW_0002,Sai Ying Pun Contract Elderly Home #2,CW,Contract,high_acuity_nursing,22.28946,114.14049,75,54,0.948,official_snapshot
+RCHE_CW_0003,Sheung Wan Private NonSub Elderly Home #3,CW,Private_NonSub,aged_home,22.28466,114.157,76,0,0.855,official_snapshot
+RCHE_CW_0004,Central & Mid-Levels West Private EBPS Elderly Home #4,CW,Private_EBPS,care_and_attention,22.28371,114.15556,99,54,0.964,official_snapshot
+RCHE_CW_0005,Mid-Levels East & Peak Private NonSub Elderly Home #5,CW,Private_NonSub,aged_home,22.27631,114.16261,88,0,0.842,official_snapshot
+RCHE_CW_0006,Kennedy Town & Mount Davis Contract Elderly Home #6,CW,Contract,high_acuity_nursing,22.28496,114.12409,62,45,0.97,official_snapshot
+RCHE_CW_0007,Sai Ying Pun Private NonSub Elderly Home #7,CW,Private_NonSub,aged_home,22.28628,114.14648,85,0,0.859,official_snapshot
+RCHE_CW_0008,Sheung Wan Private NonSub Elderly Home #8,CW,Private_NonSub,aged_home,22.28892,114.14551,96,0,0.838,official_snapshot
+RCHE_CW_0009,Central & Mid-Levels West Private NonSub Elderly Home #9,CW,Private_NonSub,aged_home,22.27693,114.15984,66,0,0.856,official_snapshot
+RCHE_CW_0010,Mid-Levels East & Peak Private NonSub Elderly Home #10,CW,Private_NonSub,aged_home,22.26895,114.16393,118,0,0.81,official_snapshot
+RCHE_CW_0011,Kennedy Town & Mount Davis Subvented Elderly Home #11,CW,Subvented,care_and_attention,22.28225,114.13342,62,62,0.975,official_snapshot
+RCHE_CW_0012,Sai Ying Pun Private EBPS Elderly Home #12,CW,Private_EBPS,care_and_attention,22.28722,114.14209,125,69,0.93,official_snapshot
+RCHE_CW_0013,Sheung Wan Private EBPS Elderly Home #13,CW,Private_EBPS,care_and_attention,22.27775,114.14944,65,36,0.935,official_snapshot
+RCHE_CW_0014,Central & Mid-Levels West Subvented Elderly Home #14,CW,Subvented,care_and_attention,22.2849,114.15527,119,119,0.981,official_snapshot
+RCHE_CW_0015,Mid-Levels East & Peak Private NonSub Elderly Home #15,CW,Private_NonSub,aged_home,22.27626,114.16807,123,0,0.846,official_snapshot
+RCHE_CW_0016,Kennedy Town & Mount Davis Private NonSub Elderly Home #16,CW,Private_NonSub,aged_home,22.28208,114.12535,129,0,0.836,official_snapshot
+RCHE_CW_0017,Sai Ying Pun Subvented Elderly Home #17,CW,Subvented,care_and_attention,22.28753,114.1458,116,116,0.934,official_snapshot
+RCHE_CW_0018,Sheung Wan Private EBPS Elderly Home #18,CW,Private_EBPS,care_and_attention,22.29193,114.14883,114,63,0.899,official_snapshot
+RCHE_CW_0019,Central & Mid-Levels West Private NonSub Elderly Home #19,CW,Private_NonSub,aged_home,22.28238,114.15385,105,0,0.873,official_snapshot
+RCHE_CW_0020,Mid-Levels East & Peak Private NonSub Elderly Home #20,CW,Private_NonSub,aged_home,22.27637,114.16602,114,0,0.898,official_snapshot
+RCHE_CW_0021,Kennedy Town & Mount Davis Private EBPS Elderly Home #21,CW,Private_EBPS,care_and_attention,22.27299,114.13522,68,37,0.909,official_snapshot
+RCHE_CW_0022,Sai Ying Pun Subvented Elderly Home #22,CW,Subvented,care_and_attention,22.29124,114.13539,97,97,0.929,official_snapshot
+RCHE_CW_0023,Sheung Wan Private EBPS Elderly Home #23,CW,Private_EBPS,care_and_attention,22.28282,114.15356,95,52,0.933,official_snapshot
+RCHE_CW_0024,Central & Mid-Levels West Private NonSub Elderly Home #24,CW,Private_NonSub,aged_home,22.27335,114.14456,120,0,0.841,official_snapshot
+RCHE_CW_0025,Mid-Levels East & Peak Contract Elderly Home #25,CW,Contract,high_acuity_nursing,22.27484,114.16661,92,66,0.953,official_snapshot
+RCHE_CW_0026,Kennedy Town & Mount Davis Subvented Elderly Home #26,CW,Subvented,care_and_attention,22.28192,114.13092,86,86,0.942,official_snapshot
+RCHE_CW_0027,Sai Ying Pun Subvented Elderly Home #27,CW,Subvented,care_and_attention,22.28679,114.14508,104,104,0.95,official_snapshot
+RCHE_CW_0028,Sheung Wan Private NonSub Elderly Home #28,CW,Private_NonSub,aged_home,22.28494,114.15133,78,0,0.861,official_snapshot
+RCHE_WC_0029,Wan Chai North & South Contract Elderly Home #1,WC,Contract,high_acuity_nursing,22.28151,114.17958,98,71,0.915,official_snapshot
+RCHE_WC_0030,Causeway Bay Subvented Elderly Home #2,WC,Subvented,care_and_attention,22.27614,114.1866,115,115,0.957,official_snapshot
+RCHE_WC_0031,Happy Valley Private NonSub Elderly Home #3,WC,Private_NonSub,aged_home,22.27401,114.18128,75,0,0.827,official_snapshot
+RCHE_WC_0032,Tai Hang & Jardine's Lookout Private NonSub Elderly Home #4,WC,Private_NonSub,aged_home,22.27268,114.19341,118,0,0.835,official_snapshot
+RCHE_WC_0033,Wan Chai North & South Private EBPS Elderly Home #5,WC,Private_EBPS,care_and_attention,22.27975,114.17798,62,34,0.911,official_snapshot
+RCHE_WC_0034,Causeway Bay Private EBPS Elderly Home #6,WC,Private_EBPS,care_and_attention,22.28457,114.18337,115,63,0.948,official_snapshot
+RCHE_WC_0035,Happy Valley Subvented Elderly Home #7,WC,Subvented,care_and_attention,22.26978,114.1851,124,124,0.99,official_snapshot
+RCHE_WC_0036,Tai Hang & Jardine's Lookout Subvented Elderly Home #8,WC,Subvented,care_and_attention,22.27558,114.19234,113,113,0.987,official_snapshot
+RCHE_WC_0037,Wan Chai North & South Private EBPS Elderly Home #9,WC,Private_EBPS,care_and_attention,22.27963,114.1726,107,59,0.928,official_snapshot
+RCHE_WC_0038,Causeway Bay Private EBPS Elderly Home #10,WC,Private_EBPS,care_and_attention,22.27394,114.17641,117,64,0.892,official_snapshot
+RCHE_WC_0039,Happy Valley Subvented Elderly Home #11,WC,Subvented,care_and_attention,22.26913,114.19145,61,61,0.988,official_snapshot
+RCHE_WC_0040,Tai Hang & Jardine's Lookout Private EBPS Elderly Home #12,WC,Private_EBPS,care_and_attention,22.27669,114.19007,72,40,0.913,official_snapshot
+RCHE_WC_0041,Wan Chai North & South Private NonSub Elderly Home #13,WC,Private_NonSub,aged_home,22.28078,114.17134,67,0,0.867,official_snapshot
+RCHE_WC_0042,Causeway Bay Private EBPS Elderly Home #14,WC,Private_EBPS,care_and_attention,22.28033,114.19509,94,52,0.926,official_snapshot
+RCHE_WC_0043,Happy Valley Private NonSub Elderly Home #15,WC,Private_NonSub,aged_home,22.27067,114.18602,111,0,0.839,official_snapshot
+RCHE_WC_0044,Tai Hang & Jardine's Lookout Private EBPS Elderly Home #16,WC,Private_EBPS,care_and_attention,22.27218,114.19342,103,57,0.899,official_snapshot
+RCHE_WC_0045,Wan Chai North & South Private EBPS Elderly Home #17,WC,Private_EBPS,care_and_attention,22.28075,114.17536,118,65,0.947,official_snapshot
+RCHE_WC_0046,Causeway Bay Subvented Elderly Home #18,WC,Subvented,care_and_attention,22.27916,114.18652,69,69,0.952,official_snapshot
+RCHE_WC_0047,Happy Valley Contract Elderly Home #19,WC,Contract,high_acuity_nursing,22.26297,114.18236,110,79,0.9,official_snapshot
+RCHE_WC_0048,Tai Hang & Jardine's Lookout Private NonSub Elderly Home #20,WC,Private_NonSub,aged_home,22.28076,114.19528,71,0,0.822,official_snapshot
+RCHE_EST_0049,North Point Private EBPS Elderly Home #1,EST,Private_EBPS,care_and_attention,22.28754,114.19982,66,36,0.928,official_snapshot
+RCHE_EST_0050,Quarry Bay & Taikoo Shing Private EBPS Elderly Home #2,EST,Private_EBPS,care_and_attention,22.28404,114.2177,85,47,0.938,official_snapshot
+RCHE_EST_0051,Sai Wan Ho & Shau Kei Wan Subvented Elderly Home #3,EST,Subvented,care_and_attention,22.27749,114.23029,129,129,0.965,official_snapshot
+RCHE_EST_0052,Chai Wan Private EBPS Elderly Home #4,EST,Private_EBPS,care_and_attention,22.26483,114.23915,131,72,0.898,official_snapshot
+RCHE_EST_0053,Siu Sai Wan Private EBPS Elderly Home #5,EST,Private_EBPS,care_and_attention,22.25728,114.25544,115,63,0.951,official_snapshot
+RCHE_EST_0054,North Point Private NonSub Elderly Home #6,EST,Private_NonSub,aged_home,22.29255,114.19046,82,0,0.811,official_snapshot
+RCHE_EST_0055,Quarry Bay & Taikoo Shing Private NonSub Elderly Home #7,EST,Private_NonSub,aged_home,22.28281,114.21696,109,0,0.89,official_snapshot
+RCHE_EST_0056,Sai Wan Ho & Shau Kei Wan Private EBPS Elderly Home #8,EST,Private_EBPS,care_and_attention,22.27675,114.22904,110,61,0.96,official_snapshot
+RCHE_EST_0057,Chai Wan Private NonSub Elderly Home #9,EST,Private_NonSub,aged_home,22.2661,114.24539,87,0,0.799,official_snapshot
+RCHE_EST_0058,Siu Sai Wan Subvented Elderly Home #10,EST,Subvented,care_and_attention,22.26141,114.24802,106,106,0.98,official_snapshot
+RCHE_EST_0059,North Point Private EBPS Elderly Home #11,EST,Private_EBPS,care_and_attention,22.284,114.20216,60,33,0.906,official_snapshot
+RCHE_EST_0060,Quarry Bay & Taikoo Shing Subvented Elderly Home #12,EST,Subvented,care_and_attention,22.28459,114.21155,74,74,0.974,official_snapshot
+RCHE_EST_0061,Sai Wan Ho & Shau Kei Wan Private NonSub Elderly Home #13,EST,Private_NonSub,aged_home,22.28189,114.22136,97,0,0.853,official_snapshot
+RCHE_EST_0062,Chai Wan Subvented Elderly Home #14,EST,Subvented,care_and_attention,22.26604,114.23241,71,71,0.971,official_snapshot
+RCHE_EST_0063,Siu Sai Wan Private NonSub Elderly Home #15,EST,Private_NonSub,aged_home,22.25797,114.25296,71,0,0.846,official_snapshot
+RCHE_EST_0064,North Point Subvented Elderly Home #16,EST,Subvented,care_and_attention,22.2969,114.19834,120,120,0.961,official_snapshot
+RCHE_EST_0065,Quarry Bay & Taikoo Shing Private EBPS Elderly Home #17,EST,Private_EBPS,care_and_attention,22.28462,114.21598,131,72,0.907,official_snapshot
+RCHE_EST_0066,Sai Wan Ho & Shau Kei Wan Private NonSub Elderly Home #18,EST,Private_NonSub,aged_home,22.28555,114.22394,99,0,0.78,official_snapshot
+RCHE_EST_0067,Chai Wan Contract Elderly Home #19,EST,Contract,high_acuity_nursing,22.2753,114.23648,120,86,0.902,official_snapshot
+RCHE_EST_0068,Siu Sai Wan Private EBPS Elderly Home #20,EST,Private_EBPS,care_and_attention,22.26196,114.24934,131,72,0.892,official_snapshot
+RCHE_EST_0069,North Point Subvented Elderly Home #21,EST,Subvented,care_and_attention,22.2932,114.19412,69,69,0.977,official_snapshot
+RCHE_EST_0070,Quarry Bay & Taikoo Shing Private NonSub Elderly Home #22,EST,Private_NonSub,aged_home,22.28779,114.21275,92,0,0.836,official_snapshot
+RCHE_EST_0071,Sai Wan Ho & Shau Kei Wan Private EBPS Elderly Home #23,EST,Private_EBPS,care_and_attention,22.27318,114.22876,87,48,0.91,official_snapshot
+RCHE_EST_0072,Chai Wan Private EBPS Elderly Home #24,EST,Private_EBPS,care_and_attention,22.2644,114.24477,65,36,0.892,official_snapshot
+RCHE_EST_0073,Siu Sai Wan Subvented Elderly Home #25,EST,Subvented,care_and_attention,22.26438,114.24662,114,114,0.964,official_snapshot
+RCHE_EST_0074,North Point Contract Elderly Home #26,EST,Contract,high_acuity_nursing,22.2898,114.19333,90,65,0.95,official_snapshot
+RCHE_EST_0075,Quarry Bay & Taikoo Shing Private EBPS Elderly Home #27,EST,Private_EBPS,care_and_attention,22.28573,114.21377,93,51,0.877,official_snapshot
+RCHE_EST_0076,Sai Wan Ho & Shau Kei Wan Contract Elderly Home #28,EST,Contract,high_acuity_nursing,22.28203,114.22601,70,50,0.886,official_snapshot
+RCHE_EST_0077,Chai Wan Private EBPS Elderly Home #29,EST,Private_EBPS,care_and_attention,22.26619,114.23524,72,40,0.887,official_snapshot
+RCHE_EST_0078,Siu Sai Wan Contract Elderly Home #30,EST,Contract,high_acuity_nursing,22.2645,114.25963,125,90,0.961,official_snapshot
+RCHE_EST_0079,North Point Private NonSub Elderly Home #31,EST,Private_NonSub,aged_home,22.29043,114.20337,62,0,0.856,official_snapshot
+RCHE_EST_0080,Quarry Bay & Taikoo Shing Private NonSub Elderly Home #32,EST,Private_NonSub,aged_home,22.28501,114.21236,76,0,0.828,official_snapshot
+RCHE_EST_0081,Sai Wan Ho & Shau Kei Wan Private EBPS Elderly Home #33,EST,Private_EBPS,care_and_attention,22.28609,114.22626,80,44,0.909,official_snapshot
+RCHE_EST_0082,Chai Wan Private EBPS Elderly Home #34,EST,Private_EBPS,care_and_attention,22.26412,114.24191,95,52,0.864,official_snapshot
+RCHE_EST_0083,Siu Sai Wan Subvented Elderly Home #35,EST,Subvented,care_and_attention,22.25997,114.24082,102,102,0.936,official_snapshot
+RCHE_EST_0084,North Point Private EBPS Elderly Home #36,EST,Private_EBPS,care_and_attention,22.2903,114.20455,95,52,0.914,official_snapshot
+RCHE_EST_0085,Quarry Bay & Taikoo Shing Subvented Elderly Home #37,EST,Subvented,care_and_attention,22.28687,114.2183,65,65,0.936,official_snapshot
+RCHE_EST_0086,Sai Wan Ho & Shau Kei Wan Subvented Elderly Home #38,EST,Subvented,care_and_attention,22.28233,114.22721,77,77,0.976,official_snapshot
+RCHE_EST_0087,Chai Wan Subvented Elderly Home #39,EST,Subvented,care_and_attention,22.26791,114.23396,120,120,0.96,official_snapshot
+RCHE_EST_0088,Siu Sai Wan Private EBPS Elderly Home #40,EST,Private_EBPS,care_and_attention,22.25824,114.24385,105,58,0.937,official_snapshot
+RCHE_EST_0089,North Point Private NonSub Elderly Home #41,EST,Private_NonSub,aged_home,22.28701,114.19972,106,0,0.868,official_snapshot
+RCHE_EST_0090,Quarry Bay & Taikoo Shing Contract Elderly Home #42,EST,Contract,high_acuity_nursing,22.28111,114.21041,108,78,0.987,official_snapshot
+RCHE_EST_0091,Sai Wan Ho & Shau Kei Wan Contract Elderly Home #43,EST,Contract,high_acuity_nursing,22.28317,114.22354,114,82,0.922,official_snapshot
+RCHE_EST_0092,Chai Wan Private NonSub Elderly Home #44,EST,Private_NonSub,aged_home,22.26533,114.24029,63,0,0.835,official_snapshot
+RCHE_EST_0093,Siu Sai Wan Private NonSub Elderly Home #45,EST,Private_NonSub,aged_home,22.26373,114.25321,86,0,0.86,official_snapshot
+RCHE_EST_0094,North Point Subvented Elderly Home #46,EST,Subvented,care_and_attention,22.28211,114.20411,98,98,0.99,official_snapshot
+RCHE_EST_0095,Quarry Bay & Taikoo Shing Private EBPS Elderly Home #47,EST,Private_EBPS,care_and_attention,22.27966,114.2145,84,46,0.943,official_snapshot
+RCHE_EST_0096,Sai Wan Ho & Shau Kei Wan Private EBPS Elderly Home #48,EST,Private_EBPS,care_and_attention,22.28217,114.22661,120,66,0.898,official_snapshot
+RCHE_EST_0097,Chai Wan Contract Elderly Home #49,EST,Contract,high_acuity_nursing,22.2639,114.23404,94,68,0.99,official_snapshot
+RCHE_EST_0098,Siu Sai Wan Private NonSub Elderly Home #50,EST,Private_NonSub,aged_home,22.26764,114.24642,115,0,0.861,official_snapshot
+RCHE_EST_0099,North Point Private NonSub Elderly Home #51,EST,Private_NonSub,aged_home,22.29287,114.2051,121,0,0.856,official_snapshot
+RCHE_EST_0100,Quarry Bay & Taikoo Shing Contract Elderly Home #52,EST,Contract,high_acuity_nursing,22.28965,114.21546,96,69,0.905,official_snapshot
+RCHE_EST_0101,Sai Wan Ho & Shau Kei Wan Subvented Elderly Home #53,EST,Subvented,care_and_attention,22.27788,114.22298,125,125,0.99,official_snapshot
+RCHE_EST_0102,Chai Wan Private NonSub Elderly Home #54,EST,Private_NonSub,aged_home,22.27054,114.23912,102,0,0.874,official_snapshot
+RCHE_EST_0103,Siu Sai Wan Subvented Elderly Home #55,EST,Subvented,care_and_attention,22.26391,114.24573,121,121,0.97,official_snapshot
+RCHE_EST_0104,North Point Private EBPS Elderly Home #56,EST,Private_EBPS,care_and_attention,22.28589,114.1999,84,46,0.918,official_snapshot
+RCHE_EST_0105,Quarry Bay & Taikoo Shing Private NonSub Elderly Home #57,EST,Private_NonSub,aged_home,22.29068,114.21415,95,0,0.846,official_snapshot
+RCHE_SOU_0106,Pok Fu Lam & Wah Fu Private NonSub Elderly Home #1,SOU,Private_NonSub,aged_home,22.25957,114.13215,124,0,0.787,official_snapshot
+RCHE_SOU_0107,Aberdeen & Tin Wan Private NonSub Elderly Home #2,SOU,Private_NonSub,aged_home,22.24842,114.15492,97,0,0.837,official_snapshot
+RCHE_SOU_0108,Ap Lei Chau Private NonSub Elderly Home #3,SOU,Private_NonSub,aged_home,22.23161,114.15738,103,0,0.879,official_snapshot
+RCHE_SOU_0109,Wong Chuk Hang & Shouson Hill Subvented Elderly Home #4,SOU,Subvented,care_and_attention,22.24778,114.16979,78,78,0.938,official_snapshot
+RCHE_SOU_0110,Stanley & Repulse Bay Subvented Elderly Home #5,SOU,Subvented,care_and_attention,22.22501,114.22015,62,62,0.952,official_snapshot
+RCHE_SOU_0111,Pok Fu Lam & Wah Fu Private NonSub Elderly Home #6,SOU,Private_NonSub,aged_home,22.25844,114.14381,101,0,0.838,official_snapshot
+RCHE_SOU_0112,Aberdeen & Tin Wan Private EBPS Elderly Home #7,SOU,Private_EBPS,care_and_attention,22.24976,114.16752,80,44,0.941,official_snapshot
+RCHE_SOU_0113,Ap Lei Chau Private EBPS Elderly Home #8,SOU,Private_EBPS,care_and_attention,22.24618,114.15435,106,58,0.908,official_snapshot
+RCHE_SOU_0114,Wong Chuk Hang & Shouson Hill Subvented Elderly Home #9,SOU,Subvented,care_and_attention,22.24942,114.17391,119,119,0.96,official_snapshot
+RCHE_SOU_0115,Stanley & Repulse Bay Subvented Elderly Home #10,SOU,Subvented,care_and_attention,22.221,114.20505,60,60,0.977,official_snapshot
+RCHE_SOU_0116,Pok Fu Lam & Wah Fu Contract Elderly Home #11,SOU,Contract,high_acuity_nursing,22.25253,114.13657,101,73,0.952,official_snapshot
+RCHE_SOU_0117,Aberdeen & Tin Wan Contract Elderly Home #12,SOU,Contract,high_acuity_nursing,22.25162,114.14943,75,54,0.94,official_snapshot
+RCHE_SOU_0118,Ap Lei Chau Private EBPS Elderly Home #13,SOU,Private_EBPS,care_and_attention,22.24211,114.15692,122,67,0.895,official_snapshot
+RCHE_SOU_0119,Wong Chuk Hang & Shouson Hill Private NonSub Elderly Home #14,SOU,Private_NonSub,aged_home,22.24955,114.16523,77,0,0.791,official_snapshot
+RCHE_SOU_0120,Stanley & Repulse Bay Contract Elderly Home #15,SOU,Contract,high_acuity_nursing,22.21842,114.21239,103,74,0.949,official_snapshot
+RCHE_SOU_0121,Pok Fu Lam & Wah Fu Private NonSub Elderly Home #16,SOU,Private_NonSub,aged_home,22.26209,114.13236,98,0,0.811,official_snapshot
+RCHE_SOU_0122,Aberdeen & Tin Wan Subvented Elderly Home #17,SOU,Subvented,care_and_attention,22.24946,114.15978,87,87,0.949,official_snapshot
+RCHE_SOU_0123,Ap Lei Chau Subvented Elderly Home #18,SOU,Subvented,care_and_attention,22.23548,114.15247,107,107,0.946,official_snapshot
+RCHE_SOU_0124,Wong Chuk Hang & Shouson Hill Subvented Elderly Home #19,SOU,Subvented,care_and_attention,22.24945,114.17155,111,111,0.986,official_snapshot
+RCHE_SOU_0125,Stanley & Repulse Bay Private EBPS Elderly Home #20,SOU,Private_EBPS,care_and_attention,22.21585,114.21472,99,54,0.882,official_snapshot
+RCHE_SOU_0126,Pok Fu Lam & Wah Fu Private EBPS Elderly Home #21,SOU,Private_EBPS,care_and_attention,22.25871,114.13621,113,62,0.96,official_snapshot
+RCHE_SOU_0127,Aberdeen & Tin Wan Private NonSub Elderly Home #22,SOU,Private_NonSub,aged_home,22.25654,114.1539,129,0,0.808,official_snapshot
+RCHE_SOU_0128,Ap Lei Chau Contract Elderly Home #23,SOU,Contract,high_acuity_nursing,22.238,114.15279,89,64,0.96,official_snapshot
+RCHE_SOU_0129,Wong Chuk Hang & Shouson Hill Private EBPS Elderly Home #24,SOU,Private_EBPS,care_and_attention,22.24681,114.17675,96,53,0.949,official_snapshot
+RCHE_SOU_0130,Stanley & Repulse Bay Private NonSub Elderly Home #25,SOU,Private_NonSub,aged_home,22.21545,114.21492,59,0,0.874,official_snapshot
+RCHE_SOU_0131,Pok Fu Lam & Wah Fu Contract Elderly Home #26,SOU,Contract,high_acuity_nursing,22.25703,114.13333,116,84,0.953,official_snapshot
+RCHE_SOU_0132,Aberdeen & Tin Wan Private NonSub Elderly Home #27,SOU,Private_NonSub,aged_home,22.24764,114.16233,96,0,0.836,official_snapshot
+RCHE_SOU_0133,Ap Lei Chau Private EBPS Elderly Home #28,SOU,Private_EBPS,care_and_attention,22.24137,114.1561,88,48,0.92,official_snapshot
+RCHE_SOU_0134,Wong Chuk Hang & Shouson Hill Private NonSub Elderly Home #29,SOU,Private_NonSub,aged_home,22.25396,114.17939,65,0,0.848,official_snapshot
+RCHE_SOU_0135,Stanley & Repulse Bay Private EBPS Elderly Home #30,SOU,Private_EBPS,care_and_attention,22.2147,114.21245,123,68,0.944,official_snapshot
+RCHE_SOU_0136,Pok Fu Lam & Wah Fu Subvented Elderly Home #31,SOU,Subvented,care_and_attention,22.25915,114.14035,87,87,0.972,official_snapshot
+RCHE_SOU_0137,Aberdeen & Tin Wan Private EBPS Elderly Home #32,SOU,Private_EBPS,care_and_attention,22.24946,114.15338,108,59,0.928,official_snapshot
+RCHE_SOU_0138,Ap Lei Chau Private NonSub Elderly Home #33,SOU,Private_NonSub,aged_home,22.24383,114.14121,69,0,0.797,official_snapshot
+RCHE_SOU_0139,Wong Chuk Hang & Shouson Hill Subvented Elderly Home #34,SOU,Subvented,care_and_attention,22.25121,114.16815,128,128,0.942,official_snapshot
+RCHE_SOU_0140,Stanley & Repulse Bay Contract Elderly Home #35,SOU,Contract,high_acuity_nursing,22.21736,114.22177,71,51,0.95,official_snapshot
+RCHE_SOU_0141,Pok Fu Lam & Wah Fu Private NonSub Elderly Home #36,SOU,Private_NonSub,aged_home,22.26477,114.13732,73,0,0.815,official_snapshot
+RCHE_YTM_0142,Tsim Sha Tsui Private EBPS Elderly Home #1,YTM,Private_EBPS,care_and_attention,22.30024,114.17271,101,56,0.929,official_snapshot
+RCHE_YTM_0143,Jordan & Yau Ma Tei Private NonSub Elderly Home #2,YTM,Private_NonSub,aged_home,22.3062,114.17372,57,0,0.849,official_snapshot
+RCHE_YTM_0144,Mong Kok Contract Elderly Home #3,YTM,Contract,high_acuity_nursing,22.32547,114.1677,127,91,0.909,official_snapshot
+RCHE_YTM_0145,Tai Kok Tsui & Olympic Contract Elderly Home #4,YTM,Contract,high_acuity_nursing,22.31662,114.16291,77,55,0.943,official_snapshot
+RCHE_YTM_0146,West Kowloon Station Area Subvented Elderly Home #5,YTM,Subvented,care_and_attention,22.30818,114.16506,61,61,0.968,official_snapshot
+RCHE_YTM_0147,Tsim Sha Tsui Subvented Elderly Home #6,YTM,Subvented,care_and_attention,22.30016,114.16427,89,89,0.951,official_snapshot
+RCHE_YTM_0148,Jordan & Yau Ma Tei Private EBPS Elderly Home #7,YTM,Private_EBPS,care_and_attention,22.30784,114.17068,66,36,0.946,official_snapshot
+RCHE_YTM_0149,Mong Kok Private NonSub Elderly Home #8,YTM,Private_NonSub,aged_home,22.32051,114.1677,68,0,0.852,official_snapshot
+RCHE_YTM_0150,Tai Kok Tsui & Olympic Private EBPS Elderly Home #9,YTM,Private_EBPS,care_and_attention,22.32069,114.16664,101,56,0.906,official_snapshot
+RCHE_YTM_0151,West Kowloon Station Area Private NonSub Elderly Home #10,YTM,Private_NonSub,aged_home,22.30841,114.15988,85,0,0.864,official_snapshot
+RCHE_YTM_0152,Tsim Sha Tsui Private EBPS Elderly Home #11,YTM,Private_EBPS,care_and_attention,22.29811,114.16965,122,67,0.899,official_snapshot
+RCHE_YTM_0153,Jordan & Yau Ma Tei Private NonSub Elderly Home #12,YTM,Private_NonSub,aged_home,22.30987,114.16688,79,0,0.851,official_snapshot
+RCHE_YTM_0154,Mong Kok Private NonSub Elderly Home #13,YTM,Private_NonSub,aged_home,22.31888,114.17014,108,0,0.901,official_snapshot
+RCHE_YTM_0155,Tai Kok Tsui & Olympic Private EBPS Elderly Home #14,YTM,Private_EBPS,care_and_attention,22.32659,114.1633,89,49,0.93,official_snapshot
+RCHE_YTM_0156,West Kowloon Station Area Contract Elderly Home #15,YTM,Contract,high_acuity_nursing,22.30748,114.16309,103,74,0.986,official_snapshot
+RCHE_YTM_0157,Tsim Sha Tsui Private NonSub Elderly Home #16,YTM,Private_NonSub,aged_home,22.30223,114.17012,99,0,0.838,official_snapshot
+RCHE_YTM_0158,Jordan & Yau Ma Tei Contract Elderly Home #17,YTM,Contract,high_acuity_nursing,22.30952,114.17648,90,65,0.948,official_snapshot
+RCHE_YTM_0159,Mong Kok Private NonSub Elderly Home #18,YTM,Private_NonSub,aged_home,22.31524,114.16878,124,0,0.8,official_snapshot
+RCHE_YTM_0160,Tai Kok Tsui & Olympic Subvented Elderly Home #19,YTM,Subvented,care_and_attention,22.32161,114.16798,81,81,0.99,official_snapshot
+RCHE_YTM_0161,West Kowloon Station Area Private NonSub Elderly Home #20,YTM,Private_NonSub,aged_home,22.31144,114.16468,70,0,0.836,official_snapshot
+RCHE_YTM_0162,Tsim Sha Tsui Private NonSub Elderly Home #21,YTM,Private_NonSub,aged_home,22.29795,114.17314,105,0,0.83,official_snapshot
+RCHE_YTM_0163,Jordan & Yau Ma Tei Subvented Elderly Home #22,YTM,Subvented,care_and_attention,22.30153,114.17331,116,116,0.953,official_snapshot
+RCHE_YTM_0164,Mong Kok Private EBPS Elderly Home #23,YTM,Private_EBPS,care_and_attention,22.31973,114.17288,60,33,0.925,official_snapshot
+RCHE_YTM_0165,Tai Kok Tsui & Olympic Private NonSub Elderly Home #24,YTM,Private_NonSub,aged_home,22.32561,114.16902,89,0,0.852,official_snapshot
+RCHE_YTM_0166,West Kowloon Station Area Private NonSub Elderly Home #25,YTM,Private_NonSub,aged_home,22.31067,114.16822,120,0,0.855,official_snapshot
+RCHE_YTM_0167,Tsim Sha Tsui Subvented Elderly Home #26,YTM,Subvented,care_and_attention,22.29978,114.16831,110,110,0.978,official_snapshot
+RCHE_YTM_0168,Jordan & Yau Ma Tei Private NonSub Elderly Home #27,YTM,Private_NonSub,aged_home,22.30452,114.17591,127,0,0.861,official_snapshot
+RCHE_YTM_0169,Mong Kok Private NonSub Elderly Home #28,YTM,Private_NonSub,aged_home,22.31861,114.16509,94,0,0.834,official_snapshot
+RCHE_YTM_0170,Tai Kok Tsui & Olympic Subvented Elderly Home #29,YTM,Subvented,care_and_attention,22.32102,114.16723,103,103,0.951,official_snapshot
+RCHE_YTM_0171,West Kowloon Station Area Private EBPS Elderly Home #30,YTM,Private_EBPS,care_and_attention,22.30175,114.1655,78,43,0.92,official_snapshot
+RCHE_YTM_0172,Tsim Sha Tsui Private EBPS Elderly Home #31,YTM,Private_EBPS,care_and_attention,22.29676,114.17196,124,68,0.913,official_snapshot
+RCHE_YTM_0173,Jordan & Yau Ma Tei Private NonSub Elderly Home #32,YTM,Private_NonSub,aged_home,22.30731,114.16972,83,0,0.788,official_snapshot
+RCHE_YTM_0174,Mong Kok Private NonSub Elderly Home #33,YTM,Private_NonSub,aged_home,22.31865,114.16696,109,0,0.875,official_snapshot
+RCHE_YTM_0175,Tai Kok Tsui & Olympic Private EBPS Elderly Home #34,YTM,Private_EBPS,care_and_attention,22.32585,114.16295,85,47,0.921,official_snapshot
+RCHE_YTM_0176,West Kowloon Station Area Private EBPS Elderly Home #35,YTM,Private_EBPS,care_and_attention,22.30572,114.17058,97,53,0.862,official_snapshot
+RCHE_YTM_0177,Tsim Sha Tsui Subvented Elderly Home #36,YTM,Subvented,care_and_attention,22.29553,114.17276,108,108,0.977,official_snapshot
+RCHE_YTM_0178,Jordan & Yau Ma Tei Subvented Elderly Home #37,YTM,Subvented,care_and_attention,22.30616,114.17478,93,93,0.986,official_snapshot
+RCHE_YTM_0179,Mong Kok Private EBPS Elderly Home #38,YTM,Private_EBPS,care_and_attention,22.32355,114.17079,121,67,0.906,official_snapshot
+RCHE_YTM_0180,Tai Kok Tsui & Olympic Private EBPS Elderly Home #39,YTM,Private_EBPS,care_and_attention,22.32114,114.16271,87,48,0.957,official_snapshot
+RCHE_YTM_0181,West Kowloon Station Area Private NonSub Elderly Home #40,YTM,Private_NonSub,aged_home,22.30003,114.15895,103,0,0.831,official_snapshot
+RCHE_YTM_0182,Tsim Sha Tsui Contract Elderly Home #41,YTM,Contract,high_acuity_nursing,22.29167,114.16876,81,58,0.928,official_snapshot
+RCHE_SSP_0183,Mei Foo & Lai Chi Kok Private NonSub Elderly Home #1,SSP,Private_NonSub,aged_home,22.33894,114.14246,128,0,0.826,official_snapshot
+RCHE_SSP_0184,Cheung Sha Wan Private NonSub Elderly Home #2,SSP,Private_NonSub,aged_home,22.33096,114.15555,116,0,0.848,official_snapshot
+RCHE_SSP_0185,Sham Shui Po Core Private EBPS Elderly Home #3,SSP,Private_EBPS,care_and_attention,22.33081,114.16448,64,35,0.935,official_snapshot
+RCHE_SSP_0186,Shek Kip Mei & Nam Shan Subvented Elderly Home #4,SSP,Subvented,care_and_attention,22.33881,114.16519,66,66,0.99,official_snapshot
+RCHE_SSP_0187,So Uk & Chak On Private EBPS Elderly Home #5,SSP,Private_EBPS,care_and_attention,22.34388,114.15847,108,59,0.91,official_snapshot
+RCHE_SSP_0188,Mei Foo & Lai Chi Kok Private NonSub Elderly Home #6,SSP,Private_NonSub,aged_home,22.33601,114.13396,99,0,0.864,official_snapshot
+RCHE_SSP_0189,Cheung Sha Wan Private EBPS Elderly Home #7,SSP,Private_EBPS,care_and_attention,22.33251,114.15641,82,45,0.902,official_snapshot
+RCHE_SSP_0190,Sham Shui Po Core Contract Elderly Home #8,SSP,Contract,high_acuity_nursing,22.3338,114.16205,94,68,0.99,official_snapshot
+RCHE_SSP_0191,Shek Kip Mei & Nam Shan Subvented Elderly Home #9,SSP,Subvented,care_and_attention,22.3377,114.16959,120,120,0.98,official_snapshot
+RCHE_SSP_0192,So Uk & Chak On Private EBPS Elderly Home #10,SSP,Private_EBPS,care_and_attention,22.3395,114.15774,125,69,0.899,official_snapshot
+RCHE_SSP_0193,Mei Foo & Lai Chi Kok Private NonSub Elderly Home #11,SSP,Private_NonSub,aged_home,22.3393,114.14257,105,0,0.878,official_snapshot
+RCHE_SSP_0194,Cheung Sha Wan Private NonSub Elderly Home #12,SSP,Private_NonSub,aged_home,22.3342,114.15669,91,0,0.824,official_snapshot
+RCHE_SSP_0195,Sham Shui Po Core Subvented Elderly Home #13,SSP,Subvented,care_and_attention,22.3283,114.16868,83,83,0.969,official_snapshot
+RCHE_SSP_0196,Shek Kip Mei & Nam Shan Subvented Elderly Home #14,SSP,Subvented,care_and_attention,22.33847,114.16052,102,102,0.91,official_snapshot
+RCHE_SSP_0197,So Uk & Chak On Private EBPS Elderly Home #15,SSP,Private_EBPS,care_and_attention,22.33994,114.1592,86,47,0.887,official_snapshot
+RCHE_SSP_0198,Mei Foo & Lai Chi Kok Private NonSub Elderly Home #16,SSP,Private_NonSub,aged_home,22.34471,114.1435,105,0,0.844,official_snapshot
+RCHE_SSP_0199,Cheung Sha Wan Subvented Elderly Home #17,SSP,Subvented,care_and_attention,22.33412,114.14668,114,114,0.966,official_snapshot
+RCHE_SSP_0200,Sham Shui Po Core Private NonSub Elderly Home #18,SSP,Private_NonSub,aged_home,22.3244,114.15955,67,0,0.811,official_snapshot
+RCHE_SSP_0201,Shek Kip Mei & Nam Shan Private EBPS Elderly Home #19,SSP,Private_EBPS,care_and_attention,22.33391,114.16086,62,34,0.935,official_snapshot
+RCHE_SSP_0202,So Uk & Chak On Private EBPS Elderly Home #20,SSP,Private_EBPS,care_and_attention,22.3387,114.14828,78,43,0.895,official_snapshot
+RCHE_SSP_0203,Mei Foo & Lai Chi Kok Private EBPS Elderly Home #21,SSP,Private_EBPS,care_and_attention,22.32559,114.13881,130,72,0.89,official_snapshot
+RCHE_SSP_0204,Cheung Sha Wan Private NonSub Elderly Home #22,SSP,Private_NonSub,aged_home,22.333,114.15682,111,0,0.854,official_snapshot
+RCHE_SSP_0205,Sham Shui Po Core Private NonSub Elderly Home #23,SSP,Private_NonSub,aged_home,22.32989,114.1637,75,0,0.803,official_snapshot
+RCHE_SSP_0206,Shek Kip Mei & Nam Shan Private NonSub Elderly Home #24,SSP,Private_NonSub,aged_home,22.33066,114.16696,130,0,0.839,official_snapshot
+RCHE_SSP_0207,So Uk & Chak On Private EBPS Elderly Home #25,SSP,Private_EBPS,care_and_attention,22.34062,114.16207,98,54,0.927,official_snapshot
+RCHE_SSP_0208,Mei Foo & Lai Chi Kok Subvented Elderly Home #26,SSP,Subvented,care_and_attention,22.3362,114.14317,98,98,0.913,official_snapshot
+RCHE_SSP_0209,Cheung Sha Wan Subvented Elderly Home #27,SSP,Subvented,care_and_attention,22.33921,114.15628,133,133,0.97,official_snapshot
+RCHE_SSP_0210,Sham Shui Po Core Private NonSub Elderly Home #28,SSP,Private_NonSub,aged_home,22.33257,114.16483,67,0,0.908,official_snapshot
+RCHE_SSP_0211,Shek Kip Mei & Nam Shan Private EBPS Elderly Home #29,SSP,Private_EBPS,care_and_attention,22.33051,114.17091,78,43,0.931,official_snapshot
+RCHE_SSP_0212,So Uk & Chak On Private EBPS Elderly Home #30,SSP,Private_EBPS,care_and_attention,22.33557,114.16744,107,59,0.928,official_snapshot
+RCHE_SSP_0213,Mei Foo & Lai Chi Kok Private NonSub Elderly Home #31,SSP,Private_NonSub,aged_home,22.34036,114.13976,77,0,0.834,official_snapshot
+RCHE_SSP_0214,Cheung Sha Wan Private NonSub Elderly Home #32,SSP,Private_NonSub,aged_home,22.33053,114.15661,114,0,0.888,official_snapshot
+RCHE_SSP_0215,Sham Shui Po Core Subvented Elderly Home #33,SSP,Subvented,care_and_attention,22.3292,114.16017,78,78,0.95,official_snapshot
+RCHE_SSP_0216,Shek Kip Mei & Nam Shan Private EBPS Elderly Home #34,SSP,Private_EBPS,care_and_attention,22.33219,114.17287,70,38,0.877,official_snapshot
+RCHE_SSP_0217,So Uk & Chak On Contract Elderly Home #35,SSP,Contract,high_acuity_nursing,22.33818,114.15971,78,56,0.922,official_snapshot
+RCHE_SSP_0218,Mei Foo & Lai Chi Kok Subvented Elderly Home #36,SSP,Subvented,care_and_attention,22.34168,114.14404,94,94,0.922,official_snapshot
+RCHE_SSP_0219,Cheung Sha Wan Private NonSub Elderly Home #37,SSP,Private_NonSub,aged_home,22.33732,114.14878,75,0,0.839,official_snapshot
+RCHE_SSP_0220,Sham Shui Po Core Private NonSub Elderly Home #38,SSP,Private_NonSub,aged_home,22.33292,114.16291,72,0,0.847,official_snapshot
+RCHE_SSP_0221,Shek Kip Mei & Nam Shan Private NonSub Elderly Home #39,SSP,Private_NonSub,aged_home,22.3386,114.15773,128,0,0.832,official_snapshot
+RCHE_SSP_0222,So Uk & Chak On Private EBPS Elderly Home #40,SSP,Private_EBPS,care_and_attention,22.33269,114.15858,87,48,0.951,official_snapshot
+RCHE_SSP_0223,Mei Foo & Lai Chi Kok Subvented Elderly Home #41,SSP,Subvented,care_and_attention,22.33805,114.13654,90,90,0.943,official_snapshot
+RCHE_SSP_0224,Cheung Sha Wan Private EBPS Elderly Home #42,SSP,Private_EBPS,care_and_attention,22.33353,114.15705,66,36,0.873,official_snapshot
+RCHE_SSP_0225,Sham Shui Po Core Private NonSub Elderly Home #43,SSP,Private_NonSub,aged_home,22.33311,114.16147,89,0,0.854,official_snapshot
+RCHE_SSP_0226,Shek Kip Mei & Nam Shan Private NonSub Elderly Home #44,SSP,Private_NonSub,aged_home,22.33843,114.1679,82,0,0.835,official_snapshot
+RCHE_SSP_0227,So Uk & Chak On Subvented Elderly Home #45,SSP,Subvented,care_and_attention,22.33738,114.16098,109,109,0.966,official_snapshot
+RCHE_SSP_0228,Mei Foo & Lai Chi Kok Private EBPS Elderly Home #46,SSP,Private_EBPS,care_and_attention,22.33666,114.14225,78,43,0.91,official_snapshot
+RCHE_SSP_0229,Cheung Sha Wan Private EBPS Elderly Home #47,SSP,Private_EBPS,care_and_attention,22.32943,114.16024,130,72,0.954,official_snapshot
+RCHE_SSP_0230,Sham Shui Po Core Subvented Elderly Home #48,SSP,Subvented,care_and_attention,22.33962,114.16618,133,133,0.984,official_snapshot
+RCHE_SSP_0231,Shek Kip Mei & Nam Shan Contract Elderly Home #49,SSP,Contract,high_acuity_nursing,22.33283,114.16836,70,50,0.96,official_snapshot
+RCHE_SSP_0232,So Uk & Chak On Contract Elderly Home #50,SSP,Contract,high_acuity_nursing,22.34043,114.15455,70,50,0.971,official_snapshot
+RCHE_SSP_0233,Mei Foo & Lai Chi Kok Subvented Elderly Home #51,SSP,Subvented,care_and_attention,22.33932,114.14318,71,71,0.953,official_snapshot
+RCHE_SSP_0234,Cheung Sha Wan Subvented Elderly Home #52,SSP,Subvented,care_and_attention,22.33223,114.14866,109,109,0.966,official_snapshot
+RCHE_SSP_0235,Sham Shui Po Core Private EBPS Elderly Home #53,SSP,Private_EBPS,care_and_attention,22.32894,114.15038,71,39,0.889,official_snapshot
+RCHE_SSP_0236,Shek Kip Mei & Nam Shan Private EBPS Elderly Home #54,SSP,Private_EBPS,care_and_attention,22.33104,114.17064,127,70,0.885,official_snapshot
+RCHE_SSP_0237,So Uk & Chak On Subvented Elderly Home #55,SSP,Subvented,care_and_attention,22.33912,114.15936,120,120,0.99,official_snapshot
+RCHE_SSP_0238,Mei Foo & Lai Chi Kok Private EBPS Elderly Home #56,SSP,Private_EBPS,care_and_attention,22.33547,114.13783,125,69,0.912,official_snapshot
+RCHE_SSP_0239,Cheung Sha Wan Private NonSub Elderly Home #57,SSP,Private_NonSub,aged_home,22.33528,114.15362,102,0,0.877,official_snapshot
+RCHE_SSP_0240,Sham Shui Po Core Private EBPS Elderly Home #58,SSP,Private_EBPS,care_and_attention,22.3399,114.16256,138,76,0.965,official_snapshot
+RCHE_SSP_0241,Shek Kip Mei & Nam Shan Private NonSub Elderly Home #59,SSP,Private_NonSub,aged_home,22.33755,114.1663,65,0,0.819,official_snapshot
+RCHE_SSP_0242,So Uk & Chak On Private EBPS Elderly Home #60,SSP,Private_EBPS,care_and_attention,22.34365,114.15836,93,51,0.888,official_snapshot
+RCHE_SSP_0243,Mei Foo & Lai Chi Kok Private EBPS Elderly Home #61,SSP,Private_EBPS,care_and_attention,22.33099,114.13313,87,48,0.923,official_snapshot
+RCHE_KC_0244,Hung Hom & Whampoa Private EBPS Elderly Home #1,KC,Private_EBPS,care_and_attention,22.30899,114.18682,71,39,0.867,official_snapshot
+RCHE_KC_0245,To Kwa Wan Private EBPS Elderly Home #2,KC,Private_EBPS,care_and_attention,22.31942,114.19074,104,57,0.945,official_snapshot
+RCHE_KC_0246,Ho Man Tin Private NonSub Elderly Home #3,KC,Private_NonSub,aged_home,22.32424,114.17566,113,0,0.859,official_snapshot
+RCHE_KC_0247,Kowloon City & Kowloon Tong Private NonSub Elderly Home #4,KC,Private_NonSub,aged_home,22.32648,114.19457,124,0,0.833,official_snapshot
+RCHE_KC_0248,Kai Tak Development Contract Elderly Home #5,KC,Contract,high_acuity_nursing,22.32715,114.20008,79,57,0.984,official_snapshot
+RCHE_KC_0249,Hung Hom & Whampoa Private NonSub Elderly Home #6,KC,Private_NonSub,aged_home,22.29708,114.18429,67,0,0.854,official_snapshot
+RCHE_KC_0250,To Kwa Wan Subvented Elderly Home #7,KC,Subvented,care_and_attention,22.31093,114.1866,128,128,0.945,official_snapshot
+RCHE_KC_0251,Ho Man Tin Private EBPS Elderly Home #8,KC,Private_EBPS,care_and_attention,22.3107,114.17699,70,38,0.902,official_snapshot
+RCHE_KC_0252,Kowloon City & Kowloon Tong Subvented Elderly Home #9,KC,Subvented,care_and_attention,22.33344,114.18792,73,73,0.95,official_snapshot
+RCHE_KC_0253,Kai Tak Development Subvented Elderly Home #10,KC,Subvented,care_and_attention,22.32293,114.19591,80,80,0.936,official_snapshot
+RCHE_KC_0254,Hung Hom & Whampoa Contract Elderly Home #11,KC,Contract,high_acuity_nursing,22.29955,114.18815,97,70,0.968,official_snapshot
+RCHE_KC_0255,To Kwa Wan Private EBPS Elderly Home #12,KC,Private_EBPS,care_and_attention,22.3173,114.18862,123,68,0.929,official_snapshot
+RCHE_KC_0256,Ho Man Tin Contract Elderly Home #13,KC,Contract,high_acuity_nursing,22.31039,114.17445,114,82,0.951,official_snapshot
+RCHE_KC_0257,Kowloon City & Kowloon Tong Private EBPS Elderly Home #14,KC,Private_EBPS,care_and_attention,22.32134,114.18988,110,61,0.95,official_snapshot
+RCHE_KC_0258,Kai Tak Development Private EBPS Elderly Home #15,KC,Private_EBPS,care_and_attention,22.3284,114.19769,72,40,0.917,official_snapshot
+RCHE_KC_0259,Hung Hom & Whampoa Private NonSub Elderly Home #16,KC,Private_NonSub,aged_home,22.29482,114.19127,85,0,0.815,official_snapshot
+RCHE_KC_0260,To Kwa Wan Private EBPS Elderly Home #17,KC,Private_EBPS,care_and_attention,22.31165,114.18386,94,52,0.916,official_snapshot
+RCHE_KC_0261,Ho Man Tin Private NonSub Elderly Home #18,KC,Private_NonSub,aged_home,22.31771,114.18131,70,0,0.848,official_snapshot
+RCHE_KC_0262,Kowloon City & Kowloon Tong Private NonSub Elderly Home #19,KC,Private_NonSub,aged_home,22.33651,114.18423,79,0,0.839,official_snapshot
+RCHE_KC_0263,Kai Tak Development Subvented Elderly Home #20,KC,Subvented,care_and_attention,22.33126,114.19481,81,81,0.952,official_snapshot
+RCHE_KC_0264,Hung Hom & Whampoa Private EBPS Elderly Home #21,KC,Private_EBPS,care_and_attention,22.30623,114.18828,68,37,0.915,official_snapshot
+RCHE_KC_0265,To Kwa Wan Private NonSub Elderly Home #22,KC,Private_NonSub,aged_home,22.31835,114.18849,99,0,0.839,official_snapshot
+RCHE_KC_0266,Ho Man Tin Subvented Elderly Home #23,KC,Subvented,care_and_attention,22.31349,114.18163,110,110,0.99,official_snapshot
+RCHE_KC_0267,Kowloon City & Kowloon Tong Private NonSub Elderly Home #24,KC,Private_NonSub,aged_home,22.3315,114.18546,64,0,0.854,official_snapshot
+RCHE_KC_0268,Kai Tak Development Private EBPS Elderly Home #25,KC,Private_EBPS,care_and_attention,22.32925,114.2052,94,52,0.925,official_snapshot
+RCHE_KC_0269,Hung Hom & Whampoa Private NonSub Elderly Home #26,KC,Private_NonSub,aged_home,22.29482,114.19386,116,0,0.849,official_snapshot
+RCHE_KC_0270,To Kwa Wan Private NonSub Elderly Home #27,KC,Private_NonSub,aged_home,22.31232,114.18618,113,0,0.844,official_snapshot
+RCHE_KC_0271,Ho Man Tin Subvented Elderly Home #28,KC,Subvented,care_and_attention,22.31733,114.18384,118,118,0.916,official_snapshot
+RCHE_KC_0272,Kowloon City & Kowloon Tong Private EBPS Elderly Home #29,KC,Private_EBPS,care_and_attention,22.33023,114.18768,91,50,0.883,official_snapshot
+RCHE_KC_0273,Kai Tak Development Private NonSub Elderly Home #30,KC,Private_NonSub,aged_home,22.31654,114.20309,118,0,0.803,official_snapshot
+RCHE_KC_0274,Hung Hom & Whampoa Private EBPS Elderly Home #31,KC,Private_EBPS,care_and_attention,22.30372,114.19218,76,42,0.916,official_snapshot
+RCHE_KC_0275,To Kwa Wan Private NonSub Elderly Home #32,KC,Private_NonSub,aged_home,22.31517,114.19459,85,0,0.853,official_snapshot
+RCHE_KC_0276,Ho Man Tin Private NonSub Elderly Home #33,KC,Private_NonSub,aged_home,22.31525,114.17323,72,0,0.85,official_snapshot
+RCHE_KC_0277,Kowloon City & Kowloon Tong Private NonSub Elderly Home #34,KC,Private_NonSub,aged_home,22.33321,114.18901,93,0,0.9,official_snapshot
+RCHE_KC_0278,Kai Tak Development Contract Elderly Home #35,KC,Contract,high_acuity_nursing,22.32579,114.20769,87,63,0.98,official_snapshot
+RCHE_KC_0279,Hung Hom & Whampoa Subvented Elderly Home #36,KC,Subvented,care_and_attention,22.3051,114.18751,76,76,0.967,official_snapshot
+RCHE_KC_0280,To Kwa Wan Private NonSub Elderly Home #37,KC,Private_NonSub,aged_home,22.31684,114.18311,113,0,0.843,official_snapshot
+RCHE_KC_0281,Ho Man Tin Contract Elderly Home #38,KC,Contract,high_acuity_nursing,22.31529,114.17304,82,59,0.975,official_snapshot
+RCHE_KC_0282,Kowloon City & Kowloon Tong Private NonSub Elderly Home #39,KC,Private_NonSub,aged_home,22.3273,114.18738,79,0,0.802,official_snapshot
+RCHE_KC_0283,Kai Tak Development Private NonSub Elderly Home #40,KC,Private_NonSub,aged_home,22.32405,114.20541,68,0,0.824,official_snapshot
+RCHE_KC_0284,Hung Hom & Whampoa Contract Elderly Home #41,KC,Contract,high_acuity_nursing,22.30205,114.18849,91,66,0.946,official_snapshot
+RCHE_KC_0285,To Kwa Wan Private NonSub Elderly Home #42,KC,Private_NonSub,aged_home,22.31506,114.18321,81,0,0.805,official_snapshot
+RCHE_KC_0286,Ho Man Tin Private NonSub Elderly Home #43,KC,Private_NonSub,aged_home,22.31691,114.1745,86,0,0.85,official_snapshot
+RCHE_KC_0287,Kowloon City & Kowloon Tong Private NonSub Elderly Home #44,KC,Private_NonSub,aged_home,22.3397,114.18155,76,0,0.845,official_snapshot
+RCHE_KC_0288,Kai Tak Development Private NonSub Elderly Home #45,KC,Private_NonSub,aged_home,22.32423,114.20107,114,0,0.782,official_snapshot
+RCHE_KC_0289,Hung Hom & Whampoa Private EBPS Elderly Home #46,KC,Private_EBPS,care_and_attention,22.31181,114.18569,126,69,0.926,official_snapshot
+RCHE_KC_0290,To Kwa Wan Subvented Elderly Home #47,KC,Subvented,care_and_attention,22.31654,114.18718,95,95,0.903,official_snapshot
+RCHE_KC_0291,Ho Man Tin Private EBPS Elderly Home #48,KC,Private_EBPS,care_and_attention,22.31575,114.17545,105,58,0.923,official_snapshot
+RCHE_KC_0292,Kowloon City & Kowloon Tong Private NonSub Elderly Home #49,KC,Private_NonSub,aged_home,22.32809,114.19093,122,0,0.807,official_snapshot
+RCHE_KC_0293,Kai Tak Development Subvented Elderly Home #50,KC,Subvented,care_and_attention,22.32061,114.19785,131,131,0.99,official_snapshot
+RCHE_KC_0294,Hung Hom & Whampoa Subvented Elderly Home #51,KC,Subvented,care_and_attention,22.30459,114.18374,103,103,0.947,official_snapshot
+RCHE_KC_0295,To Kwa Wan Private NonSub Elderly Home #52,KC,Private_NonSub,aged_home,22.31735,114.18914,123,0,0.839,official_snapshot
+RCHE_KC_0296,Ho Man Tin Private EBPS Elderly Home #53,KC,Private_EBPS,care_and_attention,22.31043,114.17743,125,69,0.943,official_snapshot
+RCHE_KC_0297,Kowloon City & Kowloon Tong Private EBPS Elderly Home #54,KC,Private_EBPS,care_and_attention,22.32944,114.18522,116,64,0.923,official_snapshot
+RCHE_WTS_0298,Wong Tai Sin & Chuk Yuen Private EBPS Elderly Home #1,WTS,Private_EBPS,care_and_attention,22.34007,114.19475,69,38,0.95,official_snapshot
+RCHE_WTS_0299,Lok Fu & Wang Tau Hom Private NonSub Elderly Home #2,WTS,Private_NonSub,aged_home,22.33163,114.18721,77,0,0.865,official_snapshot
+RCHE_WTS_0300,San Po Kong & Tung Tau Subvented Elderly Home #3,WTS,Subvented,care_and_attention,22.33397,114.1971,120,120,0.952,official_snapshot
+RCHE_WTS_0301,Tsz Wan Shan Private NonSub Elderly Home #4,WTS,Private_NonSub,aged_home,22.3477,114.19969,83,0,0.836,official_snapshot
+RCHE_WTS_0302,Diamond Hill & Choi Hung Private NonSub Elderly Home #5,WTS,Private_NonSub,aged_home,22.33523,114.20584,108,0,0.851,official_snapshot
+RCHE_WTS_0303,Wong Tai Sin & Chuk Yuen Private NonSub Elderly Home #6,WTS,Private_NonSub,aged_home,22.34236,114.19237,121,0,0.792,official_snapshot
+RCHE_WTS_0304,Lok Fu & Wang Tau Hom Private NonSub Elderly Home #7,WTS,Private_NonSub,aged_home,22.338,114.18616,64,0,0.864,official_snapshot
+RCHE_WTS_0305,San Po Kong & Tung Tau Private NonSub Elderly Home #8,WTS,Private_NonSub,aged_home,22.3261,114.1971,114,0,0.84,official_snapshot
+RCHE_WTS_0306,Tsz Wan Shan Contract Elderly Home #9,WTS,Contract,high_acuity_nursing,22.34715,114.20366,81,58,0.973,official_snapshot
+RCHE_WTS_0307,Diamond Hill & Choi Hung Private EBPS Elderly Home #10,WTS,Private_EBPS,care_and_attention,22.33596,114.19757,74,41,0.939,official_snapshot
+RCHE_WTS_0308,Wong Tai Sin & Chuk Yuen Subvented Elderly Home #11,WTS,Subvented,care_and_attention,22.34658,114.18848,108,108,0.977,official_snapshot
+RCHE_WTS_0309,Lok Fu & Wang Tau Hom Private EBPS Elderly Home #12,WTS,Private_EBPS,care_and_attention,22.34424,114.1825,124,68,0.914,official_snapshot
+RCHE_WTS_0310,San Po Kong & Tung Tau Private NonSub Elderly Home #13,WTS,Private_NonSub,aged_home,22.33423,114.19153,80,0,0.85,official_snapshot
+RCHE_WTS_0311,Tsz Wan Shan Private EBPS Elderly Home #14,WTS,Private_EBPS,care_and_attention,22.34935,114.20188,100,55,0.914,official_snapshot
+RCHE_WTS_0312,Diamond Hill & Choi Hung Private NonSub Elderly Home #15,WTS,Private_NonSub,aged_home,22.3334,114.20365,80,0,0.84,official_snapshot
+RCHE_WTS_0313,Wong Tai Sin & Chuk Yuen Subvented Elderly Home #16,WTS,Subvented,care_and_attention,22.33801,114.18676,99,99,0.909,official_snapshot
+RCHE_WTS_0314,Lok Fu & Wang Tau Hom Private NonSub Elderly Home #17,WTS,Private_NonSub,aged_home,22.33353,114.18446,104,0,0.857,official_snapshot
+RCHE_WTS_0315,San Po Kong & Tung Tau Subvented Elderly Home #18,WTS,Subvented,care_and_attention,22.33493,114.1948,103,103,0.977,official_snapshot
+RCHE_WTS_0316,Tsz Wan Shan Subvented Elderly Home #19,WTS,Subvented,care_and_attention,22.34623,114.20033,104,104,0.986,official_snapshot
+RCHE_WTS_0317,Diamond Hill & Choi Hung Subvented Elderly Home #20,WTS,Subvented,care_and_attention,22.33141,114.20862,68,68,0.933,official_snapshot
+RCHE_WTS_0318,Wong Tai Sin & Chuk Yuen Subvented Elderly Home #21,WTS,Subvented,care_and_attention,22.3481,114.19316,109,109,0.964,official_snapshot
+RCHE_WTS_0319,Lok Fu & Wang Tau Hom Subvented Elderly Home #22,WTS,Subvented,care_and_attention,22.34071,114.18452,107,107,0.966,official_snapshot
+RCHE_WTS_0320,San Po Kong & Tung Tau Subvented Elderly Home #23,WTS,Subvented,care_and_attention,22.33175,114.19354,108,108,0.93,official_snapshot
+RCHE_WTS_0321,Tsz Wan Shan Private NonSub Elderly Home #24,WTS,Private_NonSub,aged_home,22.34169,114.20392,64,0,0.885,official_snapshot
+RCHE_WTS_0322,Diamond Hill & Choi Hung Contract Elderly Home #25,WTS,Contract,high_acuity_nursing,22.3305,114.2089,91,66,0.986,official_snapshot
+RCHE_WTS_0323,Wong Tai Sin & Chuk Yuen Private NonSub Elderly Home #26,WTS,Private_NonSub,aged_home,22.34441,114.18397,88,0,0.847,official_snapshot
+RCHE_WTS_0324,Lok Fu & Wang Tau Hom Private EBPS Elderly Home #27,WTS,Private_EBPS,care_and_attention,22.3388,114.17976,65,36,0.934,official_snapshot
+RCHE_WTS_0325,San Po Kong & Tung Tau Subvented Elderly Home #28,WTS,Subvented,care_and_attention,22.33087,114.19145,75,75,0.906,official_snapshot
+RCHE_WTS_0326,Tsz Wan Shan Subvented Elderly Home #29,WTS,Subvented,care_and_attention,22.34667,114.1948,91,91,0.971,official_snapshot
+RCHE_WTS_0327,Diamond Hill & Choi Hung Subvented Elderly Home #30,WTS,Subvented,care_and_attention,22.3327,114.20378,112,112,0.987,official_snapshot
+RCHE_WTS_0328,Wong Tai Sin & Chuk Yuen Private NonSub Elderly Home #31,WTS,Private_NonSub,aged_home,22.34348,114.19448,76,0,0.811,official_snapshot
+RCHE_WTS_0329,Lok Fu & Wang Tau Hom Subvented Elderly Home #32,WTS,Subvented,care_and_attention,22.33859,114.18412,119,119,0.971,official_snapshot
+RCHE_WTS_0330,San Po Kong & Tung Tau Private NonSub Elderly Home #33,WTS,Private_NonSub,aged_home,22.33604,114.19821,98,0,0.767,official_snapshot
+RCHE_WTS_0331,Tsz Wan Shan Private EBPS Elderly Home #34,WTS,Private_EBPS,care_and_attention,22.33681,114.19854,114,63,0.946,official_snapshot
+RCHE_WTS_0332,Diamond Hill & Choi Hung Subvented Elderly Home #35,WTS,Subvented,care_and_attention,22.33114,114.20163,93,93,0.986,official_snapshot
+RCHE_WTS_0333,Wong Tai Sin & Chuk Yuen Private NonSub Elderly Home #36,WTS,Private_NonSub,aged_home,22.34852,114.19178,95,0,0.81,official_snapshot
+RCHE_WTS_0334,Lok Fu & Wang Tau Hom Private NonSub Elderly Home #37,WTS,Private_NonSub,aged_home,22.33393,114.18946,103,0,0.858,official_snapshot
+RCHE_WTS_0335,San Po Kong & Tung Tau Subvented Elderly Home #38,WTS,Subvented,care_and_attention,22.33239,114.19255,126,126,0.99,official_snapshot
+RCHE_WTS_0336,Tsz Wan Shan Subvented Elderly Home #39,WTS,Subvented,care_and_attention,22.35542,114.20087,94,94,0.931,official_snapshot
+RCHE_WTS_0337,Diamond Hill & Choi Hung Contract Elderly Home #40,WTS,Contract,high_acuity_nursing,22.33379,114.2009,97,70,0.952,official_snapshot
+RCHE_WTS_0338,Wong Tai Sin & Chuk Yuen Private NonSub Elderly Home #41,WTS,Private_NonSub,aged_home,22.33528,114.19048,102,0,0.795,official_snapshot
+RCHE_WTS_0339,Lok Fu & Wang Tau Hom Private NonSub Elderly Home #42,WTS,Private_NonSub,aged_home,22.33436,114.18252,112,0,0.89,official_snapshot
+RCHE_WTS_0340,San Po Kong & Tung Tau Private NonSub Elderly Home #43,WTS,Private_NonSub,aged_home,22.33498,114.18889,64,0,0.824,official_snapshot
+RCHE_WTS_0341,Tsz Wan Shan Private EBPS Elderly Home #44,WTS,Private_EBPS,care_and_attention,22.3449,114.20463,96,53,0.89,official_snapshot
+RCHE_KT_0342,Kowloon Bay & Ngau Tau Kok Private NonSub Elderly Home #1,KT,Private_NonSub,aged_home,22.32412,114.21189,114,0,0.873,official_snapshot
+RCHE_KT_0343,Kwun Tong Town Centre Subvented Elderly Home #2,KT,Subvented,care_and_attention,22.31594,114.22421,71,71,0.963,official_snapshot
+RCHE_KT_0344,Shun Lee & Shun Tin Subvented Elderly Home #3,KT,Subvented,care_and_attention,22.32645,114.23179,129,129,0.935,official_snapshot
+RCHE_KT_0345,Sau Mau Ping Contract Elderly Home #4,KT,Contract,high_acuity_nursing,22.32299,114.23544,99,71,0.99,official_snapshot
+RCHE_KT_0346,Lam Tin Private EBPS Elderly Home #5,KT,Private_EBPS,care_and_attention,22.30178,114.23282,72,40,0.937,official_snapshot
+RCHE_KT_0347,Yau Tong Subvented Elderly Home #6,KT,Subvented,care_and_attention,22.29871,114.23531,73,73,0.979,official_snapshot
+RCHE_KT_0348,Kowloon Bay & Ngau Tau Kok Private EBPS Elderly Home #7,KT,Private_EBPS,care_and_attention,22.32794,114.22523,114,63,0.929,official_snapshot
+RCHE_KT_0349,Kwun Tong Town Centre Private NonSub Elderly Home #8,KT,Private_NonSub,aged_home,22.31133,114.21856,65,0,0.825,official_snapshot
+RCHE_KT_0350,Shun Lee & Shun Tin Private NonSub Elderly Home #9,KT,Private_NonSub,aged_home,22.32251,114.23469,84,0,0.847,official_snapshot
+RCHE_KT_0351,Sau Mau Ping Private EBPS Elderly Home #10,KT,Private_EBPS,care_and_attention,22.31806,114.23211,72,40,0.944,official_snapshot
+RCHE_KT_0352,Lam Tin Subvented Elderly Home #11,KT,Subvented,care_and_attention,22.30942,114.23602,95,95,0.951,official_snapshot
+RCHE_KT_0353,Yau Tong Subvented Elderly Home #12,KT,Subvented,care_and_attention,22.29039,114.23875,93,93,0.961,official_snapshot
+RCHE_KT_0354,Kowloon Bay & Ngau Tau Kok Subvented Elderly Home #13,KT,Subvented,care_and_attention,22.32316,114.21402,101,101,0.906,official_snapshot
+RCHE_KT_0355,Kwun Tong Town Centre Contract Elderly Home #14,KT,Contract,high_acuity_nursing,22.31493,114.22735,83,60,0.921,official_snapshot
+RCHE_KT_0356,Shun Lee & Shun Tin Private NonSub Elderly Home #15,KT,Private_NonSub,aged_home,22.33239,114.23091,64,0,0.838,official_snapshot
+RCHE_KT_0357,Sau Mau Ping Private EBPS Elderly Home #16,KT,Private_EBPS,care_and_attention,22.31678,114.23467,108,59,0.925,official_snapshot
+RCHE_KT_0358,Lam Tin Private NonSub Elderly Home #17,KT,Private_NonSub,aged_home,22.30783,114.24008,90,0,0.842,official_snapshot
+RCHE_KT_0359,Yau Tong Private NonSub Elderly Home #18,KT,Private_NonSub,aged_home,22.30178,114.23658,111,0,0.795,official_snapshot
+RCHE_KT_0360,Kowloon Bay & Ngau Tau Kok Private NonSub Elderly Home #19,KT,Private_NonSub,aged_home,22.32433,114.20694,70,0,0.822,official_snapshot
+RCHE_KT_0361,Kwun Tong Town Centre Subvented Elderly Home #20,KT,Subvented,care_and_attention,22.31218,114.22375,63,63,0.99,official_snapshot
+RCHE_KT_0362,Shun Lee & Shun Tin Private NonSub Elderly Home #21,KT,Private_NonSub,aged_home,22.32511,114.22865,81,0,0.85,official_snapshot
+RCHE_KT_0363,Sau Mau Ping Subvented Elderly Home #22,KT,Subvented,care_and_attention,22.32294,114.23359,96,96,0.972,official_snapshot
+RCHE_KT_0364,Lam Tin Private EBPS Elderly Home #23,KT,Private_EBPS,care_and_attention,22.30755,114.23723,92,51,0.925,official_snapshot
+RCHE_KT_0365,Yau Tong Private EBPS Elderly Home #24,KT,Private_EBPS,care_and_attention,22.30052,114.23998,123,68,0.9,official_snapshot
+RCHE_KT_0366,Kowloon Bay & Ngau Tau Kok Contract Elderly Home #25,KT,Contract,high_acuity_nursing,22.32319,114.21457,90,65,0.99,official_snapshot
+RCHE_KT_0367,Kwun Tong Town Centre Private EBPS Elderly Home #26,KT,Private_EBPS,care_and_attention,22.31499,114.23007,102,56,0.922,official_snapshot
+RCHE_KT_0368,Shun Lee & Shun Tin Private NonSub Elderly Home #27,KT,Private_NonSub,aged_home,22.32679,114.2291,107,0,0.82,official_snapshot
+RCHE_KT_0369,Sau Mau Ping Subvented Elderly Home #28,KT,Subvented,care_and_attention,22.3203,114.23619,63,63,0.968,official_snapshot
+RCHE_KT_0370,Lam Tin Private EBPS Elderly Home #29,KT,Private_EBPS,care_and_attention,22.30692,114.23547,101,56,0.988,official_snapshot
+RCHE_KT_0371,Yau Tong Private EBPS Elderly Home #30,KT,Private_EBPS,care_and_attention,22.29542,114.23702,88,48,0.896,official_snapshot
+RCHE_KT_0372,Kowloon Bay & Ngau Tau Kok Private NonSub Elderly Home #31,KT,Private_NonSub,aged_home,22.32184,114.21431,94,0,0.838,official_snapshot
+RCHE_KT_0373,Kwun Tong Town Centre Private NonSub Elderly Home #32,KT,Private_NonSub,aged_home,22.30991,114.2215,69,0,0.846,official_snapshot
+RCHE_KT_0374,Shun Lee & Shun Tin Subvented Elderly Home #33,KT,Subvented,care_and_attention,22.32963,114.22456,121,121,0.977,official_snapshot
+RCHE_KT_0375,Sau Mau Ping Private EBPS Elderly Home #34,KT,Private_EBPS,care_and_attention,22.31721,114.22902,133,73,0.953,official_snapshot
+RCHE_KT_0376,Lam Tin Private EBPS Elderly Home #35,KT,Private_EBPS,care_and_attention,22.30972,114.24179,63,35,0.99,official_snapshot
+RCHE_KT_0377,Yau Tong Private NonSub Elderly Home #36,KT,Private_NonSub,aged_home,22.29535,114.23734,107,0,0.819,official_snapshot
+RCHE_KT_0378,Kowloon Bay & Ngau Tau Kok Private EBPS Elderly Home #37,KT,Private_EBPS,care_and_attention,22.3221,114.20893,120,66,0.928,official_snapshot
+RCHE_KT_0379,Kwun Tong Town Centre Contract Elderly Home #38,KT,Contract,high_acuity_nursing,22.31522,114.22783,83,60,0.965,official_snapshot
+RCHE_KT_0380,Shun Lee & Shun Tin Private NonSub Elderly Home #39,KT,Private_NonSub,aged_home,22.33678,114.22874,122,0,0.793,official_snapshot
+RCHE_KT_0381,Sau Mau Ping Private NonSub Elderly Home #40,KT,Private_NonSub,aged_home,22.31234,114.23287,110,0,0.837,official_snapshot
+RCHE_KT_0382,Lam Tin Contract Elderly Home #41,KT,Contract,high_acuity_nursing,22.31534,114.239,132,95,0.968,official_snapshot
+RCHE_KT_0383,Yau Tong Subvented Elderly Home #42,KT,Subvented,care_and_attention,22.2943,114.23995,136,136,0.964,official_snapshot
+RCHE_KT_0384,Kowloon Bay & Ngau Tau Kok Subvented Elderly Home #43,KT,Subvented,care_and_attention,22.32258,114.21386,65,65,0.955,official_snapshot
+RCHE_KT_0385,Kwun Tong Town Centre Contract Elderly Home #44,KT,Contract,high_acuity_nursing,22.31114,114.22509,96,69,0.952,official_snapshot
+RCHE_KT_0386,Shun Lee & Shun Tin Private EBPS Elderly Home #45,KT,Private_EBPS,care_and_attention,22.33262,114.22662,103,57,0.909,official_snapshot
+RCHE_KT_0387,Sau Mau Ping Private NonSub Elderly Home #46,KT,Private_NonSub,aged_home,22.32174,114.23106,73,0,0.86,official_snapshot
+RCHE_KT_0388,Lam Tin Private NonSub Elderly Home #47,KT,Private_NonSub,aged_home,22.31247,114.24391,87,0,0.818,official_snapshot
+RCHE_KT_0389,Yau Tong Subvented Elderly Home #48,KT,Subvented,care_and_attention,22.29835,114.23941,137,137,0.944,official_snapshot
+RCHE_KT_0390,Kowloon Bay & Ngau Tau Kok Private NonSub Elderly Home #49,KT,Private_NonSub,aged_home,22.32367,114.21073,63,0,0.842,official_snapshot
+RCHE_KT_0391,Kwun Tong Town Centre Private NonSub Elderly Home #50,KT,Private_NonSub,aged_home,22.3089,114.22674,96,0,0.844,official_snapshot
+RCHE_KT_0392,Shun Lee & Shun Tin Subvented Elderly Home #51,KT,Subvented,care_and_attention,22.33704,114.22891,126,126,0.972,official_snapshot
+RCHE_KT_0393,Sau Mau Ping Subvented Elderly Home #52,KT,Subvented,care_and_attention,22.31415,114.23913,86,86,0.937,official_snapshot
+RCHE_KT_0394,Lam Tin Subvented Elderly Home #53,KT,Subvented,care_and_attention,22.30714,114.23644,98,98,0.937,official_snapshot
+RCHE_KT_0395,Yau Tong Contract Elderly Home #54,KT,Contract,high_acuity_nursing,22.30322,114.23658,136,98,0.915,official_snapshot
+RCHE_KT_0396,Kowloon Bay & Ngau Tau Kok Contract Elderly Home #55,KT,Contract,high_acuity_nursing,22.32527,114.21132,98,71,0.91,official_snapshot
+RCHE_KT_0397,Kwun Tong Town Centre Subvented Elderly Home #56,KT,Subvented,care_and_attention,22.31308,114.23046,72,72,0.934,official_snapshot
+RCHE_KT_0398,Shun Lee & Shun Tin Private NonSub Elderly Home #57,KT,Private_NonSub,aged_home,22.331,114.21827,66,0,0.866,official_snapshot
+RCHE_KT_0399,Sau Mau Ping Contract Elderly Home #58,KT,Contract,high_acuity_nursing,22.32063,114.23379,134,96,0.977,official_snapshot
+RCHE_KT_0400,Lam Tin Private NonSub Elderly Home #59,KT,Private_NonSub,aged_home,22.29779,114.23366,82,0,0.843,official_snapshot
+RCHE_KT_0401,Yau Tong Subvented Elderly Home #60,KT,Subvented,care_and_attention,22.30021,114.24296,100,100,0.975,official_snapshot
+RCHE_KT_0402,Kowloon Bay & Ngau Tau Kok Private NonSub Elderly Home #61,KT,Private_NonSub,aged_home,22.31591,114.21198,69,0,0.85,official_snapshot
+RCHE_KT_0403,Kwun Tong Town Centre Subvented Elderly Home #62,KT,Subvented,care_and_attention,22.31583,114.22943,94,94,0.963,official_snapshot
+RCHE_KT_0404,Shun Lee & Shun Tin Private NonSub Elderly Home #63,KT,Private_NonSub,aged_home,22.32319,114.23534,132,0,0.826,official_snapshot
+RCHE_KT_0405,Sau Mau Ping Private EBPS Elderly Home #64,KT,Private_EBPS,care_and_attention,22.32424,114.23285,100,55,0.948,official_snapshot
+RCHE_KT_0406,Lam Tin Subvented Elderly Home #65,KT,Subvented,care_and_attention,22.30913,114.23825,136,136,0.977,official_snapshot
+RCHE_KT_0407,Yau Tong Contract Elderly Home #66,KT,Contract,high_acuity_nursing,22.30218,114.23348,81,58,0.961,official_snapshot
+RCHE_KT_0408,Kowloon Bay & Ngau Tau Kok Subvented Elderly Home #67,KT,Subvented,care_and_attention,22.32811,114.21209,100,100,0.989,official_snapshot
+RCHE_KT_0409,Kwun Tong Town Centre Subvented Elderly Home #68,KT,Subvented,care_and_attention,22.32359,114.2228,127,127,0.947,official_snapshot
+RCHE_KT_0410,Shun Lee & Shun Tin Subvented Elderly Home #69,KT,Subvented,care_and_attention,22.32634,114.22424,96,96,0.891,official_snapshot
+RCHE_KT_0411,Sau Mau Ping Private EBPS Elderly Home #70,KT,Private_EBPS,care_and_attention,22.32078,114.23083,83,46,0.968,official_snapshot
+RCHE_KWT_0412,Kwai Chung North & Shek Yam Private EBPS Elderly Home #1,KWT,Private_EBPS,care_and_attention,22.37482,114.14158,100,55,0.91,official_snapshot
+RCHE_KWT_0413,Kwai Fong & Kwai Hing Subvented Elderly Home #2,KWT,Subvented,care_and_attention,22.36106,114.1237,133,133,0.954,official_snapshot
+RCHE_KWT_0414,Lai King & Cho Yiu Private NonSub Elderly Home #3,KWT,Private_NonSub,aged_home,22.35527,114.12568,71,0,0.779,official_snapshot
+RCHE_KWT_0415,Tsing Yi North & Town Subvented Elderly Home #4,KWT,Subvented,care_and_attention,22.3551,114.10627,121,121,0.958,official_snapshot
+RCHE_KWT_0416,Tsing Yi South & Cheung Ching Private NonSub Elderly Home #5,KWT,Private_NonSub,aged_home,22.35106,114.09797,64,0,0.827,official_snapshot
+RCHE_KWT_0417,Kwai Chung North & Shek Yam Private NonSub Elderly Home #6,KWT,Private_NonSub,aged_home,22.36644,114.13066,95,0,0.857,official_snapshot
+RCHE_KWT_0418,Kwai Fong & Kwai Hing Private EBPS Elderly Home #7,KWT,Private_EBPS,care_and_attention,22.35772,114.12026,125,69,0.938,official_snapshot
+RCHE_KWT_0419,Lai King & Cho Yiu Subvented Elderly Home #8,KWT,Subvented,care_and_attention,22.35014,114.12355,109,109,0.931,official_snapshot
+RCHE_KWT_0420,Tsing Yi North & Town Subvented Elderly Home #9,KWT,Subvented,care_and_attention,22.35717,114.10352,110,110,0.975,official_snapshot
+RCHE_KWT_0421,Tsing Yi South & Cheung Ching Private NonSub Elderly Home #10,KWT,Private_NonSub,aged_home,22.35182,114.10522,79,0,0.823,official_snapshot
+RCHE_KWT_0422,Kwai Chung North & Shek Yam Private EBPS Elderly Home #11,KWT,Private_EBPS,care_and_attention,22.3712,114.13364,91,50,0.879,official_snapshot
+RCHE_KWT_0423,Kwai Fong & Kwai Hing Contract Elderly Home #12,KWT,Contract,high_acuity_nursing,22.35648,114.11861,87,63,0.937,official_snapshot
+RCHE_KWT_0424,Lai King & Cho Yiu Subvented Elderly Home #13,KWT,Subvented,care_and_attention,22.3552,114.12029,98,98,0.924,official_snapshot
+RCHE_KWT_0425,Tsing Yi North & Town Private NonSub Elderly Home #14,KWT,Private_NonSub,aged_home,22.36333,114.10312,94,0,0.824,official_snapshot
+RCHE_KWT_0426,Tsing Yi South & Cheung Ching Private EBPS Elderly Home #15,KWT,Private_EBPS,care_and_attention,22.33859,114.09666,84,46,0.913,official_snapshot
+RCHE_KWT_0427,Kwai Chung North & Shek Yam Contract Elderly Home #16,KWT,Contract,high_acuity_nursing,22.36716,114.1375,82,59,0.978,official_snapshot
+RCHE_KWT_0428,Kwai Fong & Kwai Hing Contract Elderly Home #17,KWT,Contract,high_acuity_nursing,22.35559,114.12803,78,56,0.99,official_snapshot
+RCHE_KWT_0429,Lai King & Cho Yiu Subvented Elderly Home #18,KWT,Subvented,care_and_attention,22.35301,114.12303,87,87,0.963,official_snapshot
+RCHE_KWT_0430,Tsing Yi North & Town Private NonSub Elderly Home #19,KWT,Private_NonSub,aged_home,22.35407,114.10217,71,0,0.847,official_snapshot
+RCHE_KWT_0431,Tsing Yi South & Cheung Ching Subvented Elderly Home #20,KWT,Subvented,care_and_attention,22.34738,114.10438,124,124,0.974,official_snapshot
+RCHE_KWT_0432,Kwai Chung North & Shek Yam Private EBPS Elderly Home #21,KWT,Private_EBPS,care_and_attention,22.37186,114.14038,104,57,0.985,official_snapshot
+RCHE_KWT_0433,Kwai Fong & Kwai Hing Subvented Elderly Home #22,KWT,Subvented,care_and_attention,22.35607,114.13118,70,70,0.98,official_snapshot
+RCHE_KWT_0434,Lai King & Cho Yiu Contract Elderly Home #23,KWT,Contract,high_acuity_nursing,22.34729,114.12926,111,80,0.929,official_snapshot
+RCHE_KWT_0435,Tsing Yi North & Town Private EBPS Elderly Home #24,KWT,Private_EBPS,care_and_attention,22.35826,114.11008,122,67,0.905,official_snapshot
+RCHE_KWT_0436,Tsing Yi South & Cheung Ching Subvented Elderly Home #25,KWT,Subvented,care_and_attention,22.34023,114.09906,77,77,0.927,official_snapshot
+RCHE_KWT_0437,Kwai Chung North & Shek Yam Subvented Elderly Home #26,KWT,Subvented,care_and_attention,22.36414,114.13429,71,71,0.941,official_snapshot
+RCHE_KWT_0438,Kwai Fong & Kwai Hing Subvented Elderly Home #27,KWT,Subvented,care_and_attention,22.36319,114.13075,61,61,0.96,official_snapshot
+RCHE_KWT_0439,Lai King & Cho Yiu Private NonSub Elderly Home #28,KWT,Private_NonSub,aged_home,22.34717,114.12841,63,0,0.855,official_snapshot
+RCHE_KWT_0440,Tsing Yi North & Town Private NonSub Elderly Home #29,KWT,Private_NonSub,aged_home,22.35805,114.09797,116,0,0.845,official_snapshot
+RCHE_KWT_0441,Tsing Yi South & Cheung Ching Private NonSub Elderly Home #30,KWT,Private_NonSub,aged_home,22.34678,114.11137,133,0,0.818,official_snapshot
+RCHE_KWT_0442,Kwai Chung North & Shek Yam Private NonSub Elderly Home #31,KWT,Private_NonSub,aged_home,22.36876,114.1367,63,0,0.837,official_snapshot
+RCHE_KWT_0443,Kwai Fong & Kwai Hing Private EBPS Elderly Home #32,KWT,Private_EBPS,care_and_attention,22.36129,114.13361,115,63,0.92,official_snapshot
+RCHE_KWT_0444,Lai King & Cho Yiu Private NonSub Elderly Home #33,KWT,Private_NonSub,aged_home,22.34609,114.13016,65,0,0.821,official_snapshot
+RCHE_KWT_0445,Tsing Yi North & Town Private EBPS Elderly Home #34,KWT,Private_EBPS,care_and_attention,22.36674,114.10561,104,57,0.865,official_snapshot
+RCHE_KWT_0446,Tsing Yi South & Cheung Ching Contract Elderly Home #35,KWT,Contract,high_acuity_nursing,22.35283,114.10631,116,84,0.956,official_snapshot
+RCHE_KWT_0447,Kwai Chung North & Shek Yam Private EBPS Elderly Home #36,KWT,Private_EBPS,care_and_attention,22.37084,114.14197,86,47,0.943,official_snapshot
+RCHE_KWT_0448,Kwai Fong & Kwai Hing Private NonSub Elderly Home #37,KWT,Private_NonSub,aged_home,22.35934,114.13172,61,0,0.832,official_snapshot
+RCHE_KWT_0449,Lai King & Cho Yiu Subvented Elderly Home #38,KWT,Subvented,care_and_attention,22.35573,114.12796,104,104,0.98,official_snapshot
+RCHE_KWT_0450,Tsing Yi North & Town Subvented Elderly Home #39,KWT,Subvented,care_and_attention,22.35555,114.10614,133,133,0.99,official_snapshot
+RCHE_KWT_0451,Tsing Yi South & Cheung Ching Private EBPS Elderly Home #40,KWT,Private_EBPS,care_and_attention,22.34105,114.10324,79,43,0.965,official_snapshot
+RCHE_KWT_0452,Kwai Chung North & Shek Yam Subvented Elderly Home #41,KWT,Subvented,care_and_attention,22.37107,114.13624,74,74,0.915,official_snapshot
+RCHE_KWT_0453,Kwai Fong & Kwai Hing Subvented Elderly Home #42,KWT,Subvented,care_and_attention,22.36063,114.12782,69,69,0.951,official_snapshot
+RCHE_KWT_0454,Lai King & Cho Yiu Contract Elderly Home #43,KWT,Contract,high_acuity_nursing,22.34673,114.13169,101,73,0.964,official_snapshot
+RCHE_KWT_0455,Tsing Yi North & Town Private NonSub Elderly Home #44,KWT,Private_NonSub,aged_home,22.35848,114.1054,104,0,0.866,official_snapshot
+RCHE_KWT_0456,Tsing Yi South & Cheung Ching Private NonSub Elderly Home #45,KWT,Private_NonSub,aged_home,22.34141,114.10656,118,0,0.856,official_snapshot
+RCHE_KWT_0457,Kwai Chung North & Shek Yam Private NonSub Elderly Home #46,KWT,Private_NonSub,aged_home,22.37053,114.13582,115,0,0.86,official_snapshot
+RCHE_KWT_0458,Kwai Fong & Kwai Hing Private NonSub Elderly Home #47,KWT,Private_NonSub,aged_home,22.35595,114.12685,126,0,0.891,official_snapshot
+RCHE_KWT_0459,Lai King & Cho Yiu Subvented Elderly Home #48,KWT,Subvented,care_and_attention,22.3509,114.12038,119,119,0.957,official_snapshot
+RCHE_KWT_0460,Tsing Yi North & Town Private NonSub Elderly Home #49,KWT,Private_NonSub,aged_home,22.34956,114.10766,78,0,0.83,official_snapshot
+RCHE_KWT_0461,Tsing Yi South & Cheung Ching Private EBPS Elderly Home #50,KWT,Private_EBPS,care_and_attention,22.35126,114.10984,101,56,0.957,official_snapshot
+RCHE_KWT_0462,Kwai Chung North & Shek Yam Private NonSub Elderly Home #51,KWT,Private_NonSub,aged_home,22.36908,114.14241,82,0,0.882,official_snapshot
+RCHE_KWT_0463,Kwai Fong & Kwai Hing Private NonSub Elderly Home #52,KWT,Private_NonSub,aged_home,22.35413,114.12891,84,0,0.851,official_snapshot
+RCHE_KWT_0464,Lai King & Cho Yiu Contract Elderly Home #53,KWT,Contract,high_acuity_nursing,22.35078,114.13619,129,93,0.966,official_snapshot
+RCHE_KWT_0465,Tsing Yi North & Town Private EBPS Elderly Home #54,KWT,Private_EBPS,care_and_attention,22.35863,114.10581,110,61,0.93,official_snapshot
+RCHE_KWT_0466,Tsing Yi South & Cheung Ching Private EBPS Elderly Home #55,KWT,Private_EBPS,care_and_attention,22.34404,114.10917,132,73,0.954,official_snapshot
+RCHE_KWT_0467,Kwai Chung North & Shek Yam Subvented Elderly Home #56,KWT,Subvented,care_and_attention,22.37277,114.13675,91,91,0.968,official_snapshot
+RCHE_KWT_0468,Kwai Fong & Kwai Hing Private NonSub Elderly Home #57,KWT,Private_NonSub,aged_home,22.36188,114.12843,100,0,0.875,official_snapshot
+RCHE_TW_0469,Tsuen Wan Town Centre Private NonSub Elderly Home #1,TW,Private_NonSub,aged_home,22.37215,114.11189,111,0,0.836,official_snapshot
+RCHE_TW_0470,Tsuen Wan West & Riviera Private NonSub Elderly Home #2,TW,Private_NonSub,aged_home,22.37316,114.10583,102,0,0.839,official_snapshot
+RCHE_TW_0471,Lei Muk Shue & Cheung Shan Private EBPS Elderly Home #3,TW,Private_EBPS,care_and_attention,22.37436,114.13088,114,63,0.92,official_snapshot
+RCHE_TW_0472,Sham Tseng & Ting Kau Private NonSub Elderly Home #4,TW,Private_NonSub,aged_home,22.37213,114.06078,125,0,0.835,official_snapshot
+RCHE_TW_0473,Ma Wan Private NonSub Elderly Home #5,TW,Private_NonSub,aged_home,22.34696,114.06245,85,0,0.838,official_snapshot
+RCHE_TW_0474,Tsuen Wan Town Centre Private NonSub Elderly Home #6,TW,Private_NonSub,aged_home,22.36747,114.11989,112,0,0.836,official_snapshot
+RCHE_TW_0475,Tsuen Wan West & Riviera Subvented Elderly Home #7,TW,Subvented,care_and_attention,22.36525,114.11026,107,107,0.99,official_snapshot
+RCHE_TW_0476,Lei Muk Shue & Cheung Shan Contract Elderly Home #8,TW,Contract,high_acuity_nursing,22.37071,114.13625,87,63,0.929,official_snapshot
+RCHE_TW_0477,Sham Tseng & Ting Kau Private EBPS Elderly Home #9,TW,Private_EBPS,care_and_attention,22.36496,114.06317,120,66,0.896,official_snapshot
+RCHE_TW_0478,Ma Wan Private EBPS Elderly Home #10,TW,Private_EBPS,care_and_attention,22.3511,114.05607,83,46,0.902,official_snapshot
+RCHE_TW_0479,Tsuen Wan Town Centre Subvented Elderly Home #11,TW,Subvented,care_and_attention,22.36558,114.11241,95,95,0.963,official_snapshot
+RCHE_TW_0480,Tsuen Wan West & Riviera Private EBPS Elderly Home #12,TW,Private_EBPS,care_and_attention,22.36621,114.10902,63,35,0.904,official_snapshot
+RCHE_TW_0481,Lei Muk Shue & Cheung Shan Private EBPS Elderly Home #13,TW,Private_EBPS,care_and_attention,22.38404,114.12924,72,40,0.932,official_snapshot
+RCHE_TW_0482,Sham Tseng & Ting Kau Subvented Elderly Home #14,TW,Subvented,care_and_attention,22.36876,114.06836,114,114,0.973,official_snapshot
+RCHE_TW_0483,Ma Wan Subvented Elderly Home #15,TW,Subvented,care_and_attention,22.35112,114.06503,83,83,0.954,official_snapshot
+RCHE_TW_0484,Tsuen Wan Town Centre Contract Elderly Home #16,TW,Contract,high_acuity_nursing,22.36854,114.10816,83,60,0.954,official_snapshot
+RCHE_TW_0485,Tsuen Wan West & Riviera Private EBPS Elderly Home #17,TW,Private_EBPS,care_and_attention,22.36634,114.11425,73,40,0.872,official_snapshot
+RCHE_TW_0486,Lei Muk Shue & Cheung Shan Private NonSub Elderly Home #18,TW,Private_NonSub,aged_home,22.37417,114.13085,90,0,0.831,official_snapshot
+RCHE_TW_0487,Sham Tseng & Ting Kau Private NonSub Elderly Home #19,TW,Private_NonSub,aged_home,22.37112,114.06408,112,0,0.844,official_snapshot
+RCHE_TW_0488,Ma Wan Private NonSub Elderly Home #20,TW,Private_NonSub,aged_home,22.34585,114.06353,118,0,0.812,official_snapshot
+RCHE_TW_0489,Tsuen Wan Town Centre Subvented Elderly Home #21,TW,Subvented,care_and_attention,22.37604,114.11494,61,61,0.956,official_snapshot
+RCHE_TW_0490,Tsuen Wan West & Riviera Private NonSub Elderly Home #22,TW,Private_NonSub,aged_home,22.35585,114.11031,96,0,0.837,official_snapshot
+RCHE_TW_0491,Lei Muk Shue & Cheung Shan Private NonSub Elderly Home #23,TW,Private_NonSub,aged_home,22.38113,114.1308,88,0,0.811,official_snapshot
+RCHE_TW_0492,Sham Tseng & Ting Kau Private NonSub Elderly Home #24,TW,Private_NonSub,aged_home,22.36757,114.06256,98,0,0.844,official_snapshot
+RCHE_TW_0493,Ma Wan Subvented Elderly Home #25,TW,Subvented,care_and_attention,22.34496,114.0608,87,87,0.99,official_snapshot
+RCHE_TW_0494,Tsuen Wan Town Centre Subvented Elderly Home #26,TW,Subvented,care_and_attention,22.37202,114.11176,84,84,0.951,official_snapshot
+RCHE_TW_0495,Tsuen Wan West & Riviera Private NonSub Elderly Home #27,TW,Private_NonSub,aged_home,22.36662,114.11647,89,0,0.808,official_snapshot
+RCHE_TW_0496,Lei Muk Shue & Cheung Shan Private NonSub Elderly Home #28,TW,Private_NonSub,aged_home,22.37309,114.13801,96,0,0.828,official_snapshot
+RCHE_TW_0497,Sham Tseng & Ting Kau Private EBPS Elderly Home #29,TW,Private_EBPS,care_and_attention,22.36569,114.05832,91,50,0.914,official_snapshot
+RCHE_TW_0498,Ma Wan Private NonSub Elderly Home #30,TW,Private_NonSub,aged_home,22.35487,114.05669,89,0,0.856,official_snapshot
+RCHE_TW_0499,Tsuen Wan Town Centre Subvented Elderly Home #31,TW,Subvented,care_and_attention,22.36419,114.11818,113,113,0.989,official_snapshot
+RCHE_TW_0500,Tsuen Wan West & Riviera Subvented Elderly Home #32,TW,Subvented,care_and_attention,22.36542,114.10843,108,108,0.979,official_snapshot
+RCHE_TW_0501,Lei Muk Shue & Cheung Shan Subvented Elderly Home #33,TW,Subvented,care_and_attention,22.37673,114.12462,80,80,0.963,official_snapshot
+RCHE_TW_0502,Sham Tseng & Ting Kau Private EBPS Elderly Home #34,TW,Private_EBPS,care_and_attention,22.36251,114.06466,111,61,0.928,official_snapshot
+RCHE_TM_0503,Tuen Mun Town & Yau Oi Subvented Elderly Home #1,TM,Subvented,care_and_attention,22.38826,113.97104,113,113,0.949,official_snapshot
+RCHE_TM_0504,Butterfly & Wu King Private EBPS Elderly Home #2,TM,Private_EBPS,care_and_attention,22.37483,113.96136,65,36,0.883,official_snapshot
+RCHE_TM_0505,Leung King & Kin Sang Private EBPS Elderly Home #3,TM,Private_EBPS,care_and_attention,22.40981,113.96787,132,73,0.881,official_snapshot
+RCHE_TM_0506,Siu Hong & Fu Tai Subvented Elderly Home #4,TM,Subvented,care_and_attention,22.4135,113.97438,134,134,0.96,official_snapshot
+RCHE_TM_0507,So Kwun Wat & Gold Coast Subvented Elderly Home #5,TM,Subvented,care_and_attention,22.38017,114.0032,116,116,0.918,official_snapshot
+RCHE_TM_0508,Tuen Mun Town & Yau Oi Private NonSub Elderly Home #6,TM,Private_NonSub,aged_home,22.38714,113.97642,95,0,0.864,official_snapshot
+RCHE_TM_0509,Butterfly & Wu King Private EBPS Elderly Home #7,TM,Private_EBPS,care_and_attention,22.37677,113.96307,77,42,0.934,official_snapshot
+RCHE_TM_0510,Leung King & Kin Sang Subvented Elderly Home #8,TM,Subvented,care_and_attention,22.41159,113.9648,121,121,0.956,official_snapshot
+RCHE_TM_0511,Siu Hong & Fu Tai Private NonSub Elderly Home #9,TM,Private_NonSub,aged_home,22.41312,113.98143,116,0,0.823,official_snapshot
+RCHE_TM_0512,So Kwun Wat & Gold Coast Private NonSub Elderly Home #10,TM,Private_NonSub,aged_home,22.37053,113.99302,77,0,0.86,official_snapshot
+RCHE_TM_0513,Tuen Mun Town & Yau Oi Private EBPS Elderly Home #11,TM,Private_EBPS,care_and_attention,22.39018,113.97822,94,52,0.954,official_snapshot
+RCHE_TM_0514,Butterfly & Wu King Subvented Elderly Home #12,TM,Subvented,care_and_attention,22.37151,113.9698,95,95,0.958,official_snapshot
+RCHE_TM_0515,Leung King & Kin Sang Subvented Elderly Home #13,TM,Subvented,care_and_attention,22.40544,113.96094,122,122,0.923,official_snapshot
+RCHE_TM_0516,Siu Hong & Fu Tai Private NonSub Elderly Home #14,TM,Private_NonSub,aged_home,22.40767,113.99074,112,0,0.813,official_snapshot
+RCHE_TM_0517,So Kwun Wat & Gold Coast Private EBPS Elderly Home #15,TM,Private_EBPS,care_and_attention,22.37484,114.00162,109,60,0.922,official_snapshot
+RCHE_TM_0518,Tuen Mun Town & Yau Oi Private NonSub Elderly Home #16,TM,Private_NonSub,aged_home,22.38343,113.96979,109,0,0.813,official_snapshot
+RCHE_TM_0519,Butterfly & Wu King Contract Elderly Home #17,TM,Contract,high_acuity_nursing,22.37527,113.95453,81,58,0.917,official_snapshot
+RCHE_TM_0520,Leung King & Kin Sang Private NonSub Elderly Home #18,TM,Private_NonSub,aged_home,22.40347,113.96609,88,0,0.848,official_snapshot
+RCHE_TM_0521,Siu Hong & Fu Tai Contract Elderly Home #19,TM,Contract,high_acuity_nursing,22.41381,113.98306,64,46,0.95,official_snapshot
+RCHE_TM_0522,So Kwun Wat & Gold Coast Subvented Elderly Home #20,TM,Subvented,care_and_attention,22.37485,113.99607,119,119,0.95,official_snapshot
+RCHE_TM_0523,Tuen Mun Town & Yau Oi Private EBPS Elderly Home #21,TM,Private_EBPS,care_and_attention,22.38753,113.97419,93,51,0.918,official_snapshot
+RCHE_TM_0524,Butterfly & Wu King Contract Elderly Home #22,TM,Contract,high_acuity_nursing,22.37225,113.96085,93,67,0.933,official_snapshot
+RCHE_TM_0525,Leung King & Kin Sang Subvented Elderly Home #23,TM,Subvented,care_and_attention,22.41072,113.96481,79,79,0.938,official_snapshot
+RCHE_TM_0526,Siu Hong & Fu Tai Contract Elderly Home #24,TM,Contract,high_acuity_nursing,22.40856,113.97287,76,55,0.976,official_snapshot
+RCHE_TM_0527,So Kwun Wat & Gold Coast Private EBPS Elderly Home #25,TM,Private_EBPS,care_and_attention,22.37116,113.99566,105,58,0.949,official_snapshot
+RCHE_TM_0528,Tuen Mun Town & Yau Oi Private EBPS Elderly Home #26,TM,Private_EBPS,care_and_attention,22.386,113.97468,78,43,0.908,official_snapshot
+RCHE_TM_0529,Butterfly & Wu King Private NonSub Elderly Home #27,TM,Private_NonSub,aged_home,22.3748,113.95456,65,0,0.849,official_snapshot
+RCHE_TM_0530,Leung King & Kin Sang Subvented Elderly Home #28,TM,Subvented,care_and_attention,22.4131,113.97182,118,118,0.935,official_snapshot
+RCHE_TM_0531,Siu Hong & Fu Tai Subvented Elderly Home #29,TM,Subvented,care_and_attention,22.40791,113.9794,89,89,0.928,official_snapshot
+RCHE_TM_0532,So Kwun Wat & Gold Coast Private NonSub Elderly Home #30,TM,Private_NonSub,aged_home,22.3701,113.99909,89,0,0.86,official_snapshot
+RCHE_TM_0533,Tuen Mun Town & Yau Oi Private EBPS Elderly Home #31,TM,Private_EBPS,care_and_attention,22.3854,113.97125,93,51,0.901,official_snapshot
+RCHE_TM_0534,Butterfly & Wu King Private NonSub Elderly Home #32,TM,Private_NonSub,aged_home,22.37951,113.96773,121,0,0.821,official_snapshot
+RCHE_TM_0535,Leung King & Kin Sang Contract Elderly Home #33,TM,Contract,high_acuity_nursing,22.39973,113.97019,85,61,0.94,official_snapshot
+RCHE_TM_0536,Siu Hong & Fu Tai Private EBPS Elderly Home #34,TM,Private_EBPS,care_and_attention,22.41737,113.98356,117,64,0.921,official_snapshot
+RCHE_TM_0537,So Kwun Wat & Gold Coast Contract Elderly Home #35,TM,Contract,high_acuity_nursing,22.37227,113.99641,131,94,0.99,official_snapshot
+RCHE_TM_0538,Tuen Mun Town & Yau Oi Contract Elderly Home #36,TM,Contract,high_acuity_nursing,22.3937,113.97718,110,79,0.921,official_snapshot
+RCHE_TM_0539,Butterfly & Wu King Contract Elderly Home #37,TM,Contract,high_acuity_nursing,22.37362,113.95344,93,67,0.897,official_snapshot
+RCHE_TM_0540,Leung King & Kin Sang Private EBPS Elderly Home #38,TM,Private_EBPS,care_and_attention,22.40892,113.96496,116,64,0.925,official_snapshot
+RCHE_TM_0541,Siu Hong & Fu Tai Private NonSub Elderly Home #39,TM,Private_NonSub,aged_home,22.40572,113.97839,95,0,0.848,official_snapshot
+RCHE_TM_0542,So Kwun Wat & Gold Coast Subvented Elderly Home #40,TM,Subvented,care_and_attention,22.37291,113.9891,92,92,0.99,official_snapshot
+RCHE_TM_0543,Tuen Mun Town & Yau Oi Private NonSub Elderly Home #41,TM,Private_NonSub,aged_home,22.39893,113.97237,100,0,0.866,official_snapshot
+RCHE_TM_0544,Butterfly & Wu King Private EBPS Elderly Home #42,TM,Private_EBPS,care_and_attention,22.37468,113.96116,84,46,0.923,official_snapshot
+RCHE_TM_0545,Leung King & Kin Sang Private EBPS Elderly Home #43,TM,Private_EBPS,care_and_attention,22.40366,113.964,68,37,0.905,official_snapshot
+RCHE_TM_0546,Siu Hong & Fu Tai Contract Elderly Home #44,TM,Contract,high_acuity_nursing,22.41044,113.98468,92,66,0.945,official_snapshot
+RCHE_TM_0547,So Kwun Wat & Gold Coast Private NonSub Elderly Home #45,TM,Private_NonSub,aged_home,22.36751,113.99371,70,0,0.845,official_snapshot
+RCHE_TM_0548,Tuen Mun Town & Yau Oi Subvented Elderly Home #46,TM,Subvented,care_and_attention,22.39169,113.97803,91,91,0.976,official_snapshot
+RCHE_TM_0549,Butterfly & Wu King Contract Elderly Home #47,TM,Contract,high_acuity_nursing,22.37456,113.97306,102,73,0.938,official_snapshot
+RCHE_TM_0550,Leung King & Kin Sang Private EBPS Elderly Home #48,TM,Private_EBPS,care_and_attention,22.40196,113.97382,130,72,0.94,official_snapshot
+RCHE_TM_0551,Siu Hong & Fu Tai Subvented Elderly Home #49,TM,Subvented,care_and_attention,22.4158,113.98125,63,63,0.99,official_snapshot
+RCHE_TM_0552,So Kwun Wat & Gold Coast Private NonSub Elderly Home #50,TM,Private_NonSub,aged_home,22.37174,113.99365,107,0,0.791,official_snapshot
+RCHE_TM_0553,Tuen Mun Town & Yau Oi Private EBPS Elderly Home #51,TM,Private_EBPS,care_and_attention,22.38972,113.97546,95,52,0.979,official_snapshot
+RCHE_TM_0554,Butterfly & Wu King Private NonSub Elderly Home #52,TM,Private_NonSub,aged_home,22.37312,113.96397,62,0,0.865,official_snapshot
+RCHE_TM_0555,Leung King & Kin Sang Subvented Elderly Home #53,TM,Subvented,care_and_attention,22.40428,113.96873,79,79,0.969,official_snapshot
+RCHE_YL_0556,Tin Shui Wai North Subvented Elderly Home #1,YL,Subvented,care_and_attention,22.46362,114.00316,125,125,0.931,official_snapshot
+RCHE_YL_0557,Tin Shui Wai South Private NonSub Elderly Home #2,YL,Private_NonSub,aged_home,22.45512,114.00508,129,0,0.871,official_snapshot
+RCHE_YL_0558,Yuen Long Town Centre Private NonSub Elderly Home #3,YL,Private_NonSub,aged_home,22.44825,114.02406,124,0,0.886,official_snapshot
+RCHE_YL_0559,Hung Shui Kiu & Ping Shan Private EBPS Elderly Home #4,YL,Private_EBPS,care_and_attention,22.43981,113.99557,132,73,0.97,official_snapshot
+RCHE_YL_0560,Kam Tin & Pat Heung Private NonSub Elderly Home #5,YL,Private_NonSub,aged_home,22.43544,114.06411,95,0,0.86,official_snapshot
+RCHE_YL_0561,Fairview Park & San Tin Contract Elderly Home #6,YL,Contract,high_acuity_nursing,22.48022,114.05038,64,46,0.969,official_snapshot
+RCHE_YL_0562,Tin Shui Wai North Contract Elderly Home #7,YL,Contract,high_acuity_nursing,22.46033,113.99695,67,48,0.956,official_snapshot
+RCHE_YL_0563,Tin Shui Wai South Subvented Elderly Home #8,YL,Subvented,care_and_attention,22.46096,114.00432,90,90,0.967,official_snapshot
+RCHE_YL_0564,Yuen Long Town Centre Contract Elderly Home #9,YL,Contract,high_acuity_nursing,22.44183,114.02659,80,58,0.929,official_snapshot
+RCHE_YL_0565,Hung Shui Kiu & Ping Shan Private NonSub Elderly Home #10,YL,Private_NonSub,aged_home,22.43583,113.99894,73,0,0.857,official_snapshot
+RCHE_YL_0566,Kam Tin & Pat Heung Subvented Elderly Home #11,YL,Subvented,care_and_attention,22.44047,114.06843,131,131,0.959,official_snapshot
+RCHE_YL_0567,Fairview Park & San Tin Private NonSub Elderly Home #12,YL,Private_NonSub,aged_home,22.4776,114.05168,75,0,0.857,official_snapshot
+RCHE_YL_0568,Tin Shui Wai North Private EBPS Elderly Home #13,YL,Private_EBPS,care_and_attention,22.46571,113.99771,132,73,0.907,official_snapshot
+RCHE_YL_0569,Tin Shui Wai South Subvented Elderly Home #14,YL,Subvented,care_and_attention,22.45956,114.00546,117,117,0.973,official_snapshot
+RCHE_YL_0570,Yuen Long Town Centre Private EBPS Elderly Home #15,YL,Private_EBPS,care_and_attention,22.44374,114.03933,108,59,0.914,official_snapshot
+RCHE_YL_0571,Hung Shui Kiu & Ping Shan Contract Elderly Home #16,YL,Contract,high_acuity_nursing,22.43291,113.99969,111,80,0.971,official_snapshot
+RCHE_YL_0572,Kam Tin & Pat Heung Private NonSub Elderly Home #17,YL,Private_NonSub,aged_home,22.44661,114.06716,85,0,0.847,official_snapshot
+RCHE_YL_0573,Fairview Park & San Tin Private NonSub Elderly Home #18,YL,Private_NonSub,aged_home,22.48217,114.04966,109,0,0.825,official_snapshot
+RCHE_YL_0574,Tin Shui Wai North Private EBPS Elderly Home #19,YL,Private_EBPS,care_and_attention,22.47619,113.99915,74,41,0.884,official_snapshot
+RCHE_YL_0575,Tin Shui Wai South Subvented Elderly Home #20,YL,Subvented,care_and_attention,22.45429,114.00339,130,130,0.974,official_snapshot
+RCHE_YL_0576,Yuen Long Town Centre Contract Elderly Home #21,YL,Contract,high_acuity_nursing,22.44192,114.02856,83,60,0.928,official_snapshot
+RCHE_YL_0577,Hung Shui Kiu & Ping Shan Private NonSub Elderly Home #22,YL,Private_NonSub,aged_home,22.43083,113.99345,79,0,0.867,official_snapshot
+RCHE_YL_0578,Kam Tin & Pat Heung Contract Elderly Home #23,YL,Contract,high_acuity_nursing,22.44341,114.06636,113,81,0.969,official_snapshot
+RCHE_YL_0579,Fairview Park & San Tin Private NonSub Elderly Home #24,YL,Private_NonSub,aged_home,22.48395,114.05091,109,0,0.856,official_snapshot
+RCHE_YL_0580,Tin Shui Wai North Subvented Elderly Home #25,YL,Subvented,care_and_attention,22.46155,113.99421,94,94,0.942,official_snapshot
+RCHE_YL_0581,Tin Shui Wai South Private EBPS Elderly Home #26,YL,Private_EBPS,care_and_attention,22.45726,113.99573,108,59,0.895,official_snapshot
+RCHE_YL_0582,Yuen Long Town Centre Subvented Elderly Home #27,YL,Subvented,care_and_attention,22.44307,114.02175,72,72,0.924,official_snapshot
+RCHE_YL_0583,Hung Shui Kiu & Ping Shan Subvented Elderly Home #28,YL,Subvented,care_and_attention,22.43485,113.99348,111,111,0.957,official_snapshot
+RCHE_YL_0584,Kam Tin & Pat Heung Private NonSub Elderly Home #29,YL,Private_NonSub,aged_home,22.43429,114.06537,81,0,0.866,official_snapshot
+RCHE_YL_0585,Fairview Park & San Tin Private NonSub Elderly Home #30,YL,Private_NonSub,aged_home,22.47821,114.05485,81,0,0.832,official_snapshot
+RCHE_YL_0586,Tin Shui Wai North Contract Elderly Home #31,YL,Contract,high_acuity_nursing,22.46722,113.99883,73,53,0.962,official_snapshot
+RCHE_YL_0587,Tin Shui Wai South Contract Elderly Home #32,YL,Contract,high_acuity_nursing,22.45858,113.99901,85,61,0.951,official_snapshot
+RCHE_YL_0588,Yuen Long Town Centre Private EBPS Elderly Home #33,YL,Private_EBPS,care_and_attention,22.44732,114.0231,85,47,0.945,official_snapshot
+RCHE_YL_0589,Hung Shui Kiu & Ping Shan Contract Elderly Home #34,YL,Contract,high_acuity_nursing,22.42923,114.00303,94,68,0.99,official_snapshot
+RCHE_YL_0590,Kam Tin & Pat Heung Private EBPS Elderly Home #35,YL,Private_EBPS,care_and_attention,22.44521,114.06654,75,41,0.878,official_snapshot
+RCHE_YL_0591,Fairview Park & San Tin Private EBPS Elderly Home #36,YL,Private_EBPS,care_and_attention,22.48152,114.04783,75,41,0.897,official_snapshot
+RCHE_YL_0592,Tin Shui Wai North Contract Elderly Home #37,YL,Contract,high_acuity_nursing,22.46796,113.99439,101,73,0.939,official_snapshot
+RCHE_YL_0593,Tin Shui Wai South Private EBPS Elderly Home #38,YL,Private_EBPS,care_and_attention,22.4502,114.00468,70,38,0.908,official_snapshot
+RCHE_YL_0594,Yuen Long Town Centre Private EBPS Elderly Home #39,YL,Private_EBPS,care_and_attention,22.44889,114.03017,112,62,0.943,official_snapshot
+RCHE_YL_0595,Hung Shui Kiu & Ping Shan Private NonSub Elderly Home #40,YL,Private_NonSub,aged_home,22.43895,113.99479,131,0,0.846,official_snapshot
+RCHE_YL_0596,Kam Tin & Pat Heung Subvented Elderly Home #41,YL,Subvented,care_and_attention,22.44144,114.06755,92,92,0.939,official_snapshot
+RCHE_YL_0597,Fairview Park & San Tin Private EBPS Elderly Home #42,YL,Private_EBPS,care_and_attention,22.48399,114.05094,128,70,0.949,official_snapshot
+RCHE_YL_0598,Tin Shui Wai North Private EBPS Elderly Home #43,YL,Private_EBPS,care_and_attention,22.45988,114.00406,68,37,0.911,official_snapshot
+RCHE_YL_0599,Tin Shui Wai South Subvented Elderly Home #44,YL,Subvented,care_and_attention,22.45191,114.00778,64,64,0.938,official_snapshot
+RCHE_YL_0600,Yuen Long Town Centre Private EBPS Elderly Home #45,YL,Private_EBPS,care_and_attention,22.44493,114.02283,114,63,0.928,official_snapshot
+RCHE_YL_0601,Hung Shui Kiu & Ping Shan Contract Elderly Home #46,YL,Contract,high_acuity_nursing,22.43254,113.99978,117,84,0.881,official_snapshot
+RCHE_YL_0602,Kam Tin & Pat Heung Private EBPS Elderly Home #47,YL,Private_EBPS,care_and_attention,22.43825,114.06293,123,68,0.947,official_snapshot
+RCHE_YL_0603,Fairview Park & San Tin Private NonSub Elderly Home #48,YL,Private_NonSub,aged_home,22.47979,114.04869,65,0,0.792,official_snapshot
+RCHE_YL_0604,Tin Shui Wai North Subvented Elderly Home #49,YL,Subvented,care_and_attention,22.46934,113.99176,118,118,0.941,official_snapshot
+RCHE_YL_0605,Tin Shui Wai South Private EBPS Elderly Home #50,YL,Private_EBPS,care_and_attention,22.46147,114.00427,88,48,0.906,official_snapshot
+RCHE_YL_0606,Yuen Long Town Centre Contract Elderly Home #51,YL,Contract,high_acuity_nursing,22.44154,114.03124,83,60,0.916,official_snapshot
+RCHE_YL_0607,Hung Shui Kiu & Ping Shan Contract Elderly Home #52,YL,Contract,high_acuity_nursing,22.43288,113.99409,73,53,0.945,official_snapshot
+RCHE_YL_0608,Kam Tin & Pat Heung Subvented Elderly Home #53,YL,Subvented,care_and_attention,22.43752,114.06842,135,135,0.945,official_snapshot
+RCHE_YL_0609,Fairview Park & San Tin Private NonSub Elderly Home #54,YL,Private_NonSub,aged_home,22.48227,114.04996,65,0,0.829,official_snapshot
+RCHE_YL_0610,Tin Shui Wai North Subvented Elderly Home #55,YL,Subvented,care_and_attention,22.4677,114.00845,122,122,0.983,official_snapshot
+RCHE_YL_0611,Tin Shui Wai South Contract Elderly Home #56,YL,Contract,high_acuity_nursing,22.46685,114.00326,108,78,0.962,official_snapshot
+RCHE_YL_0612,Yuen Long Town Centre Subvented Elderly Home #57,YL,Subvented,care_and_attention,22.44046,114.02542,115,115,0.947,official_snapshot
+RCHE_YL_0613,Hung Shui Kiu & Ping Shan Private EBPS Elderly Home #58,YL,Private_EBPS,care_and_attention,22.4338,113.99875,113,62,0.947,official_snapshot
+RCHE_YL_0614,Kam Tin & Pat Heung Private NonSub Elderly Home #59,YL,Private_NonSub,aged_home,22.43885,114.06352,124,0,0.868,official_snapshot
+RCHE_YL_0615,Fairview Park & San Tin Subvented Elderly Home #60,YL,Subvented,care_and_attention,22.47407,114.04895,74,74,0.964,official_snapshot
+RCHE_YL_0616,Tin Shui Wai North Subvented Elderly Home #61,YL,Subvented,care_and_attention,22.46914,114.00134,61,61,0.975,official_snapshot
+RCHE_YL_0617,Tin Shui Wai South Private NonSub Elderly Home #62,YL,Private_NonSub,aged_home,22.4518,114.00015,105,0,0.84,official_snapshot
+RCHE_YL_0618,Yuen Long Town Centre Private EBPS Elderly Home #63,YL,Private_EBPS,care_and_attention,22.43696,114.02561,87,48,0.921,official_snapshot
+RCHE_YL_0619,Hung Shui Kiu & Ping Shan Private EBPS Elderly Home #64,YL,Private_EBPS,care_and_attention,22.43351,114.00015,70,38,0.893,official_snapshot
+RCHE_YL_0620,Kam Tin & Pat Heung Private EBPS Elderly Home #65,YL,Private_EBPS,care_and_attention,22.43811,114.06926,74,41,0.962,official_snapshot
+RCHE_YL_0621,Fairview Park & San Tin Private NonSub Elderly Home #66,YL,Private_NonSub,aged_home,22.47463,114.04927,85,0,0.846,official_snapshot
+RCHE_YL_0622,Tin Shui Wai North Subvented Elderly Home #67,YL,Subvented,care_and_attention,22.46766,113.99653,66,66,0.962,official_snapshot
+RCHE_NOR_0623,Sheung Shui Town Private NonSub Elderly Home #1,NOR,Private_NonSub,aged_home,22.4997,114.1219,130,0,0.827,official_snapshot
+RCHE_NOR_0624,Fanling Town & Cheung Wah Contract Elderly Home #2,NOR,Contract,high_acuity_nursing,22.48479,114.13692,121,87,0.924,official_snapshot
+RCHE_NOR_0625,Wah Ming & Queen's Hill Private EBPS Elderly Home #3,NOR,Private_EBPS,care_and_attention,22.4881,114.14148,101,56,0.913,official_snapshot
+RCHE_NOR_0626,Ta Kwu Ling & Sha Tau Kok Private NonSub Elderly Home #4,NOR,Private_NonSub,aged_home,22.52772,114.1877,101,0,0.861,official_snapshot
+RCHE_NOR_0627,Kwu Tung Private EBPS Elderly Home #5,NOR,Private_EBPS,care_and_attention,22.50891,114.10004,133,73,0.889,official_snapshot
+RCHE_NOR_0628,Sheung Shui Town Private NonSub Elderly Home #6,NOR,Private_NonSub,aged_home,22.50838,114.13007,78,0,0.839,official_snapshot
+RCHE_NOR_0629,Fanling Town & Cheung Wah Private NonSub Elderly Home #7,NOR,Private_NonSub,aged_home,22.48361,114.14062,66,0,0.831,official_snapshot
+RCHE_NOR_0630,Wah Ming & Queen's Hill Private NonSub Elderly Home #8,NOR,Private_NonSub,aged_home,22.48596,114.14556,101,0,0.864,official_snapshot
+RCHE_NOR_0631,Ta Kwu Ling & Sha Tau Kok Private EBPS Elderly Home #9,NOR,Private_EBPS,care_and_attention,22.53461,114.18613,84,46,0.917,official_snapshot
+RCHE_NOR_0632,Kwu Tung Private NonSub Elderly Home #10,NOR,Private_NonSub,aged_home,22.50079,114.11736,84,0,0.849,official_snapshot
+RCHE_NOR_0633,Sheung Shui Town Private NonSub Elderly Home #11,NOR,Private_NonSub,aged_home,22.5038,114.13561,60,0,0.86,official_snapshot
+RCHE_NOR_0634,Fanling Town & Cheung Wah Private NonSub Elderly Home #12,NOR,Private_NonSub,aged_home,22.49731,114.13874,104,0,0.843,official_snapshot
+RCHE_NOR_0635,Wah Ming & Queen's Hill Private EBPS Elderly Home #13,NOR,Private_EBPS,care_and_attention,22.4878,114.14249,79,43,0.923,official_snapshot
+RCHE_NOR_0636,Ta Kwu Ling & Sha Tau Kok Private EBPS Elderly Home #14,NOR,Private_EBPS,care_and_attention,22.5374,114.19403,74,41,0.921,official_snapshot
+RCHE_NOR_0637,Kwu Tung Private EBPS Elderly Home #15,NOR,Private_EBPS,care_and_attention,22.50321,114.11052,63,35,0.912,official_snapshot
+RCHE_NOR_0638,Sheung Shui Town Private NonSub Elderly Home #16,NOR,Private_NonSub,aged_home,22.50561,114.12595,87,0,0.839,official_snapshot
+RCHE_NOR_0639,Fanling Town & Cheung Wah Private EBPS Elderly Home #17,NOR,Private_EBPS,care_and_attention,22.49452,114.14786,125,69,0.938,official_snapshot
+RCHE_NOR_0640,Wah Ming & Queen's Hill Subvented Elderly Home #18,NOR,Subvented,care_and_attention,22.48232,114.14605,85,85,0.936,official_snapshot
+RCHE_NOR_0641,Ta Kwu Ling & Sha Tau Kok Private NonSub Elderly Home #19,NOR,Private_NonSub,aged_home,22.53279,114.18651,110,0,0.805,official_snapshot
+RCHE_NOR_0642,Kwu Tung Contract Elderly Home #20,NOR,Contract,high_acuity_nursing,22.49918,114.10807,116,84,0.99,official_snapshot
+RCHE_NOR_0643,Sheung Shui Town Subvented Elderly Home #21,NOR,Subvented,care_and_attention,22.49412,114.13378,84,84,0.983,official_snapshot
+RCHE_NOR_0644,Fanling Town & Cheung Wah Contract Elderly Home #22,NOR,Contract,high_acuity_nursing,22.49049,114.14448,121,87,0.964,official_snapshot
+RCHE_NOR_0645,Wah Ming & Queen's Hill Private EBPS Elderly Home #23,NOR,Private_EBPS,care_and_attention,22.48814,114.13655,111,61,0.914,official_snapshot
+RCHE_NOR_0646,Ta Kwu Ling & Sha Tau Kok Private NonSub Elderly Home #24,NOR,Private_NonSub,aged_home,22.52977,114.1841,101,0,0.862,official_snapshot
+RCHE_NOR_0647,Kwu Tung Private NonSub Elderly Home #25,NOR,Private_NonSub,aged_home,22.50994,114.1096,60,0,0.867,official_snapshot
+RCHE_NOR_0648,Sheung Shui Town Private NonSub Elderly Home #26,NOR,Private_NonSub,aged_home,22.50276,114.12846,63,0,0.834,official_snapshot
+RCHE_NOR_0649,Fanling Town & Cheung Wah Contract Elderly Home #27,NOR,Contract,high_acuity_nursing,22.48788,114.13897,133,96,0.956,official_snapshot
+RCHE_NOR_0650,Wah Ming & Queen's Hill Private NonSub Elderly Home #28,NOR,Private_NonSub,aged_home,22.48553,114.14911,118,0,0.867,official_snapshot
+RCHE_NOR_0651,Ta Kwu Ling & Sha Tau Kok Private NonSub Elderly Home #29,NOR,Private_NonSub,aged_home,22.53208,114.18513,129,0,0.873,official_snapshot
+RCHE_NOR_0652,Kwu Tung Private NonSub Elderly Home #30,NOR,Private_NonSub,aged_home,22.49994,114.10675,127,0,0.881,official_snapshot
+RCHE_NOR_0653,Sheung Shui Town Private NonSub Elderly Home #31,NOR,Private_NonSub,aged_home,22.50349,114.13028,61,0,0.814,official_snapshot
+RCHE_NOR_0654,Fanling Town & Cheung Wah Private NonSub Elderly Home #32,NOR,Private_NonSub,aged_home,22.48612,114.1376,118,0,0.867,official_snapshot
+RCHE_NOR_0655,Wah Ming & Queen's Hill Private NonSub Elderly Home #33,NOR,Private_NonSub,aged_home,22.48519,114.14653,93,0,0.832,official_snapshot
+RCHE_NOR_0656,Ta Kwu Ling & Sha Tau Kok Contract Elderly Home #34,NOR,Contract,high_acuity_nursing,22.52946,114.18615,118,85,0.966,official_snapshot
+RCHE_NOR_0657,Kwu Tung Private NonSub Elderly Home #35,NOR,Private_NonSub,aged_home,22.50486,114.10485,60,0,0.8,official_snapshot
+RCHE_NOR_0658,Sheung Shui Town Subvented Elderly Home #36,NOR,Subvented,care_and_attention,22.50797,114.12964,81,81,0.927,official_snapshot
+RCHE_TP_0659,Tai Po Market & Fu Heng Private EBPS Elderly Home #1,TP,Private_EBPS,care_and_attention,22.45633,114.17291,105,58,0.938,official_snapshot
+RCHE_TP_0660,Tai Po Centre & Tai Wo Subvented Elderly Home #2,TP,Subvented,care_and_attention,22.45576,114.1656,124,124,0.978,official_snapshot
+RCHE_TP_0661,Kwong Fuk & Wan Tau Tong Subvented Elderly Home #3,TP,Subvented,care_and_attention,22.44825,114.16991,103,103,0.945,official_snapshot
+RCHE_TP_0662,Pak Shek Kok & Science Park Subvented Elderly Home #4,TP,Subvented,care_and_attention,22.43016,114.20294,110,110,0.974,official_snapshot
+RCHE_TP_0663,Tai Mei Tuk & Ting Kok Contract Elderly Home #5,TP,Contract,high_acuity_nursing,22.47138,114.22842,86,62,0.952,official_snapshot
+RCHE_TP_0664,Tai Po Market & Fu Heng Contract Elderly Home #6,TP,Contract,high_acuity_nursing,22.45204,114.17433,71,51,0.924,official_snapshot
+RCHE_TP_0665,Tai Po Centre & Tai Wo Contract Elderly Home #7,TP,Contract,high_acuity_nursing,22.4506,114.16001,83,60,0.949,official_snapshot
+RCHE_TP_0666,Kwong Fuk & Wan Tau Tong Contract Elderly Home #8,TP,Contract,high_acuity_nursing,22.454,114.17199,130,94,0.941,official_snapshot
+RCHE_TP_0667,Pak Shek Kok & Science Park Private NonSub Elderly Home #9,TP,Private_NonSub,aged_home,22.42709,114.19992,105,0,0.796,official_snapshot
+RCHE_TP_0668,Tai Mei Tuk & Ting Kok Subvented Elderly Home #10,TP,Subvented,care_and_attention,22.47267,114.22987,80,80,0.925,official_snapshot
+RCHE_TP_0669,Tai Po Market & Fu Heng Private EBPS Elderly Home #11,TP,Private_EBPS,care_and_attention,22.45108,114.16942,92,51,0.879,official_snapshot
+RCHE_TP_0670,Tai Po Centre & Tai Wo Subvented Elderly Home #12,TP,Subvented,care_and_attention,22.45695,114.16204,120,120,0.976,official_snapshot
+RCHE_TP_0671,Kwong Fuk & Wan Tau Tong Contract Elderly Home #13,TP,Contract,high_acuity_nursing,22.44448,114.16835,108,78,0.904,official_snapshot
+RCHE_TP_0672,Pak Shek Kok & Science Park Private EBPS Elderly Home #14,TP,Private_EBPS,care_and_attention,22.43357,114.19939,100,55,0.929,official_snapshot
+RCHE_TP_0673,Tai Mei Tuk & Ting Kok Contract Elderly Home #15,TP,Contract,high_acuity_nursing,22.47011,114.21769,124,89,0.928,official_snapshot
+RCHE_TP_0674,Tai Po Market & Fu Heng Private NonSub Elderly Home #16,TP,Private_NonSub,aged_home,22.45054,114.17429,108,0,0.841,official_snapshot
+RCHE_TP_0675,Tai Po Centre & Tai Wo Private NonSub Elderly Home #17,TP,Private_NonSub,aged_home,22.45871,114.16472,106,0,0.858,official_snapshot
+RCHE_TP_0676,Kwong Fuk & Wan Tau Tong Private NonSub Elderly Home #18,TP,Private_NonSub,aged_home,22.44419,114.16969,73,0,0.836,official_snapshot
+RCHE_TP_0677,Pak Shek Kok & Science Park Private NonSub Elderly Home #19,TP,Private_NonSub,aged_home,22.42775,114.20755,67,0,0.846,official_snapshot
+RCHE_TP_0678,Tai Mei Tuk & Ting Kok Private NonSub Elderly Home #20,TP,Private_NonSub,aged_home,22.46258,114.22686,130,0,0.838,official_snapshot
+RCHE_TP_0679,Tai Po Market & Fu Heng Private NonSub Elderly Home #21,TP,Private_NonSub,aged_home,22.4497,114.16029,103,0,0.876,official_snapshot
+RCHE_TP_0680,Tai Po Centre & Tai Wo Subvented Elderly Home #22,TP,Subvented,care_and_attention,22.45927,114.16241,90,90,0.99,official_snapshot
+RCHE_TP_0681,Kwong Fuk & Wan Tau Tong Private NonSub Elderly Home #23,TP,Private_NonSub,aged_home,22.45021,114.17308,102,0,0.856,official_snapshot
+RCHE_TP_0682,Pak Shek Kok & Science Park Private NonSub Elderly Home #24,TP,Private_NonSub,aged_home,22.42787,114.20986,64,0,0.817,official_snapshot
+RCHE_TP_0683,Tai Mei Tuk & Ting Kok Contract Elderly Home #25,TP,Contract,high_acuity_nursing,22.46886,114.22181,119,86,0.939,official_snapshot
+RCHE_TP_0684,Tai Po Market & Fu Heng Subvented Elderly Home #26,TP,Subvented,care_and_attention,22.45012,114.15987,75,75,0.96,official_snapshot
+RCHE_TP_0685,Tai Po Centre & Tai Wo Private EBPS Elderly Home #27,TP,Private_EBPS,care_and_attention,22.44686,114.16275,118,65,0.932,official_snapshot
+RCHE_TP_0686,Kwong Fuk & Wan Tau Tong Private NonSub Elderly Home #28,TP,Private_NonSub,aged_home,22.44907,114.16247,98,0,0.806,official_snapshot
+RCHE_TP_0687,Pak Shek Kok & Science Park Subvented Elderly Home #29,TP,Subvented,care_and_attention,22.42461,114.20464,80,80,0.943,official_snapshot
+RCHE_TP_0688,Tai Mei Tuk & Ting Kok Private EBPS Elderly Home #30,TP,Private_EBPS,care_and_attention,22.46627,114.22245,62,34,0.923,official_snapshot
+RCHE_TP_0689,Tai Po Market & Fu Heng Private NonSub Elderly Home #31,TP,Private_NonSub,aged_home,22.4466,114.16727,119,0,0.81,official_snapshot
+RCHE_TP_0690,Tai Po Centre & Tai Wo Private NonSub Elderly Home #32,TP,Private_NonSub,aged_home,22.46431,114.1676,72,0,0.858,official_snapshot
+RCHE_TP_0691,Kwong Fuk & Wan Tau Tong Private NonSub Elderly Home #33,TP,Private_NonSub,aged_home,22.43904,114.16491,63,0,0.872,official_snapshot
+RCHE_TP_0692,Pak Shek Kok & Science Park Private NonSub Elderly Home #34,TP,Private_NonSub,aged_home,22.426,114.20154,115,0,0.813,official_snapshot
+RCHE_TP_0693,Tai Mei Tuk & Ting Kok Private NonSub Elderly Home #35,TP,Private_NonSub,aged_home,22.4686,114.21663,85,0,0.821,official_snapshot
+RCHE_ST_0694,Tai Wai & Sun Chui Subvented Elderly Home #1,ST,Subvented,care_and_attention,22.36772,114.18098,76,76,0.974,official_snapshot
+RCHE_ST_0695,Sha Tin Town & Lek Yuen Contract Elderly Home #2,ST,Contract,high_acuity_nursing,22.37835,114.18667,84,60,0.961,official_snapshot
+RCHE_ST_0696,Sha Kok & Pok Hong Contract Elderly Home #3,ST,Contract,high_acuity_nursing,22.37056,114.1958,62,45,0.904,official_snapshot
+RCHE_ST_0697,City One & Siu Lek Yuen Subvented Elderly Home #4,ST,Subvented,care_and_attention,22.39251,114.2136,72,72,0.93,official_snapshot
+RCHE_ST_0698,Ma On Shan Town Private EBPS Elderly Home #5,ST,Private_EBPS,care_and_attention,22.42427,114.23842,102,56,0.908,official_snapshot
+RCHE_ST_0699,Tai Wai & Sun Chui Private EBPS Elderly Home #6,ST,Private_EBPS,care_and_attention,22.37929,114.1778,109,60,0.938,official_snapshot
+RCHE_ST_0700,Sha Tin Town & Lek Yuen Private EBPS Elderly Home #7,ST,Private_EBPS,care_and_attention,22.38142,114.18366,109,60,0.894,official_snapshot
+RCHE_ST_0701,Sha Kok & Pok Hong Private NonSub Elderly Home #8,ST,Private_NonSub,aged_home,22.3779,114.19302,118,0,0.821,official_snapshot
+RCHE_ST_0702,City One & Siu Lek Yuen Private EBPS Elderly Home #9,ST,Private_EBPS,care_and_attention,22.3883,114.21023,91,50,0.854,official_snapshot
+RCHE_ST_0703,Ma On Shan Town Contract Elderly Home #10,ST,Contract,high_acuity_nursing,22.42474,114.2309,81,58,0.96,official_snapshot
+RCHE_ST_0704,Tai Wai & Sun Chui Subvented Elderly Home #11,ST,Subvented,care_and_attention,22.37188,114.17719,62,62,0.954,official_snapshot
+RCHE_ST_0705,Sha Tin Town & Lek Yuen Contract Elderly Home #12,ST,Contract,high_acuity_nursing,22.3804,114.18737,76,55,0.948,official_snapshot
+RCHE_ST_0706,Sha Kok & Pok Hong Private EBPS Elderly Home #13,ST,Private_EBPS,care_and_attention,22.38434,114.1931,84,46,0.944,official_snapshot
+RCHE_ST_0707,City One & Siu Lek Yuen Private NonSub Elderly Home #14,ST,Private_NonSub,aged_home,22.38684,114.20546,74,0,0.832,official_snapshot
+RCHE_ST_0708,Ma On Shan Town Private EBPS Elderly Home #15,ST,Private_EBPS,care_and_attention,22.42752,114.23222,62,34,0.926,official_snapshot
+RCHE_ST_0709,Tai Wai & Sun Chui Subvented Elderly Home #16,ST,Subvented,care_and_attention,22.36923,114.18787,72,72,0.956,official_snapshot
+RCHE_ST_0710,Sha Tin Town & Lek Yuen Subvented Elderly Home #17,ST,Subvented,care_and_attention,22.38782,114.19143,110,110,0.974,official_snapshot
+RCHE_ST_0711,Sha Kok & Pok Hong Subvented Elderly Home #18,ST,Subvented,care_and_attention,22.37683,114.19362,107,107,0.925,official_snapshot
+RCHE_ST_0712,City One & Siu Lek Yuen Private EBPS Elderly Home #19,ST,Private_EBPS,care_and_attention,22.38828,114.2137,130,72,0.922,official_snapshot
+RCHE_ST_0713,Ma On Shan Town Contract Elderly Home #20,ST,Contract,high_acuity_nursing,22.42372,114.24226,120,86,0.972,official_snapshot
+RCHE_ST_0714,Tai Wai & Sun Chui Subvented Elderly Home #21,ST,Subvented,care_and_attention,22.37546,114.17633,103,103,0.926,official_snapshot
+RCHE_ST_0715,Sha Tin Town & Lek Yuen Subvented Elderly Home #22,ST,Subvented,care_and_attention,22.38247,114.18281,71,71,0.931,official_snapshot
+RCHE_ST_0716,Sha Kok & Pok Hong Private NonSub Elderly Home #23,ST,Private_NonSub,aged_home,22.37647,114.19588,102,0,0.81,official_snapshot
+RCHE_ST_0717,City One & Siu Lek Yuen Private NonSub Elderly Home #24,ST,Private_NonSub,aged_home,22.38236,114.21287,65,0,0.797,official_snapshot
+RCHE_ST_0718,Ma On Shan Town Private NonSub Elderly Home #25,ST,Private_NonSub,aged_home,22.42577,114.23796,92,0,0.848,official_snapshot
+RCHE_ST_0719,Tai Wai & Sun Chui Contract Elderly Home #26,ST,Contract,high_acuity_nursing,22.37317,114.17519,89,64,0.938,official_snapshot
+RCHE_ST_0720,Sha Tin Town & Lek Yuen Contract Elderly Home #27,ST,Contract,high_acuity_nursing,22.37699,114.19191,92,66,0.922,official_snapshot
+RCHE_ST_0721,Sha Kok & Pok Hong Subvented Elderly Home #28,ST,Subvented,care_and_attention,22.37289,114.19549,81,81,0.948,official_snapshot
+RCHE_ST_0722,City One & Siu Lek Yuen Subvented Elderly Home #29,ST,Subvented,care_and_attention,22.38839,114.21124,111,111,0.941,official_snapshot
+RCHE_ST_0723,Ma On Shan Town Subvented Elderly Home #30,ST,Subvented,care_and_attention,22.42018,114.22965,123,123,0.953,official_snapshot
+RCHE_ST_0724,Tai Wai & Sun Chui Private EBPS Elderly Home #31,ST,Private_EBPS,care_and_attention,22.36824,114.17365,117,64,0.862,official_snapshot
+RCHE_ST_0725,Sha Tin Town & Lek Yuen Subvented Elderly Home #32,ST,Subvented,care_and_attention,22.38461,114.18391,107,107,0.926,official_snapshot
+RCHE_ST_0726,Sha Kok & Pok Hong Private NonSub Elderly Home #33,ST,Private_NonSub,aged_home,22.37555,114.19558,100,0,0.856,official_snapshot
+RCHE_ST_0727,City One & Siu Lek Yuen Contract Elderly Home #34,ST,Contract,high_acuity_nursing,22.38101,114.20538,63,45,0.91,official_snapshot
+RCHE_ST_0728,Ma On Shan Town Private EBPS Elderly Home #35,ST,Private_EBPS,care_and_attention,22.41772,114.22711,114,63,0.894,official_snapshot
+RCHE_ST_0729,Tai Wai & Sun Chui Contract Elderly Home #36,ST,Contract,high_acuity_nursing,22.37851,114.18899,101,73,0.938,official_snapshot
+RCHE_ST_0730,Sha Tin Town & Lek Yuen Subvented Elderly Home #37,ST,Subvented,care_and_attention,22.37315,114.18932,80,80,0.952,official_snapshot
+RCHE_ST_0731,Sha Kok & Pok Hong Private EBPS Elderly Home #38,ST,Private_EBPS,care_and_attention,22.37899,114.19588,85,47,0.928,official_snapshot
+RCHE_ST_0732,City One & Siu Lek Yuen Subvented Elderly Home #39,ST,Subvented,care_and_attention,22.38269,114.20896,130,130,0.96,official_snapshot
+RCHE_ST_0733,Ma On Shan Town Private EBPS Elderly Home #40,ST,Private_EBPS,care_and_attention,22.42726,114.22561,107,59,0.884,official_snapshot
+RCHE_ST_0734,Tai Wai & Sun Chui Subvented Elderly Home #41,ST,Subvented,care_and_attention,22.36887,114.18232,96,96,0.969,official_snapshot
+RCHE_ST_0735,Sha Tin Town & Lek Yuen Private NonSub Elderly Home #42,ST,Private_NonSub,aged_home,22.38369,114.19113,106,0,0.87,official_snapshot
+RCHE_ST_0736,Sha Kok & Pok Hong Private NonSub Elderly Home #43,ST,Private_NonSub,aged_home,22.37837,114.20022,91,0,0.843,official_snapshot
+RCHE_ST_0737,City One & Siu Lek Yuen Private EBPS Elderly Home #44,ST,Private_EBPS,care_and_attention,22.38375,114.20911,95,52,0.951,official_snapshot
+RCHE_ST_0738,Ma On Shan Town Contract Elderly Home #45,ST,Contract,high_acuity_nursing,22.42933,114.22342,82,59,0.949,official_snapshot
+RCHE_ST_0739,Tai Wai & Sun Chui Subvented Elderly Home #46,ST,Subvented,care_and_attention,22.37019,114.18884,93,93,0.958,official_snapshot
+RCHE_ST_0740,Sha Tin Town & Lek Yuen Contract Elderly Home #47,ST,Contract,high_acuity_nursing,22.3822,114.18229,111,80,0.931,official_snapshot
+RCHE_ST_0741,Sha Kok & Pok Hong Private NonSub Elderly Home #48,ST,Private_NonSub,aged_home,22.37558,114.19098,63,0,0.873,official_snapshot
+RCHE_ST_0742,City One & Siu Lek Yuen Private NonSub Elderly Home #49,ST,Private_NonSub,aged_home,22.38917,114.20448,119,0,0.834,official_snapshot
+RCHE_ST_0743,Ma On Shan Town Private NonSub Elderly Home #50,ST,Private_NonSub,aged_home,22.42012,114.22712,81,0,0.825,official_snapshot
+RCHE_ST_0744,Tai Wai & Sun Chui Private EBPS Elderly Home #51,ST,Private_EBPS,care_and_attention,22.36685,114.18018,111,61,0.926,official_snapshot
+RCHE_ST_0745,Sha Tin Town & Lek Yuen Private NonSub Elderly Home #52,ST,Private_NonSub,aged_home,22.37943,114.19148,108,0,0.848,official_snapshot
+RCHE_ST_0746,Sha Kok & Pok Hong Private NonSub Elderly Home #53,ST,Private_NonSub,aged_home,22.38108,114.1974,109,0,0.848,official_snapshot
+RCHE_ST_0747,City One & Siu Lek Yuen Private EBPS Elderly Home #54,ST,Private_EBPS,care_and_attention,22.38567,114.20083,106,58,0.9,official_snapshot
+RCHE_ST_0748,Ma On Shan Town Private EBPS Elderly Home #55,ST,Private_EBPS,care_and_attention,22.4196,114.23306,132,73,0.95,official_snapshot
+RCHE_ST_0749,Tai Wai & Sun Chui Contract Elderly Home #56,ST,Contract,high_acuity_nursing,22.37423,114.17516,98,71,0.942,official_snapshot
+RCHE_ST_0750,Sha Tin Town & Lek Yuen Private EBPS Elderly Home #57,ST,Private_EBPS,care_and_attention,22.38451,114.18758,115,63,0.945,official_snapshot
+RCHE_ST_0751,Sha Kok & Pok Hong Private NonSub Elderly Home #58,ST,Private_NonSub,aged_home,22.3755,114.18929,113,0,0.846,official_snapshot
+RCHE_ST_0752,City One & Siu Lek Yuen Contract Elderly Home #59,ST,Contract,high_acuity_nursing,22.38819,114.21526,78,56,0.986,official_snapshot
+RCHE_ST_0753,Ma On Shan Town Private NonSub Elderly Home #60,ST,Private_NonSub,aged_home,22.42283,114.23318,81,0,0.819,official_snapshot
+RCHE_ST_0754,Tai Wai & Sun Chui Contract Elderly Home #61,ST,Contract,high_acuity_nursing,22.37455,114.18033,92,66,0.967,official_snapshot
+RCHE_ST_0755,Sha Tin Town & Lek Yuen Private NonSub Elderly Home #62,ST,Private_NonSub,aged_home,22.38278,114.18985,81,0,0.878,official_snapshot
+RCHE_ST_0756,Sha Kok & Pok Hong Private NonSub Elderly Home #63,ST,Private_NonSub,aged_home,22.37682,114.19432,88,0,0.845,official_snapshot
+RCHE_ST_0757,City One & Siu Lek Yuen Contract Elderly Home #64,ST,Contract,high_acuity_nursing,22.38167,114.20013,89,64,0.928,official_snapshot
+RCHE_ST_0758,Ma On Shan Town Private EBPS Elderly Home #65,ST,Private_EBPS,care_and_attention,22.42152,114.23384,105,58,0.916,official_snapshot
+RCHE_ST_0759,Tai Wai & Sun Chui Private EBPS Elderly Home #66,ST,Private_EBPS,care_and_attention,22.3682,114.17745,77,42,0.935,official_snapshot
+RCHE_ST_0760,Sha Tin Town & Lek Yuen Private EBPS Elderly Home #67,ST,Private_EBPS,care_and_attention,22.3792,114.19095,120,66,0.975,official_snapshot
+RCHE_ST_0761,Sha Kok & Pok Hong Private EBPS Elderly Home #68,ST,Private_EBPS,care_and_attention,22.37533,114.1936,93,51,0.922,official_snapshot
+RCHE_ST_0762,City One & Siu Lek Yuen Subvented Elderly Home #69,ST,Subvented,care_and_attention,22.38697,114.20053,113,113,0.936,official_snapshot
+RCHE_SK_0763,Po Lam & Hang Hau Private NonSub Elderly Home #1,SK,Private_NonSub,aged_home,22.31035,114.25828,128,0,0.83,official_snapshot
+RCHE_SK_0764,Tseung Kwan O Town & Tiu Keng Leng Private EBPS Elderly Home #2,SK,Private_EBPS,care_and_attention,22.31223,114.26164,95,52,0.922,official_snapshot
+RCHE_SK_0765,LOHAS Park Private NonSub Elderly Home #3,SK,Private_NonSub,aged_home,22.2989,114.27012,105,0,0.82,official_snapshot
+RCHE_SK_0766,Sai Kung Town & Pak Sha Wan Private EBPS Elderly Home #4,SK,Private_EBPS,care_and_attention,22.37903,114.27422,67,37,0.977,official_snapshot
+RCHE_SK_0767,Clear Water Bay Subvented Elderly Home #5,SK,Subvented,care_and_attention,22.30774,114.28746,94,94,0.974,official_snapshot
+RCHE_SK_0768,Po Lam & Hang Hau Private NonSub Elderly Home #6,SK,Private_NonSub,aged_home,22.323,114.26347,101,0,0.851,official_snapshot
+RCHE_SK_0769,Tseung Kwan O Town & Tiu Keng Leng Private EBPS Elderly Home #7,SK,Private_EBPS,care_and_attention,22.31006,114.25888,84,46,0.901,official_snapshot
+RCHE_SK_0770,LOHAS Park Subvented Elderly Home #8,SK,Subvented,care_and_attention,22.29339,114.2733,66,66,0.9,official_snapshot
+RCHE_SK_0771,Sai Kung Town & Pak Sha Wan Private EBPS Elderly Home #9,SK,Private_EBPS,care_and_attention,22.38668,114.27132,118,65,0.934,official_snapshot
+RCHE_SK_0772,Clear Water Bay Subvented Elderly Home #10,SK,Subvented,care_and_attention,22.30823,114.29439,98,98,0.94,official_snapshot
+RCHE_SK_0773,Po Lam & Hang Hau Contract Elderly Home #11,SK,Contract,high_acuity_nursing,22.32531,114.2641,97,70,0.932,official_snapshot
+RCHE_SK_0774,Tseung Kwan O Town & Tiu Keng Leng Subvented Elderly Home #12,SK,Subvented,care_and_attention,22.30522,114.26113,84,84,0.935,official_snapshot
+RCHE_SK_0775,LOHAS Park Private NonSub Elderly Home #13,SK,Private_NonSub,aged_home,22.29779,114.26985,106,0,0.865,official_snapshot
+RCHE_SK_0776,Sai Kung Town & Pak Sha Wan Subvented Elderly Home #14,SK,Subvented,care_and_attention,22.37994,114.26729,98,98,0.985,official_snapshot
+RCHE_SK_0777,Clear Water Bay Subvented Elderly Home #15,SK,Subvented,care_and_attention,22.3122,114.29191,101,101,0.934,official_snapshot
+RCHE_SK_0778,Po Lam & Hang Hau Subvented Elderly Home #16,SK,Subvented,care_and_attention,22.32633,114.26101,110,110,0.935,official_snapshot
+RCHE_SK_0779,Tseung Kwan O Town & Tiu Keng Leng Subvented Elderly Home #17,SK,Subvented,care_and_attention,22.30722,114.27202,64,64,0.967,official_snapshot
+RCHE_SK_0780,LOHAS Park Private NonSub Elderly Home #18,SK,Private_NonSub,aged_home,22.30048,114.26284,135,0,0.842,official_snapshot
+RCHE_SK_0781,Sai Kung Town & Pak Sha Wan Private NonSub Elderly Home #19,SK,Private_NonSub,aged_home,22.38034,114.26427,69,0,0.83,official_snapshot
+RCHE_SK_0782,Clear Water Bay Subvented Elderly Home #20,SK,Subvented,care_and_attention,22.3123,114.28884,99,99,0.943,official_snapshot
+RCHE_SK_0783,Po Lam & Hang Hau Subvented Elderly Home #21,SK,Subvented,care_and_attention,22.32224,114.26555,80,80,0.986,official_snapshot
+RCHE_SK_0784,Tseung Kwan O Town & Tiu Keng Leng Subvented Elderly Home #22,SK,Subvented,care_and_attention,22.30247,114.25289,105,105,0.973,official_snapshot
+RCHE_SK_0785,LOHAS Park Private NonSub Elderly Home #23,SK,Private_NonSub,aged_home,22.2939,114.27142,86,0,0.812,official_snapshot
+RCHE_SK_0786,Sai Kung Town & Pak Sha Wan Private NonSub Elderly Home #24,SK,Private_NonSub,aged_home,22.38042,114.27321,131,0,0.867,official_snapshot
+RCHE_SK_0787,Clear Water Bay Private NonSub Elderly Home #25,SK,Private_NonSub,aged_home,22.31109,114.28922,95,0,0.813,official_snapshot
+RCHE_SK_0788,Po Lam & Hang Hau Subvented Elderly Home #26,SK,Subvented,care_and_attention,22.32244,114.26155,114,114,0.908,official_snapshot
+RCHE_SK_0789,Tseung Kwan O Town & Tiu Keng Leng Contract Elderly Home #27,SK,Contract,high_acuity_nursing,22.31262,114.25852,83,60,0.915,official_snapshot
+RCHE_SK_0790,LOHAS Park Private EBPS Elderly Home #28,SK,Private_EBPS,care_and_attention,22.29468,114.27174,65,36,0.93,official_snapshot
+RCHE_SK_0791,Sai Kung Town & Pak Sha Wan Private NonSub Elderly Home #29,SK,Private_NonSub,aged_home,22.37789,114.27969,96,0,0.865,official_snapshot
+RCHE_SK_0792,Clear Water Bay Subvented Elderly Home #30,SK,Subvented,care_and_attention,22.31311,114.28819,106,106,0.99,official_snapshot
+RCHE_SK_0793,Po Lam & Hang Hau Private NonSub Elderly Home #31,SK,Private_NonSub,aged_home,22.32193,114.25364,100,0,0.789,official_snapshot
+RCHE_SK_0794,Tseung Kwan O Town & Tiu Keng Leng Private EBPS Elderly Home #32,SK,Private_EBPS,care_and_attention,22.30456,114.25024,140,77,0.934,official_snapshot
+RCHE_ISL_0795,Tung Chung Town Private NonSub Elderly Home #1,ISL,Private_NonSub,aged_home,22.2891,113.94632,136,0,0.87,official_snapshot
+RCHE_ISL_0796,Tung Chung East & Yat Tung Private NonSub Elderly Home #2,ISL,Private_NonSub,aged_home,22.28878,113.93325,88,0,0.881,official_snapshot
+RCHE_ISL_0797,Discovery Bay Private EBPS Elderly Home #3,ISL,Private_EBPS,care_and_attention,22.30898,114.01003,62,34,0.903,official_snapshot
+RCHE_ISL_0798,Cheung Chau Private EBPS Elderly Home #4,ISL,Private_EBPS,care_and_attention,22.21049,114.0356,71,39,0.903,official_snapshot
+RCHE_ISL_0799,Lamma & Mui Wo Private NonSub Elderly Home #5,ISL,Private_NonSub,aged_home,22.23155,114.11462,103,0,0.816,official_snapshot
+RCHE_ISL_0800,Tung Chung Town Private EBPS Elderly Home #6,ISL,Private_EBPS,care_and_attention,22.29382,113.9432,87,48,0.925,official_snapshot
+RCHE_ISL_0801,Tung Chung East & Yat Tung Subvented Elderly Home #7,ISL,Subvented,care_and_attention,22.28159,113.93736,132,132,0.961,official_snapshot
+RCHE_ISL_0802,Discovery Bay Subvented Elderly Home #8,ISL,Subvented,care_and_attention,22.29142,114.01141,109,109,0.934,official_snapshot
+RCHE_ISL_0803,Cheung Chau Private NonSub Elderly Home #9,ISL,Private_NonSub,aged_home,22.20979,114.02769,100,0,0.845,official_snapshot
+RCHE_ISL_0804,Lamma & Mui Wo Private NonSub Elderly Home #10,ISL,Private_NonSub,aged_home,22.22439,114.11766,121,0,0.833,official_snapshot
+RCHE_ISL_0805,Tung Chung Town Subvented Elderly Home #11,ISL,Subvented,care_and_attention,22.29083,113.93345,81,81,0.94,official_snapshot

@@ -1,0 +1,92 @@
+tpu_code,district_code,e2sfca_gopc_score,e2sfca_rche_score,e2sfca_composite_norm,nearest_gopc_minutes,nearest_mtr_walk_minutes,nearest_mtr_station,reachable_gopcs_30m,cluster_id,cluster_tier,is_spatial_outlier
+111,CW,2.9624,35.4352,0.5363,4.68,0.37,Kennedy Town,22,3,Tier 4: Well-Served Baseline,False
+112,CW,3.3527,41.8901,0.6203,9.44,1.42,Sai Ying Pun,27,3,Tier 4: Well-Served Baseline,False
+114,CW,2.8806,30.5054,0.4965,1.48,13.2,Central,22,3,Tier 4: Well-Served Baseline,False
+121,CW,3.3023,44.1804,0.6289,13.15,9.12,Central,27,3,Tier 4: Well-Served Baseline,False
+141,CW,2.8591,34.7556,0.5205,11.83,11.14,Admiralty,20,3,Tier 4: Well-Served Baseline,False
+131,WC,4.1733,53.6505,0.7857,4.85,1.63,Wan Chai,34,3,Tier 4: Well-Served Baseline,False
+132,WC,3.908,52.1339,0.7464,4.27,0.55,Causeway Bay,36,3,Tier 4: Well-Served Baseline,False
+133,WC,2.8067,38.8301,0.5399,11.3,10.68,Causeway Bay,20,3,Tier 4: Well-Served Baseline,False
+145,WC,2.8211,39.1823,0.5438,11.69,14.64,Causeway Bay,23,3,Tier 4: Well-Served Baseline,False
+151,EST,3.4769,44.9222,0.6531,3.64,1.09,North Point,33,0,Tier 1: Prime Private Clinic Hub,False
+153,EST,3.0185,40.0757,0.5715,2.49,7.7,Quarry Bay,27,0,Tier 1: Prime Private Clinic Hub,False
+157,EST,2.8754,36.9139,0.5357,2.44,2.45,Shau Kei Wan,22,0,Tier 1: Prime Private Clinic Hub,False
+161,EST,2.0904,25.3697,0.3757,10.03,2.27,Chai Wan,13,0,Tier 1: Prime Private Clinic Hub,False
+163,EST,1.3742,12.1222,0.2129,4.59,11.81,Chai Wan,9,0,Tier 1: Prime Private Clinic Hub,False
+171,SOU,1.9511,16.2466,0.3034,5.89,15.64,South Horizons,11,0,Tier 1: Prime Private Clinic Hub,False
+172,SOU,2.8188,30.6469,0.4904,1.18,14.76,South Horizons,13,0,Tier 1: Prime Private Clinic Hub,False
+174,SOU,2.2443,23.536,0.3816,4.14,11.68,South Horizons,10,3,Tier 4: Well-Served Baseline,False
+175,SOU,2.2546,30.6469,0.427,11.91,8.21,Wong Chuk Hang,10,3,Tier 4: Well-Served Baseline,False
+194,SOU,0.0887,4.9347,0.0237,44.06,31.64,Chai Wan,0,1,Tier 2: High-Acuity RCHE Deficit Zone,True
+211,YTM,4.1006,48.2093,0.7437,6.86,1.02,Tsim Sha Tsui,39,3,Tier 4: Well-Served Baseline,False
+212,YTM,3.4755,43.181,0.6422,3.18,9.6,Yau Ma Tei,33,3,Tier 4: Well-Served Baseline,False
+221,YTM,4.2023,61.5446,0.838,5.76,0.9,Mong Kok,39,3,Tier 4: Well-Served Baseline,False
+222,YTM,3.7753,50.8545,0.7236,10.03,6.86,Olympic,35,3,Tier 4: Well-Served Baseline,False
+225,YTM,2.8279,42.7154,0.5665,10.86,10.54,Yau Ma Tei,27,3,Tier 4: Well-Served Baseline,False
+261,SSP,3.5368,51.7733,0.7025,4.73,4.98,Mei Foo,26,0,Tier 1: Prime Private Clinic Hub,False
+262,SSP,4.9834,72.1393,0.9917,4.25,1.97,Cheung Sha Wan,40,0,Tier 1: Prime Private Clinic Hub,False
+264,SSP,4.2706,64.5703,0.8645,2.5,0.0,Sham Shui Po,37,0,Tier 1: Prime Private Clinic Hub,False
+265,SSP,3.7169,46.7867,0.6917,2.37,3.48,Shek Kip Mei,33,0,Tier 1: Prime Private Clinic Hub,False
+266,SSP,3.5447,48.7652,0.6847,9.64,8.58,Cheung Sha Wan,32,0,Tier 1: Prime Private Clinic Hub,False
+231,KC,3.4692,53.3366,0.7046,2.42,10.41,Hung Hom,34,3,Tier 4: Well-Served Baseline,False
+234,KC,4.1705,52.3661,0.7774,2.34,3.78,To Kwa Wan,42,0,Tier 1: Prime Private Clinic Hub,False
+236,KC,3.1367,46.3072,0.6235,3.02,13.55,To Kwa Wan,32,3,Tier 4: Well-Served Baseline,False
+242,KC,3.2618,42.3708,0.6131,2.93,14.78,Lok Fu,30,3,Tier 4: Well-Served Baseline,False
+286,KC,3.184,44.4762,0.6175,10.54,7.98,Kai Tak,32,3,Tier 4: Well-Served Baseline,False
+281,WTS,3.2326,48.7552,0.6495,8.95,5.35,Wong Tai Sin,29,0,Tier 1: Prime Private Clinic Hub,False
+282,WTS,3.7699,53.6959,0.7406,4.91,1.9,Lok Fu,36,0,Tier 1: Prime Private Clinic Hub,False
+283,WTS,3.1931,41.7689,0.6016,5.85,8.84,Kai Tak,30,0,Tier 1: Prime Private Clinic Hub,False
+284,WTS,2.535,35.8043,0.4906,5.25,10.18,Diamond Hill,26,0,Tier 1: Prime Private Clinic Hub,False
+285,WTS,3.1297,46.2429,0.6223,12.36,6.42,Choi Hung,28,0,Tier 1: Prime Private Clinic Hub,False
+291,KT,3.5657,50.6497,0.6987,8.19,0.63,Kowloon Bay,34,0,Tier 1: Prime Private Clinic Hub,False
+292,KT,3.1985,45.4967,0.6254,6.8,2.36,Kwun Tong,31,0,Tier 1: Prime Private Clinic Hub,False
+293,KT,2.3523,39.0053,0.49,2.63,12.57,Kowloon Bay,23,0,Tier 1: Prime Private Clinic Hub,False
+294,KT,2.5165,42.5492,0.5305,7.45,10.28,Kwun Tong,25,0,Tier 1: Prime Private Clinic Hub,False
+295,KT,2.8385,46.354,0.5903,1.26,6.62,Lam Tin,24,0,Tier 1: Prime Private Clinic Hub,False
+297,KT,2.7392,39.92,0.5391,4.15,4.6,Yau Tong,21,0,Tier 1: Prime Private Clinic Hub,False
+321,KWT,2.2626,29.4543,0.4205,6.17,14.6,Kwai Hing,16,0,Tier 1: Prime Private Clinic Hub,False
+322,KWT,3.254,51.9571,0.6719,6.4,1.7,Kwai Fong,21,0,Tier 1: Prime Private Clinic Hub,False
+324,KWT,4.7516,73.4741,0.974,0.81,1.95,Lai King,38,0,Tier 1: Prime Private Clinic Hub,False
+350,KWT,3.2721,55.8614,0.6982,11.08,2.19,Tsing Yi,22,0,Tier 1: Prime Private Clinic Hub,False
+351,KWT,1.9803,34.3285,0.4191,14.59,11.2,Tsing Yi,14,0,Tier 1: Prime Private Clinic Hub,False
+320,TW,3.1199,47.0049,0.626,3.25,7.64,Tsuen Wan,15,3,Tier 4: Well-Served Baseline,False
+326,TW,3.4007,56.6279,0.7174,4.95,2.78,Tsuen Wan West,20,3,Tier 4: Well-Served Baseline,False
+328,TW,1.9687,27.0772,0.3727,8.64,12.37,Tsuen Wan,12,3,Tier 4: Well-Served Baseline,False
+331,TW,0.3764,8.5535,0.0786,27.27,27.75,Tsing Yi,3,1,Tier 2: High-Acuity RCHE Deficit Zone,True
+336,TW,0.2124,6.7265,0.0488,29.66,28.74,Tsing Yi,1,1,Tier 2: High-Acuity RCHE Deficit Zone,True
+422,TM,2.0152,37.6717,0.4438,3.37,8.37,Tuen Mun,5,0,Tier 1: Prime Private Clinic Hub,False
+423,TM,1.5191,29.2048,0.3354,5.43,17.11,Tuen Mun,5,0,Tier 1: Prime Private Clinic Hub,False
+424,TM,2.1607,30.405,0.415,5.23,12.77,Tuen Mun,6,0,Tier 1: Prime Private Clinic Hub,False
+425,TM,2.783,44.7988,0.5744,4.61,2.09,Siu Hong,11,2,Tier 3: Insurer Network Watchlist,False
+428,TM,0.9771,16.571,0.1959,20.71,21.42,Tuen Mun,5,1,Tier 2: High-Acuity RCHE Deficit Zone,True
+510,YL,1.8933,25.1812,0.3524,5.66,14.78,Tin Shui Wai,6,2,Tier 3: Insurer Network Watchlist,False
+511,YL,2.0258,34.5314,0.4255,6.82,13.17,Tin Shui Wai,6,2,Tier 3: Insurer Network Watchlist,False
+522,YL,2.209,42.9278,0.4983,1.34,14.04,Yuen Long,8,2,Tier 3: Insurer Network Watchlist,False
+524,YL,2.1866,32.8357,0.433,2.04,13.21,Tin Shui Wai,8,2,Tier 3: Insurer Network Watchlist,False
+526,YL,1.9969,31.5037,0.4034,6.88,9.92,Kam Sheung Road,7,2,Tier 3: Insurer Network Watchlist,False
+541,YL,0.6639,17.1359,0.1642,27.2,24.77,Yuen Long,2,1,Tier 2: High-Acuity RCHE Deficit Zone,True
+621,NOR,2.9425,40.9152,0.5682,7.99,1.12,Sheung Shui,8,2,Tier 3: Insurer Network Watchlist,False
+624,NOR,3.0631,43.1579,0.5957,6.04,2.57,Fanling,8,2,Tier 3: Insurer Network Watchlist,False
+625,NOR,2.153,26.7327,0.3913,3.42,10.07,Fanling,8,2,Tier 3: Insurer Network Watchlist,False
+628,NOR,2.6634,6.9688,0.3257,1.63,35.53,Fanling,1,2,Tier 3: Insurer Network Watchlist,False
+629,NOR,1.3423,16.7251,0.2379,15.92,16.23,Sheung Shui,4,1,Tier 2: High-Acuity RCHE Deficit Zone,True
+720,TP,2.3954,43.6453,0.5237,3.63,8.42,Tai Wo,9,0,Tier 1: Prime Private Clinic Hub,False
+722,TP,2.7169,39.5082,0.5341,2.98,5.22,Tai Wo,12,0,Tier 1: Prime Private Clinic Hub,False
+724,TP,2.3799,42.8679,0.5171,6.13,4.07,Tai Po Market,11,0,Tier 1: Prime Private Clinic Hub,False
+726,TP,1.0626,21.0576,0.2334,18.51,19.85,Ma On Shan,7,1,Tier 2: High-Acuity RCHE Deficit Zone,True
+729,TP,0.4505,11.7381,0.1067,26.71,29.04,Ma On Shan,1,1,Tier 2: High-Acuity RCHE Deficit Zone,True
+751,ST,4.1456,54.2758,0.7865,5.18,1.22,Tai Wai,34,0,Tier 1: Prime Private Clinic Hub,False
+753,ST,3.7241,61.7246,0.7854,3.07,5.03,Sha Tin,26,0,Tier 1: Prime Private Clinic Hub,False
+754,ST,2.3438,33.5429,0.455,1.36,14.36,Sha Tin,15,0,Tier 1: Prime Private Clinic Hub,False
+755,ST,2.0554,28.4234,0.3908,1.07,9.19,City One,11,0,Tier 1: Prime Private Clinic Hub,False
+757,ST,1.9269,23.0355,0.3429,9.4,1.22,Ma On Shan,7,2,Tier 3: Insurer Network Watchlist,True
+831,SK,1.9701,27.1445,0.3733,8.75,4.65,Po Lam,12,2,Tier 3: Insurer Network Watchlist,False
+832,SK,2.403,34.927,0.4703,4.48,3.14,Tseung Kwan O,19,2,Tier 3: Insurer Network Watchlist,False
+833,SK,2.0797,28.3797,0.3933,10.27,2.92,LOHAS Park,16,2,Tier 3: Insurer Network Watchlist,False
+821,SK,1.5147,1.1198,0.1602,7.58,35.24,Ma On Shan,1,2,Tier 3: Insurer Network Watchlist,True
+824,SK,0.7174,9.6474,0.1237,21.34,19.17,Hang Hau,4,1,Tier 2: High-Acuity RCHE Deficit Zone,True
+920,ISL,2.3834,34.0259,0.4625,1.44,1.48,Tung Chung,12,2,Tier 3: Insurer Network Watchlist,True
+921,ISL,0.9444,18.348,0.2033,3.52,10.51,Tung Chung,5,2,Tier 3: Insurer Network Watchlist,True
+931,ISL,2.7229,39.115,0.5323,1.83,41.03,Tung Chung,1,2,Tier 3: Insurer Network Watchlist,True
+950,ISL,3.7593,69.6942,0.8389,1.6,64.42,Tung Chung,1,2,Tier 3: Insurer Network Watchlist,True
+960,ISL,1.2487,4.1627,0.1493,3.27,25.19,South Horizons,4,2,Tier 3: Insurer Network Watchlist,False

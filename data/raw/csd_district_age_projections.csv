@@ -1,0 +1,145 @@
+district_code,district_name,district_name_zh,region,ha_cluster,year,pop_total,pop_under_65,pop_65_74,pop_75_84,pop_85_plus,pop_65_plus,elderly_share_pct,super_aged_85_share_pct,median_household_income_hkd,data_source_type
+CW,Central and Western,中西區,Hong Kong Island,HKWC,2024,236800,182810,28416,17049,8525,53990,22.8,3.6,42500,official_snapshot
+CW,Central and Western,中西區,Hong Kong Island,HKWC,2025,236326,180500,28890,17934,9002,55826,23.62,3.81,42500,official_snapshot
+CW,Central and Western,中西區,Hong Kong Island,HKWC,2026,235854,178130,29365,18853,9506,57724,24.47,4.03,42500,official_snapshot
+CW,Central and Western,中西區,Hong Kong Island,HKWC,2027,235382,175695,29838,19810,10039,59687,25.36,4.26,42500,calibrated_estimate
+CW,Central and Western,中西區,Hong Kong Island,HKWC,2028,234911,173195,30311,20804,10601,61716,26.27,4.51,42500,calibrated_estimate
+CW,Central and Western,中西區,Hong Kong Island,HKWC,2029,234441,170627,30783,21837,11194,63814,27.22,4.77,42500,calibrated_estimate
+CW,Central and Western,中西區,Hong Kong Island,HKWC,2030,233973,167989,31252,22911,11821,65984,28.2,5.05,42500,calibrated_estimate
+CW,Central and Western,中西區,Hong Kong Island,HKWC,2031,233505,165277,31719,24026,12483,68228,29.22,5.35,42500,calibrated_estimate
+WC,Wan Chai,灣仔區,Hong Kong Island,HKEC,2024,167200,126905,20900,12540,6855,40295,24.1,4.1,41800,official_snapshot
+WC,Wan Chai,灣仔區,Hong Kong Island,HKEC,2025,166698,125073,21208,13164,7253,41625,24.97,4.35,41800,official_snapshot
+WC,Wan Chai,灣仔區,Hong Kong Island,HKEC,2026,166198,123199,21514,13812,7673,42999,25.87,4.62,41800,official_snapshot
+WC,Wan Chai,灣仔區,Hong Kong Island,HKEC,2027,165700,121282,21816,14483,8119,44418,26.81,4.9,41800,calibrated_estimate
+WC,Wan Chai,灣仔區,Hong Kong Island,HKEC,2028,165203,119320,22115,15179,8589,45883,27.77,5.2,41800,calibrated_estimate
+WC,Wan Chai,灣仔區,Hong Kong Island,HKEC,2029,164707,117310,22411,15898,9088,47397,28.78,5.52,41800,calibrated_estimate
+WC,Wan Chai,灣仔區,Hong Kong Island,HKEC,2030,164213,115251,22703,16644,9615,48962,29.82,5.86,41800,calibrated_estimate
+WC,Wan Chai,灣仔區,Hong Kong Island,HKEC,2031,163720,113143,22990,17415,10172,50577,30.89,6.21,41800,calibrated_estimate
+EST,Eastern,東區,Hong Kong Island,HKEC,2024,525400,386694,72571,43543,22592,138706,26.4,4.3,34200,official_snapshot
+EST,Eastern,東區,Hong Kong Island,HKEC,2025,523298,379183,74088,45989,24038,144115,27.54,4.59,34200,official_snapshot
+EST,Eastern,東區,Hong Kong Island,HKEC,2026,521205,371469,75613,48546,25577,149736,28.73,4.91,34200,official_snapshot
+EST,Eastern,東區,Hong Kong Island,HKEC,2027,519120,363545,77146,51216,27213,155575,29.97,5.24,34200,calibrated_estimate
+EST,Eastern,東區,Hong Kong Island,HKEC,2028,517044,355401,78684,54004,28955,161643,31.26,5.6,34200,calibrated_estimate
+EST,Eastern,東區,Hong Kong Island,HKEC,2029,514976,347029,80226,56913,30808,167947,32.61,5.98,34200,calibrated_estimate
+EST,Eastern,東區,Hong Kong Island,HKEC,2030,512916,338419,81771,59946,32780,174497,34.02,6.39,34200,calibrated_estimate
+EST,Eastern,東區,Hong Kong Island,HKEC,2031,510864,329562,83315,63109,34878,181302,35.49,6.83,34200,calibrated_estimate
+SOU,Southern,南區,Hong Kong Island,HKWC,2024,263500,197888,34585,20751,10276,65612,24.9,3.9,35600,official_snapshot
+SOU,Southern,南區,Hong Kong Island,HKWC,2025,262973,194934,35253,21883,10903,68039,25.87,4.15,35600,official_snapshot
+SOU,Southern,南區,Hong Kong Island,HKWC,2026,262447,191890,35924,23065,11568,70557,26.88,4.41,35600,official_snapshot
+SOU,Southern,南區,Hong Kong Island,HKWC,2027,261922,188755,36597,24296,12274,73167,27.93,4.69,35600,calibrated_estimate
+SOU,Southern,南區,Hong Kong Island,HKWC,2028,261398,185524,37271,25580,13023,75874,29.03,4.98,35600,calibrated_estimate
+SOU,Southern,南區,Hong Kong Island,HKWC,2029,260876,182194,37946,26919,13817,78682,30.16,5.3,35600,calibrated_estimate
+SOU,Southern,南區,Hong Kong Island,HKWC,2030,260354,178761,38620,28313,14660,81593,31.34,5.63,35600,calibrated_estimate
+SOU,Southern,南區,Hong Kong Island,HKWC,2031,259833,175221,39294,29764,15554,84612,32.56,5.99,35600,calibrated_estimate
+YTM,Yau Tsim Mong,油尖旺區,Kowloon,KCC,2024,306400,239298,35236,21142,10724,67102,21.9,3.5,29500,official_snapshot
+YTM,Yau Tsim Mong,油尖旺區,Kowloon,KCC,2025,306706,237189,35911,22292,11314,69517,22.67,3.69,29500,official_snapshot
+YTM,Yau Tsim Mong,油尖旺區,Kowloon,KCC,2026,307013,234993,36591,23493,11936,72020,23.46,3.89,29500,official_snapshot
+YTM,Yau Tsim Mong,油尖旺區,Kowloon,KCC,2027,307320,232707,37274,24746,12593,74613,24.28,4.1,29500,calibrated_estimate
+YTM,Yau Tsim Mong,油尖旺區,Kowloon,KCC,2028,307627,230328,37960,26054,13285,77299,25.13,4.32,29500,calibrated_estimate
+YTM,Yau Tsim Mong,油尖旺區,Kowloon,KCC,2029,307935,227854,38648,27417,14016,80081,26.01,4.55,29500,calibrated_estimate
+YTM,Yau Tsim Mong,油尖旺區,Kowloon,KCC,2030,308243,225279,39338,28839,14787,82964,26.92,4.8,29500,calibrated_estimate
+YTM,Yau Tsim Mong,油尖旺區,Kowloon,KCC,2031,308551,222600,40030,30321,15600,85951,27.86,5.06,29500,calibrated_estimate
+SSP,Sham Shui Po,深水埗區,Kowloon,KWC,2024,438200,325144,58609,35166,19281,113056,25.8,4.4,24200,official_snapshot
+SSP,Sham Shui Po,深水埗區,Kowloon,KWC,2025,439515,321485,60131,37326,20573,118030,26.85,4.68,24200,official_snapshot
+SSP,Sham Shui Po,深水埗區,Kowloon,KWC,2026,440833,317610,61675,39597,21951,123223,27.95,4.98,24200,official_snapshot
+SSP,Sham Shui Po,深水埗區,Kowloon,KWC,2027,442156,313511,63239,41984,23422,128645,29.09,5.3,24200,calibrated_estimate
+SSP,Sham Shui Po,深水埗區,Kowloon,KWC,2028,443482,309176,64824,44491,24991,134306,30.28,5.64,24200,calibrated_estimate
+SSP,Sham Shui Po,深水埗區,Kowloon,KWC,2029,444813,304598,66427,47123,26665,140215,31.52,5.99,24200,calibrated_estimate
+SSP,Sham Shui Po,深水埗區,Kowloon,KWC,2030,446147,299763,68047,49885,28452,146384,32.81,6.38,24200,calibrated_estimate
+SSP,Sham Shui Po,深水埗區,Kowloon,KWC,2031,447485,294660,69684,52783,30358,152825,34.15,6.78,24200,calibrated_estimate
+KC,Kowloon City,九龍城區,Kowloon,KCC,2024,416800,318435,51319,30791,16255,98365,23.6,3.9,31800,official_snapshot
+KC,Kowloon City,九龍城區,Kowloon,KCC,2025,418467,316364,52366,32506,17231,102103,24.4,4.12,31800,official_snapshot
+KC,Kowloon City,九龍城區,Kowloon,KCC,2026,420141,314158,53421,34298,18264,105983,25.23,4.35,31800,official_snapshot
+KC,Kowloon City,九龍城區,Kowloon,KCC,2027,421822,311812,54481,36169,19360,110010,26.08,4.59,31800,calibrated_estimate
+KC,Kowloon City,九龍城區,Kowloon,KCC,2028,423509,309319,55545,38123,20522,114190,26.96,4.85,31800,calibrated_estimate
+KC,Kowloon City,九龍城區,Kowloon,KCC,2029,425203,306673,56615,40162,21753,118530,27.88,5.12,31800,calibrated_estimate
+KC,Kowloon City,九龍城區,Kowloon,KCC,2030,426904,303870,57686,42290,23058,123034,28.82,5.4,31800,calibrated_estimate
+KC,Kowloon City,九龍城區,Kowloon,KCC,2031,428611,300902,58759,44508,24442,127709,29.8,5.7,31800,calibrated_estimate
+WTS,Wong Tai Sin,黃大仙區,Kowloon,KCC,2024,404600,287671,60184,36110,20635,116929,28.9,5.1,25600,official_snapshot
+WTS,Wong Tai Sin,黃大仙區,Kowloon,KCC,2025,403386,281195,61744,38327,22120,122191,30.29,5.48,25600,official_snapshot
+WTS,Wong Tai Sin,黃大仙區,Kowloon,KCC,2026,402176,274486,63322,40655,23713,127690,31.75,5.9,25600,official_snapshot
+WTS,Wong Tai Sin,黃大仙區,Kowloon,KCC,2027,400970,267534,64918,43098,25420,133436,33.28,6.34,25600,calibrated_estimate
+WTS,Wong Tai Sin,黃大仙區,Kowloon,KCC,2028,399767,260327,66528,45661,27251,139440,34.88,6.82,25600,calibrated_estimate
+WTS,Wong Tai Sin,黃大仙區,Kowloon,KCC,2029,398567,252852,68154,48348,29213,145715,36.56,7.33,25600,calibrated_estimate
+WTS,Wong Tai Sin,黃大仙區,Kowloon,KCC,2030,397372,245100,69792,51164,31316,152272,38.32,7.88,25600,calibrated_estimate
+WTS,Wong Tai Sin,黃大仙區,Kowloon,KCC,2031,396179,237054,71440,54114,33571,159125,40.16,8.47,25600,calibrated_estimate
+KT,Kwun Tong,觀塘區,Kowloon,KEC,2024,672800,488453,95453,57272,31622,184347,27.4,4.7,24900,official_snapshot
+KT,Kwun Tong,觀塘區,Kowloon,KEC,2025,674146,481319,98098,60894,33835,192827,28.6,5.02,24900,official_snapshot
+KT,Kwun Tong,觀塘區,Kowloon,KEC,2026,675494,473797,100785,64708,36204,201697,29.86,5.36,24900,official_snapshot
+KT,Kwun Tong,觀塘區,Kowloon,KEC,2027,676845,465870,103514,68723,38738,210975,31.17,5.72,24900,calibrated_estimate
+KT,Kwun Tong,觀塘區,Kowloon,KEC,2028,678199,457519,106284,72947,41449,220680,32.54,6.11,24900,calibrated_estimate
+KT,Kwun Tong,觀塘區,Kowloon,KEC,2029,679555,448724,109091,77389,44351,230831,33.97,6.53,24900,calibrated_estimate
+KT,Kwun Tong,觀塘區,Kowloon,KEC,2030,680914,439464,111935,82060,47455,241450,35.46,6.97,24900,calibrated_estimate
+KT,Kwun Tong,觀塘區,Kowloon,KEC,2031,682276,429720,114812,86967,50777,252556,37.02,7.44,24900,calibrated_estimate
+KWT,Kwai Tsing,葵青區,New Territories,KWC,2024,491500,363218,67274,40365,20643,128282,26.1,4.2,26300,official_snapshot
+KWT,Kwai Tsing,葵青區,New Territories,KWC,2025,490517,356719,68950,42801,22047,133798,27.28,4.49,26300,official_snapshot
+KWT,Kwai Tsing,葵青區,New Territories,KWC,2026,489536,349985,70647,45358,23546,139551,28.51,4.81,26300,official_snapshot
+KWT,Kwai Tsing,葵青區,New Territories,KWC,2027,488557,343005,72363,48042,25147,145552,29.79,5.15,26300,calibrated_estimate
+KWT,Kwai Tsing,葵青區,New Territories,KWC,2028,487580,335770,74097,50856,26857,151810,31.14,5.51,26300,calibrated_estimate
+KWT,Kwai Tsing,葵青區,New Territories,KWC,2029,486605,328267,75848,53807,28683,158338,32.54,5.89,26300,calibrated_estimate
+KWT,Kwai Tsing,葵青區,New Territories,KWC,2030,485631,320484,77614,56899,30634,165147,34.01,6.31,26300,calibrated_estimate
+KWT,Kwai Tsing,葵青區,New Territories,KWC,2031,484660,312412,79393,60138,32717,172248,35.54,6.75,26300,calibrated_estimate
+TW,Tsuen Wan,荃灣區,New Territories,KWC,2024,320900,249018,38107,22864,10911,71882,22.4,3.4,34100,official_snapshot
+TW,Tsuen Wan,荃灣區,New Territories,KWC,2025,321863,247034,39014,24217,11598,74829,23.25,3.6,34100,official_snapshot
+TW,Tsuen Wan,荃灣區,New Territories,KWC,2026,322828,244931,39931,25637,12329,77897,24.13,3.82,34100,official_snapshot
+TW,Tsuen Wan,荃灣區,New Territories,KWC,2027,323797,242707,40859,27126,13105,81090,25.04,4.05,34100,calibrated_estimate
+TW,Tsuen Wan,荃灣區,New Territories,KWC,2028,324768,240353,41797,28687,13931,84415,25.99,4.29,34100,calibrated_estimate
+TW,Tsuen Wan,荃灣區,New Territories,KWC,2029,325742,237866,42744,30323,14809,87876,26.98,4.55,34100,calibrated_estimate
+TW,Tsuen Wan,荃灣區,New Territories,KWC,2030,326720,235241,43700,32037,15742,91479,28.0,4.82,34100,calibrated_estimate
+TW,Tsuen Wan,荃灣區,New Territories,KWC,2031,327700,232470,44665,33832,16733,95230,29.06,5.11,34100,calibrated_estimate
+TM,Tuen Mun,屯門區,New Territories,NTWC,2024,511200,389534,64859,38915,17892,121666,23.8,3.5,27800,official_snapshot
+TM,Tuen Mun,屯門區,New Territories,NTWC,2025,513245,385618,66878,41515,19234,127627,24.87,3.75,27800,official_snapshot
+TM,Tuen Mun,屯門區,New Territories,NTWC,2026,515298,381417,68942,44263,20676,133881,25.98,4.01,27800,official_snapshot
+TM,Tuen Mun,屯門區,New Territories,NTWC,2027,517359,376918,71047,47167,22227,140441,27.15,4.3,27800,calibrated_estimate
+TM,Tuen Mun,屯門區,New Territories,NTWC,2028,519428,372105,73193,50236,23894,147323,28.36,4.6,27800,calibrated_estimate
+TM,Tuen Mun,屯門區,New Territories,NTWC,2029,521506,366964,75381,53475,25686,154542,29.63,4.93,27800,calibrated_estimate
+TM,Tuen Mun,屯門區,New Territories,NTWC,2030,523592,361478,77607,56894,27613,162114,30.96,5.27,27800,calibrated_estimate
+TM,Tuen Mun,屯門區,New Territories,NTWC,2031,525687,355629,79873,60501,29684,170058,32.35,5.65,27800,calibrated_estimate
+YL,Yuen Long,元朗區,New Territories,NTWC,2024,678400,542042,73352,44011,18995,136358,20.1,2.8,28600,official_snapshot
+YL,Yuen Long,元朗區,New Territories,NTWC,2025,683827,539833,76198,47300,20496,143994,21.06,3.0,28600,official_snapshot
+YL,Yuen Long,元朗區,New Territories,NTWC,2026,689298,537240,79135,50808,22115,152058,22.06,3.21,28600,official_snapshot
+YL,Yuen Long,元朗區,New Territories,NTWC,2027,694812,534239,82163,54548,23862,160573,23.11,3.43,28600,calibrated_estimate
+YL,Yuen Long,元朗區,New Territories,NTWC,2028,700371,530805,85285,58534,25747,169566,24.21,3.68,28600,calibrated_estimate
+YL,Yuen Long,元朗區,New Territories,NTWC,2029,705974,526913,88499,62781,27781,179061,25.36,3.94,28600,calibrated_estimate
+YL,Yuen Long,元朗區,New Territories,NTWC,2030,711621,522532,91808,67305,29976,189089,26.57,4.21,28600,calibrated_estimate
+YL,Yuen Long,元朗區,New Territories,NTWC,2031,717314,517636,95213,72121,32344,199678,27.84,4.51,28600,calibrated_estimate
+NOR,North,北區,New Territories,NTEC,2024,325800,253798,38282,22969,10751,72002,22.1,3.3,27100,official_snapshot
+NOR,North,北區,New Territories,NTEC,2025,328081,252335,39611,24588,11547,75746,23.09,3.52,27100,official_snapshot
+NOR,North,北區,New Territories,NTEC,2026,330377,250692,40976,26308,12401,79685,24.12,3.75,27100,official_snapshot
+NOR,North,北區,New Territories,NTEC,2027,332690,248862,42376,28133,13319,83828,25.2,4.0,27100,calibrated_estimate
+NOR,North,北區,New Territories,NTEC,2028,335019,246832,43812,30070,14305,88187,26.32,4.27,27100,calibrated_estimate
+NOR,North,北區,New Territories,NTEC,2029,337364,244591,45285,32125,15363,92773,27.5,4.55,27100,calibrated_estimate
+NOR,North,北區,New Territories,NTEC,2030,339725,242128,46793,34304,16500,97597,28.73,4.86,27100,calibrated_estimate
+NOR,North,北區,New Territories,NTEC,2031,342103,239431,48337,36614,17721,102672,30.01,5.18,27100,calibrated_estimate
+TP,Tai Po,大埔區,New Territories,NTEC,2024,317200,240438,40839,24504,11419,76762,24.2,3.6,31200,official_snapshot
+TP,Tai Po,大埔區,New Territories,NTEC,2025,318152,237782,42042,26098,12230,80370,25.26,3.84,31200,official_snapshot
+TP,Tai Po,大埔區,New Territories,NTEC,2026,319106,234958,43269,27781,13098,84148,26.37,4.1,31200,official_snapshot
+TP,Tai Po,大埔區,New Territories,NTEC,2027,320063,231960,44519,29556,14028,88103,27.53,4.38,31200,calibrated_estimate
+TP,Tai Po,大埔區,New Territories,NTEC,2028,321024,228781,45791,31428,15024,92243,28.73,4.68,31200,calibrated_estimate
+TP,Tai Po,大埔區,New Territories,NTEC,2029,321987,225408,47085,33403,16091,96579,29.99,5.0,31200,calibrated_estimate
+TP,Tai Po,大埔區,New Territories,NTEC,2030,322953,221835,48402,35483,17233,101118,31.31,5.34,31200,calibrated_estimate
+TP,Tai Po,大埔區,New Territories,NTEC,2031,323921,218050,49739,37675,18457,105871,32.68,5.7,31200,calibrated_estimate
+ST,Sha Tin,沙田區,New Territories,NTEC,2024,695600,523787,91298,54778,25737,171813,24.7,3.7,32900,official_snapshot
+ST,Sha Tin,沙田區,New Territories,NTEC,2025,696991,517274,93910,58294,27513,179717,25.78,3.95,32900,official_snapshot
+ST,Sha Tin,沙田區,New Territories,NTEC,2026,698385,510401,96571,62002,29411,187984,26.92,4.21,32900,official_snapshot
+ST,Sha Tin,沙田區,New Territories,NTEC,2027,699782,503151,99279,65911,31441,196631,28.1,4.49,32900,calibrated_estimate
+ST,Sha Tin,沙田區,New Territories,NTEC,2028,701182,495506,102035,70031,33610,205676,29.33,4.79,32900,calibrated_estimate
+ST,Sha Tin,沙田區,New Territories,NTEC,2029,702584,487447,104837,74371,35929,215137,30.62,5.11,32900,calibrated_estimate
+ST,Sha Tin,沙田區,New Territories,NTEC,2030,703989,478956,107682,78942,38409,225033,31.97,5.46,32900,calibrated_estimate
+ST,Sha Tin,沙田區,New Territories,NTEC,2031,705397,470012,110571,83755,41059,235385,33.37,5.82,32900,calibrated_estimate
+SK,Sai Kung,西貢區,New Territories,KEC,2024,492400,389488,55395,33237,14280,102912,20.9,2.9,37400,official_snapshot
+SK,Sai Kung,西貢區,New Territories,KEC,2025,495354,386885,57428,35648,15393,108469,21.9,3.11,37400,official_snapshot
+SK,Sai Kung,西貢區,New Territories,KEC,2026,498327,384001,59519,38213,16594,114326,22.94,3.33,37400,official_snapshot
+SK,Sai Kung,西貢區,New Territories,KEC,2027,501316,380816,61670,40942,17888,120500,24.04,3.57,37400,calibrated_estimate
+SK,Sai Kung,西貢區,New Territories,KEC,2028,504324,377317,63880,43843,19284,127007,25.18,3.82,37400,calibrated_estimate
+SK,Sai Kung,西貢區,New Territories,KEC,2029,507350,373485,66150,46927,20788,133865,26.39,4.1,37400,calibrated_estimate
+SK,Sai Kung,西貢區,New Territories,KEC,2030,510394,369300,68481,50204,22409,141094,27.64,4.39,37400,calibrated_estimate
+SK,Sai Kung,西貢區,New Territories,KEC,2031,513457,364744,70872,53684,24157,148713,28.96,4.7,37400,calibrated_estimate
+ISL,Islands,離島區,New Territories,KWC,2024,192400,155074,20202,12122,5002,37326,19.4,2.6,33200,official_snapshot
+ISL,Islands,離島區,New Territories,KWC,2025,194324,154834,21032,13055,5403,39490,20.32,2.78,33200,official_snapshot
+ISL,Islands,離島區,New Territories,KWC,2026,196267,154486,21891,14055,5835,41781,21.29,2.97,33200,official_snapshot
+ISL,Islands,離島區,New Territories,KWC,2027,198230,154026,22779,15123,6302,44204,22.3,3.18,33200,calibrated_estimate
+ISL,Islands,離島區,New Territories,KWC,2028,200212,153444,23697,16265,6806,46768,23.36,3.4,33200,calibrated_estimate
+ISL,Islands,離島區,New Territories,KWC,2029,202214,152733,24647,17484,7350,49481,24.47,3.63,33200,calibrated_estimate
+ISL,Islands,離島區,New Territories,KWC,2030,204236,151886,25626,18786,7938,52350,25.63,3.89,33200,calibrated_estimate
+ISL,Islands,離島區,New Territories,KWC,2031,206279,150892,26637,20177,8573,55387,26.85,4.16,33200,calibrated_estimate

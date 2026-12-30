@@ -1,0 +1,92 @@
+tpu_code,tpu_name,district_code,district_name,region,ha_cluster,lat,lon,pop_total_2026,pop_65_plus_2026,pop_85_plus_2026,pop_65_plus_2031,pop_85_plus_2031,elderly_share_2026_pct,super_aged_85_share_2026_pct,elderly_5yr_growth_pct,median_household_income_hkd,existing_private_gp_clinics,data_source_type
+111,Kennedy Town & Mount Davis,CW,Central and Western,Hong Kong Island,HKWC,22.281,114.1288,58964,15450,2544,18261,3341,26.2,4.31,18.19,39100,3,calibrated_estimate
+112,Sai Ying Pun,CW,Central and Western,Hong Kong Island,HKWC,22.286,114.1418,56605,15381,2533,18180,3326,27.17,4.47,18.2,39950,3,calibrated_estimate
+114,Sheung Wan,CW,Central and Western,Hong Kong Island,HKWC,22.286,114.1518,37737,9613,1583,11362,2079,25.47,4.19,18.19,44625,3,calibrated_estimate
+121,Central & Mid-Levels West,CW,Central and Western,Hong Kong Island,HKWC,22.279,114.1538,47171,10071,1658,11903,2178,21.35,3.51,18.19,53125,4,calibrated_estimate
+141,Mid-Levels East & Peak,CW,Central and Western,Hong Kong Island,HKWC,22.273,114.1638,35378,7210,1187,8522,1559,20.38,3.36,18.2,57375,3,calibrated_estimate
+131,Wan Chai North & South,WC,Wan Chai,Hong Kong Island,HKEC,22.2783,114.1727,49859,13352,2383,15705,3159,26.78,4.78,17.62,41800,3,calibrated_estimate
+132,Causeway Bay,WC,Wan Chai,Hong Kong Island,HKEC,22.2803,114.1847,43211,10681,1906,12564,2527,24.72,4.41,17.63,45144,3,calibrated_estimate
+133,Happy Valley,WC,Wan Chai,Hong Kong Island,HKEC,22.2703,114.1837,39888,11092,1979,13047,2624,27.81,4.96,17.63,50996,4,calibrated_estimate
+145,Tai Hang & Jardine's Lookout,WC,Wan Chai,Hong Kong Island,HKEC,22.2753,114.1917,33240,7874,1405,9262,1863,23.69,4.23,17.63,48070,2,calibrated_estimate
+151,North Point,EST,Eastern,Hong Kong Island,HKEC,22.2911,114.2001,104241,29807,5091,36090,6943,28.59,4.88,21.08,32490,6,calibrated_estimate
+153,Quarry Bay & Taikoo Shing,EST,Eastern,Hong Kong Island,HKEC,22.2871,114.2141,104241,27557,4707,33366,6419,26.44,4.52,21.08,40356,9,calibrated_estimate
+157,Sai Wan Ho & Shau Kei Wan,EST,Eastern,Hong Kong Island,HKEC,22.2801,114.2281,104241,30088,5139,36431,7008,28.86,4.93,21.08,31464,5,calibrated_estimate
+161,Chai Wan,EST,Eastern,Hong Kong Island,HKEC,22.2651,114.2381,114665,34952,5970,42321,8141,30.48,5.21,21.08,28728,5,calibrated_estimate
+163,Siu Sai Wan,EST,Eastern,Hong Kong Island,HKEC,22.2631,114.2501,93817,27332,4669,33094,6366,29.13,4.98,21.08,30096,5,calibrated_estimate
+171,Pok Fu Lam & Wah Fu,SOU,Southern,Hong Kong Island,HKWC,22.2583,114.1368,62987,18553,3042,22249,4090,29.46,4.83,19.92,32040,3,calibrated_estimate
+172,Aberdeen & Tin Wan,SOU,Southern,Hong Kong Island,HKWC,22.2483,114.1548,68236,19394,3180,23257,4275,28.42,4.66,19.92,31328,4,calibrated_estimate
+174,Ap Lei Chau,SOU,Southern,Hong Kong Island,HKWC,22.2423,114.1558,65612,17461,2863,20940,3849,26.61,4.36,19.92,34888,4,calibrated_estimate
+175,Wong Chuk Hang & Shouson Hill,SOU,Southern,Hong Kong Island,HKWC,22.2493,114.1728,36743,8734,1432,10474,1925,23.77,3.9,19.92,40940,3,calibrated_estimate
+194,Stanley & Repulse Bay,SOU,Southern,Hong Kong Island,HKWC,22.2193,114.2128,28869,6415,1052,7693,1414,22.22,3.64,19.92,49128,3,calibrated_estimate
+211,Tsim Sha Tsui,YTM,Yau Tsim Mong,Kowloon,KCC,22.2977,114.1727,55262,11523,1910,13752,2496,20.85,3.46,19.34,33040,4,calibrated_estimate
+212,Jordan & Yau Ma Tei,YTM,Yau Tsim Mong,Kowloon,KCC,22.3077,114.1707,73683,19205,3183,22920,4160,26.06,4.32,19.34,27140,4,calibrated_estimate
+221,Mong Kok,YTM,Yau Tsim Mong,Kowloon,KCC,22.3197,114.1697,73683,18507,3067,22087,4009,25.12,4.16,19.34,26550,4,calibrated_estimate
+222,Tai Kok Tsui & Olympic,YTM,Yau Tsim Mong,Kowloon,KCC,22.3207,114.1627,67543,15364,2546,18336,3328,22.75,3.77,19.34,31860,4,calibrated_estimate
+225,West Kowloon Station Area,YTM,Yau Tsim Mong,Kowloon,KCC,22.3057,114.1637,36842,7420,1230,8856,1607,20.14,3.34,19.35,36580,3,calibrated_estimate
+261,Mei Foo & Lai Chi Kok,SSP,Sham Shui Po,Kowloon,KWC,22.3367,114.1402,88167,23495,4185,29139,5788,26.65,4.75,24.02,27104,6,calibrated_estimate
+262,Cheung Sha Wan,SSP,Sham Shui Po,Kowloon,KWC,22.3357,114.1552,96983,25596,4560,31745,6306,26.39,4.7,24.02,23232,5,calibrated_estimate
+264,Sham Shui Po Core,SSP,Sham Shui Po,Kowloon,KWC,22.3307,114.1622,101392,28838,5137,35765,7105,28.44,5.07,24.02,19844,5,calibrated_estimate
+265,Shek Kip Mei & Nam Shan,SSP,Sham Shui Po,Kowloon,KWC,22.3337,114.1692,88167,25980,4628,32221,6401,29.47,5.25,24.02,20328,5,calibrated_estimate
+266,So Uk & Chak On,SSP,Sham Shui Po,Kowloon,KWC,22.3397,114.1582,66125,19315,3441,23956,4759,29.21,5.2,24.03,20812,4,calibrated_estimate
+231,Hung Hom & Whampoa,KC,Kowloon City,Kowloon,KCC,22.3042,114.1875,100834,24536,4228,29566,5659,24.33,4.19,20.5,35616,7,calibrated_estimate
+234,To Kwa Wan,KC,Kowloon City,Kowloon,KCC,22.3172,114.1895,92431,26240,4522,31619,6052,28.39,4.89,20.5,27348,4,calibrated_estimate
+236,Ho Man Tin,KC,Kowloon City,Kowloon,KCC,22.3162,114.1795,75625,20127,3469,24253,4642,26.61,4.59,20.5,36570,6,calibrated_estimate
+242,Kowloon City & Kowloon Tong,KC,Kowloon City,Kowloon,KCC,22.3302,114.1885,75625,19361,3336,23329,4465,25.6,4.41,20.49,36252,6,calibrated_estimate
+286,Kai Tak Development,KC,Kowloon City,Kowloon,KCC,22.3262,114.2005,75625,15719,2709,18941,3625,20.79,3.58,20.5,37524,5,calibrated_estimate
+281,Wong Tai Sin & Chuk Yuen,WTS,Wong Tai Sin,Kowloon,KCC,22.344,114.192,88479,28210,5239,35155,7417,31.88,5.92,24.62,23552,5,calibrated_estimate
+282,Lok Fu & Wang Tau Hom,WTS,Wong Tai Sin,Kowloon,KCC,22.338,114.186,72392,23493,4363,29277,6177,32.45,6.03,24.62,24064,4,calibrated_estimate
+283,San Po Kong & Tung Tau,WTS,Wong Tai Sin,Kowloon,KCC,22.334,114.196,64348,19234,3572,23969,5057,29.89,5.55,24.62,24576,4,calibrated_estimate
+284,Tsz Wan Shan,WTS,Wong Tai Sin,Kowloon,KCC,22.349,114.201,92500,30546,5673,38066,8031,33.02,6.13,24.62,22016,4,calibrated_estimate
+285,Diamond Hill & Choi Hung,WTS,Wong Tai Sin,Kowloon,KCC,22.337,114.206,84457,26207,4867,32658,6890,31.03,5.76,24.62,23552,5,calibrated_estimate
+291,Kowloon Bay & Ngau Tau Kok,KT,Kwun Tong,Kowloon,KEC,22.3233,114.2138,121589,34874,6260,43667,8779,28.68,5.15,25.21,24402,7,calibrated_estimate
+292,Kwun Tong Town Centre,KT,Kwun Tong,Kowloon,KEC,22.3133,114.2258,114834,33570,6026,42034,8451,29.23,5.25,25.21,23655,7,calibrated_estimate
+293,Shun Lee & Shun Tin,KT,Kwun Tong,Kowloon,KEC,22.3283,114.2278,108079,34277,6153,42921,8629,31.71,5.69,25.22,20916,5,calibrated_estimate
+294,Sau Mau Ping,KT,Kwun Tong,Kowloon,KEC,22.3193,114.2328,121589,38898,6982,48706,9792,31.99,5.74,25.21,20418,6,calibrated_estimate
+295,Lam Tin,KT,Kwun Tong,Kowloon,KEC,22.3073,114.2368,114834,34520,6196,43224,8690,30.06,5.4,25.21,23406,7,calibrated_estimate
+297,Yau Tong,KT,Kwun Tong,Kowloon,KEC,22.2983,114.2398,94569,25559,4588,32004,6434,27.03,4.85,25.22,25398,7,calibrated_estimate
+321,Kwai Chung North & Shek Yam,KWT,Kwai Tsing,New Territories,KWC,22.3689,114.1371,102803,30433,5135,37564,7135,29.6,4.99,23.43,23144,5,calibrated_estimate
+322,Kwai Fong & Kwai Hing,KWT,Kwai Tsing,New Territories,KWC,22.3579,114.1281,102803,29075,4906,35887,6816,28.28,4.77,23.43,24722,5,calibrated_estimate
+324,Lai King & Cho Yiu,KWT,Kwai Tsing,New Territories,KWC,22.3489,114.1271,83221,24857,4194,30680,5827,29.87,5.04,23.43,24196,5,calibrated_estimate
+350,Tsing Yi North & Town,KWT,Kwai Tsing,New Territories,KWC,22.3579,114.1061,107698,27897,4707,34434,6540,25.9,4.37,23.43,28404,8,calibrated_estimate
+351,Tsing Yi South & Cheung Ching,KWT,Kwai Tsing,New Territories,KWC,22.3479,114.1041,93012,27289,4604,33683,6398,29.34,4.95,23.43,23144,5,calibrated_estimate
+320,Tsuen Wan Town Centre,TW,Tsuen Wan,New Territories,KWC,22.3713,114.1141,90392,22684,3590,27731,4873,25.1,3.97,22.25,34100,5,calibrated_estimate
+326,Tsuen Wan West & Riviera,TW,Tsuen Wan,New Territories,KWC,22.3673,114.1091,77479,17406,2755,21280,3739,22.47,3.56,22.26,39215,7,calibrated_estimate
+328,Lei Muk Shue & Cheung Shan,TW,Tsuen Wan,New Territories,KWC,22.3783,114.1311,64566,17746,2809,21695,3812,27.49,4.35,22.25,28644,3,calibrated_estimate
+331,Sham Tseng & Ting Kau,TW,Tsuen Wan,New Territories,KWC,22.3673,114.0621,51652,12098,1915,14790,2599,23.42,3.71,22.25,37510,4,calibrated_estimate
+336,Ma Wan,TW,Tsuen Wan,New Territories,KWC,22.3493,114.0601,38739,7963,1260,9734,1710,20.56,3.25,22.24,39556,3,calibrated_estimate
+422,Tuen Mun Town & Yau Oi,TM,Tuen Mun,New Territories,NTWC,22.3908,113.9725,123672,33426,5162,42458,7411,27.03,4.17,27.02,25576,7,calibrated_estimate
+423,Butterfly & Wu King,TM,Tuen Mun,New Territories,NTWC,22.3748,113.9635,103060,29132,4499,37004,6459,28.27,4.37,27.02,23908,5,calibrated_estimate
+424,Leung King & Kin Sang,TM,Tuen Mun,New Territories,NTWC,22.4068,113.9645,108213,28979,4475,36810,6425,26.78,4.14,27.02,25020,5,calibrated_estimate
+425,Siu Hong & Fu Tai,TM,Tuen Mun,New Territories,NTWC,22.4108,113.9785,97907,24762,3824,31454,5490,25.29,3.91,27.03,27244,6,calibrated_estimate
+428,So Kwun Wat & Gold Coast,TM,Tuen Mun,New Territories,NTWC,22.3728,113.9955,82448,17582,2715,22332,3898,21.32,3.29,27.02,34472,7,calibrated_estimate
+510,Tin Shui Wai North,YL,Yuen Long,New Territories,NTWC,22.4655,114.0002,137860,29841,4340,39186,6347,21.65,3.15,31.32,24596,6,calibrated_estimate
+511,Tin Shui Wai South,YL,Yuen Long,New Territories,NTWC,22.4545,114.0012,137860,30414,4423,39939,6469,22.06,3.21,31.32,26884,7,calibrated_estimate
+522,Yuen Long Town Centre,YL,Yuen Long,New Territories,NTWC,22.4445,114.0272,165432,37186,5408,48832,7910,22.48,3.27,31.32,28028,10,calibrated_estimate
+524,Hung Shui Kiu & Ping Shan,YL,Yuen Long,New Territories,NTWC,22.4345,113.9982,110288,23413,3405,30746,4980,21.23,3.09,31.32,27170,6,calibrated_estimate
+526,Kam Tin & Pat Heung,YL,Yuen Long,New Territories,NTWC,22.4395,114.0662,75823,17517,2548,23003,3726,23.1,3.36,31.32,26312,4,calibrated_estimate
+541,Fairview Park & San Tin,YL,Yuen Long,New Territories,NTWC,22.4805,114.0502,62037,13687,1991,17973,2911,22.06,3.21,31.31,33748,5,calibrated_estimate
+621,Sheung Shui Town,NOR,North,New Territories,NTEC,22.5017,114.1281,92506,22186,3453,28586,4934,23.98,3.73,28.85,26016,5,calibrated_estimate
+624,Fanling Town & Cheung Wah,NOR,North,New Territories,NTEC,22.4917,114.1401,92506,22605,3518,29126,5027,24.44,3.8,28.85,25745,6,calibrated_estimate
+625,Wah Ming & Queen's Hill,NOR,North,New Territories,NTEC,22.4857,114.1451,79290,18299,2848,23578,4070,23.08,3.59,28.85,24932,4,calibrated_estimate
+628,Ta Kwu Ling & Sha Tau Kok,NOR,North,New Territories,NTEC,22.5297,114.1861,33038,8821,1373,11365,1962,26.7,4.16,28.84,22222,1,calibrated_estimate
+629,Kwu Tung,NOR,North,New Territories,NTEC,22.5047,114.1061,33038,7774,1210,10017,1729,23.53,3.66,28.85,25474,2,calibrated_estimate
+720,Tai Po Market & Fu Heng,TP,Tai Po,New Territories,NTEC,22.4508,114.1662,89350,24383,3795,30678,5348,27.29,4.25,25.82,29952,5,calibrated_estimate
+722,Tai Po Centre & Tai Wo,TP,Tai Po,New Territories,NTEC,22.4538,114.1622,82968,22222,3459,27959,4874,26.78,4.17,25.82,31200,4,calibrated_estimate
+724,Kwong Fuk & Wan Tau Tong,TP,Tai Po,New Territories,NTEC,22.4468,114.1702,70203,19868,3093,24997,4358,28.3,4.41,25.82,28704,4,calibrated_estimate
+726,Pak Shek Kok & Science Park,TP,Tai Po,New Territories,NTEC,22.4288,114.2022,44675,8805,1371,11078,1931,19.71,3.07,25.81,41184,5,calibrated_estimate
+729,Tai Mei Tuk & Ting Kok,TP,Tai Po,New Territories,NTEC,22.4688,114.2202,31911,8870,1381,11159,1945,27.8,4.33,25.81,30576,2,calibrated_estimate
+751,Tai Wai & Sun Chui,ST,Sha Tin,New Territories,NTEC,22.3731,114.1793,139677,39766,6222,49793,8686,28.47,4.45,25.22,31584,8,calibrated_estimate
+753,Sha Tin Town & Lek Yuen,ST,Sha Tin,New Territories,NTEC,22.3821,114.1903,146661,41009,6416,51349,8957,27.96,4.37,25.21,33558,10,calibrated_estimate
+754,Sha Kok & Pok Hong,ST,Sha Tin,New Territories,NTEC,22.3781,114.1943,118725,34405,5383,43080,7515,28.98,4.53,25.21,29610,6,calibrated_estimate
+755,City One & Siu Lek Yuen,ST,Sha Tin,New Territories,NTEC,22.3871,114.2063,118725,31085,4863,38923,6790,26.18,4.1,25.21,35532,9,calibrated_estimate
+757,Ma On Shan Town,ST,Sha Tin,New Territories,NTEC,22.4241,114.2313,174596,41719,6527,52239,9112,23.89,3.74,25.22,34874,11,calibrated_estimate
+831,Po Lam & Hang Hau,SK,Sai Kung,New Territories,KEC,22.3208,114.2602,129565,32225,4677,41918,6809,24.87,3.61,30.08,38148,8,calibrated_estimate
+832,Tseung Kwan O Town & Tiu Keng Leng,SK,Sai Kung,New Territories,KEC,22.3078,114.2582,139532,32455,4711,42216,6858,23.26,3.38,30.08,39270,9,calibrated_estimate
+833,LOHAS Park,SK,Sai Kung,New Territories,KEC,22.2948,114.2702,99665,16985,2465,22093,3589,17.04,2.47,30.07,46376,7,calibrated_estimate
+821,Sai Kung Town & Pak Sha Wan,SK,Sai Kung,New Territories,KEC,22.3808,114.2712,74749,19280,2798,25079,4074,25.79,3.74,30.08,41140,5,calibrated_estimate
+824,Clear Water Bay,SK,Sai Kung,New Territories,KEC,22.3108,114.2922,54816,13381,1942,17406,2827,24.41,3.54,30.08,47872,5,calibrated_estimate
+920,Tung Chung Town,ISL,Islands,New Territories,KWC,22.2889,113.9408,86357,16955,2368,22477,3479,19.63,2.74,32.57,33864,6,calibrated_estimate
+921,Tung Chung East & Yat Tung,ISL,Islands,New Territories,KWC,22.2819,113.9348,47104,10626,1484,14086,2180,22.56,3.15,32.56,27888,2,calibrated_estimate
+931,Discovery Bay,ISL,Islands,New Territories,KWC,22.2959,114.0148,23552,4231,591,5608,868,17.96,2.51,32.55,47144,2,calibrated_estimate
+950,Cheung Chau,ISL,Islands,New Territories,KWC,22.2089,114.0278,23552,6100,852,8086,1252,25.9,3.62,32.56,27224,1,calibrated_estimate
+960,Lamma & Mui Wo,ISL,Islands,New Territories,KWC,22.2269,114.1118,15701,3870,540,5130,794,24.65,3.44,32.56,29880,1,calibrated_estimate

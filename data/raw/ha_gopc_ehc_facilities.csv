@@ -1,0 +1,93 @@
+facility_id,facility_name,facility_type,district_code,ha_cluster,lat,lon,daily_quota_slots,annual_quota_visits,evening_weekend_clinic,data_source_type
+GOPC_CW_001,Central District Health Centre GOPC,HA_GOPC,CW,HKWC,22.28176,114.1262,311,92678,True,official_snapshot
+GOPC_CW_002,Sai Ying Pun Jockey Club GOPC,HA_GOPC,CW,HKWC,22.28835,114.13692,234,58968,False,official_snapshot
+GOPC_CW_003,Kennedy Town Jockey Club GOPC,HA_GOPC,CW,HKWC,22.28632,114.15101,270,80460,True,official_snapshot
+EHC_CW,Central and Western Elderly Health Centre,DH_EHC,CW,HKWC,22.27944,114.16144,94,23500,False,official_snapshot
+GOPC_WC_004,Violet Peel GOPC,HA_GOPC,WC,HKEC,22.27847,114.17552,287,85526,True,official_snapshot
+GOPC_WC_005,Wan Chai Polyclinic GOPC,HA_GOPC,WC,HKEC,22.27815,114.18562,196,49392,False,official_snapshot
+EHC_WC,Wan Chai Elderly Health Centre,DH_EHC,WC,HKEC,22.28094,114.17455,92,23000,False,official_snapshot
+GOPC_EST_006,Shau Kei Wan Jockey Club GOPC,HA_GOPC,EST,HKEC,22.2894,114.20316,313,93274,True,official_snapshot
+GOPC_EST_007,Chai Wan GOPC,HA_GOPC,EST,HKEC,22.28603,114.21322,213,53676,False,official_snapshot
+GOPC_EST_008,Sai Wan Ho GOPC,HA_GOPC,EST,HKEC,22.28101,114.22913,301,89698,True,official_snapshot
+GOPC_EST_009,Anne Black GOPC,HA_GOPC,EST,HKEC,22.27045,114.23708,207,52164,False,official_snapshot
+GOPC_EST_010,Siu Sai Wan GOPC,HA_GOPC,EST,HKEC,22.26107,114.25164,273,81354,True,official_snapshot
+GOPC_EST_011,North Point GOPC,HA_GOPC,EST,HKEC,22.29082,114.198,203,51156,False,official_snapshot
+EHC_EST,Eastern Elderly Health Centre,DH_EHC,EST,HKEC,22.28605,114.22633,93,23250,False,official_snapshot
+GOPC_SOU_012,Aberdeen Jockey Club GOPC,HA_GOPC,SOU,HKWC,22.25537,114.13816,310,92380,True,official_snapshot
+GOPC_SOU_013,Ap Lei Chau GOPC,HA_GOPC,SOU,HKWC,22.24888,114.15509,205,51660,False,official_snapshot
+GOPC_SOU_014,Stanley GOPC,HA_GOPC,SOU,HKWC,22.24448,114.15636,274,81652,True,official_snapshot
+EHC_SOU,Southern Elderly Health Centre,DH_EHC,SOU,HKWC,22.2475,114.15967,91,22750,False,official_snapshot
+GOPC_YTM_015,Yau Ma Tei Jockey Club GOPC,HA_GOPC,YTM,KCC,22.29406,114.1719,288,85824,True,official_snapshot
+GOPC_YTM_016,Kwong Wah Hospital GOPC,HA_GOPC,YTM,KCC,22.3061,114.17001,198,49896,False,official_snapshot
+GOPC_YTM_017,Li Po Chun GOPC,HA_GOPC,YTM,KCC,22.31754,114.17212,294,87612,True,official_snapshot
+EHC_YTM,Yau Tsim Mong Elderly Health Centre,DH_EHC,YTM,KCC,22.3107,114.17119,90,22500,False,official_snapshot
+GOPC_SSP_018,Cheung Sha Wan Jockey Club GOPC,HA_GOPC,SSP,KWC,22.33848,114.14218,264,78672,True,official_snapshot
+GOPC_SSP_019,Nam Shan GOPC,HA_GOPC,SSP,KWC,22.33454,114.15734,210,52920,False,official_snapshot
+GOPC_SSP_020,Shek Kip Mei GOPC,HA_GOPC,SSP,KWC,22.32751,114.15937,266,79268,True,official_snapshot
+GOPC_SSP_021,West Kowloon GOPC,HA_GOPC,SSP,KWC,22.33494,114.16956,221,55692,False,official_snapshot
+EHC_SSP,Sham Shui Po Elderly Health Centre,DH_EHC,SSP,KWC,22.32942,114.16268,91,22750,False,official_snapshot
+GOPC_KC_022,Hung Hom Clinic GOPC,HA_GOPC,KC,KCC,22.30343,114.18864,272,81056,True,official_snapshot
+GOPC_KC_023,Lee Kee Memorial Dispensary GOPC,HA_GOPC,KC,KCC,22.31629,114.18855,224,56448,False,official_snapshot
+GOPC_KC_024,Robert Black GOPC,HA_GOPC,KC,KCC,22.31742,114.17833,291,86718,True,official_snapshot
+GOPC_KC_025,Shun Tak Fraternal Assn Leung Kau Kui Clinic,HA_GOPC,KC,KCC,22.3314,114.18962,212,53424,False,official_snapshot
+EHC_KC,Kowloon City Elderly Health Centre,DH_EHC,KC,KCC,22.3279,114.19023,91,22750,False,official_snapshot
+GOPC_WTS_026,East Kowloon GOPC,HA_GOPC,WTS,KCC,22.33978,114.18838,269,80162,True,official_snapshot
+GOPC_WTS_027,Our Lady of Maryknoll Hospital GOPC,HA_GOPC,WTS,KCC,22.33551,114.187,223,56196,False,official_snapshot
+GOPC_WTS_028,Wang Tau Hom Jockey Club GOPC,HA_GOPC,WTS,KCC,22.33305,114.19925,307,91486,True,official_snapshot
+GOPC_WTS_029,Wu York Yu GOPC,HA_GOPC,WTS,KCC,22.35084,114.19867,205,51660,False,official_snapshot
+EHC_WTS,Wong Tai Sin Elderly Health Centre,DH_EHC,WTS,KCC,22.33915,114.19198,89,22250,False,official_snapshot
+GOPC_KT_030,Kwun Tong Community Health Centre GOPC,HA_GOPC,KT,KEC,22.31898,114.21489,295,87910,True,official_snapshot
+GOPC_KT_031,Lam Tin Polyclinic GOPC,HA_GOPC,KT,KEC,22.31181,114.22218,225,56700,False,official_snapshot
+GOPC_KT_032,Ngau Tau Kok Jockey Club GOPC,HA_GOPC,KT,KEC,22.32698,114.22838,298,88804,True,official_snapshot
+GOPC_KT_033,Shun Lee GOPC,HA_GOPC,KT,KEC,22.3233,114.2322,197,49644,False,official_snapshot
+GOPC_KT_034,Kowloon Bay Health Centre GOPC,HA_GOPC,KT,KEC,22.30775,114.23735,290,86420,True,official_snapshot
+GOPC_KT_035,Yuet Wah Street GOPC,HA_GOPC,KT,KEC,22.30039,114.24069,198,49896,False,official_snapshot
+EHC_KT,Kwun Tong Elderly Health Centre,DH_EHC,KT,KEC,22.30973,114.22388,94,23500,False,official_snapshot
+GOPC_KWT_036,Ha Kwai Chung GOPC,HA_GOPC,KWT,KWC,22.36793,114.13366,296,88208,True,official_snapshot
+GOPC_KWT_037,North Kwai Chung GOPC,HA_GOPC,KWT,KWC,22.35734,114.12442,213,53676,False,official_snapshot
+GOPC_KWT_038,South Kwai Chung Jockey Club GOPC,HA_GOPC,KWT,KWC,22.34968,114.1292,290,86420,True,official_snapshot
+GOPC_KWT_039,Tsing Yi Cheung Hong GOPC,HA_GOPC,KWT,KWC,22.36518,114.10714,217,54684,False,official_snapshot
+EHC_KWT,Kwai Tsing Elderly Health Centre,DH_EHC,KWT,KWC,22.3485,114.1269,87,21750,False,official_snapshot
+GOPC_TW_040,Lady Trench GOPC,HA_GOPC,TW,KWC,22.37026,114.11257,263,78374,True,official_snapshot
+GOPC_TW_041,Mrs Wu York Yu GOPC,HA_GOPC,TW,KWC,22.36996,114.10949,199,50148,False,official_snapshot
+GOPC_TW_042,Yan Chai Hospital GOPC,HA_GOPC,TW,KWC,22.37571,114.12691,301,89698,True,official_snapshot
+EHC_TW,Tsuen Wan Elderly Health Centre,DH_EHC,TW,KWC,22.37114,114.1194,92,23000,False,official_snapshot
+GOPC_TM_043,Tuen Mun Clinic GOPC,HA_GOPC,TM,NTWC,22.39326,113.97125,275,81950,True,official_snapshot
+GOPC_TM_044,Tuen Mun Wu Hong Clinic GOPC,HA_GOPC,TM,NTWC,22.37239,113.96169,209,52668,False,official_snapshot
+GOPC_TM_045,Yan Oi GOPC,HA_GOPC,TM,NTWC,22.40475,113.9666,280,83440,True,official_snapshot
+GOPC_TM_046,Madam Yung Fung Shee Health Centre GOPC,HA_GOPC,TM,NTWC,22.41313,113.97946,215,54180,False,official_snapshot
+EHC_TM,Tuen Mun Elderly Health Centre,DH_EHC,TM,NTWC,22.39068,113.97054,85,21250,False,official_snapshot
+GOPC_YL_047,Tin Shui Wai Community Health Centre GOPC,HA_GOPC,YL,NTWC,22.46436,113.99714,319,95062,True,official_snapshot
+GOPC_YL_048,Tin Shui Wai (Tin Yip Road) CHC,HA_GOPC,YL,NTWC,22.45493,114.00515,231,58212,False,official_snapshot
+GOPC_YL_049,Yuen Long Jockey Club Health Centre,HA_GOPC,YL,NTWC,22.4442,114.02791,280,83440,True,official_snapshot
+GOPC_YL_050,Kam Tin Clinic GOPC,HA_GOPC,YL,NTWC,22.43505,113.99717,209,52668,False,official_snapshot
+GOPC_YL_051,Madam Yung Fung Shee YL GOPC,HA_GOPC,YL,NTWC,22.44057,114.07004,277,82546,True,official_snapshot
+EHC_YL,Yuen Long Elderly Health Centre,DH_EHC,YL,NTWC,22.44083,114.0181,85,21250,False,official_snapshot
+GOPC_NOR_052,Fanling Family Medicine Centre,HA_GOPC,NOR,NTEC,22.50601,114.12765,272,81056,True,official_snapshot
+GOPC_NOR_053,Shek Wu Hui Jockey Club GOPC,HA_GOPC,NOR,NTEC,22.49535,114.13733,206,51912,False,official_snapshot
+GOPC_NOR_054,Sha Tau Kok GOPC,HA_GOPC,NOR,NTEC,22.48731,114.14411,291,86718,True,official_snapshot
+GOPC_NOR_055,Ta Kwu Ling GOPC,HA_GOPC,NOR,NTEC,22.52929,114.18694,203,51156,False,official_snapshot
+EHC_NOR,North Elderly Health Centre,DH_EHC,NOR,NTEC,22.49497,114.14003,85,21250,False,official_snapshot
+GOPC_TP_056,Tai Po Jockey Club GOPC,HA_GOPC,TP,NTEC,22.45068,114.16409,295,87910,True,official_snapshot
+GOPC_TP_057,Wong Siu Ching Family Medicine Centre,HA_GOPC,TP,NTEC,22.4516,114.16136,223,56196,False,official_snapshot
+GOPC_TP_058,Tai Po Tin Ka Ping GOPC,HA_GOPC,TP,NTEC,22.44348,114.17028,269,80162,True,official_snapshot
+EHC_TP,Tai Po Elderly Health Centre,DH_EHC,TP,NTEC,22.45227,114.16275,87,21750,False,official_snapshot
+GOPC_ST_059,Lek Yuen GOPC,HA_GOPC,ST,NTEC,22.37561,114.18065,317,94466,True,official_snapshot
+GOPC_ST_060,Ma On Shan Family Medicine Centre,HA_GOPC,ST,NTEC,22.38171,114.18856,194,48888,False,official_snapshot
+GOPC_ST_061,Sha Tin (Tai Wai) GOPC,HA_GOPC,ST,NTEC,22.37871,114.19474,268,79864,True,official_snapshot
+GOPC_ST_062,Yuen Chau Kok GOPC,HA_GOPC,ST,NTEC,22.38733,114.20687,234,58968,False,official_snapshot
+GOPC_ST_063,Prince of Wales Hospital FMSC,HA_GOPC,ST,NTEC,22.42879,114.22917,308,91784,True,official_snapshot
+GOPC_ST_064,Sha Tin Jockey Club GOPC,HA_GOPC,ST,NTEC,22.36944,114.17782,194,48888,False,official_snapshot
+EHC_ST,Sha Tin Elderly Health Centre,DH_EHC,ST,NTEC,22.39072,114.19311,93,23250,False,official_snapshot
+GOPC_SK_065,Tseung Kwan O (Po Ning Road) GOPC,HA_GOPC,SK,KEC,22.31543,114.25979,297,88506,True,official_snapshot
+GOPC_SK_066,Tseung Kwan O Jockey Club GOPC,HA_GOPC,SK,KEC,22.30648,114.25601,221,55692,False,official_snapshot
+GOPC_SK_067,Mona Fong GOPC,HA_GOPC,SK,KEC,22.29041,114.26653,276,82248,True,official_snapshot
+GOPC_SK_068,Hang Hau Primary Care Clinic,HA_GOPC,SK,KEC,22.37758,114.26846,227,57204,False,official_snapshot
+EHC_SK,Sai Kung Elderly Health Centre,DH_EHC,SK,KEC,22.32552,114.26069,90,22500,False,official_snapshot
+GOPC_ISL_069,North Lantau Community Health Centre,HA_GOPC,ISL,KWC,22.28975,113.94512,93,23436,False,official_snapshot
+GOPC_ISL_070,Mui Wo GOPC,HA_GOPC,ISL,KWC,22.28129,113.93674,91,22932,False,official_snapshot
+GOPC_ISL_071,Cheung Chau St John GOPC,HA_GOPC,ISL,KWC,22.29496,114.01447,90,22680,False,official_snapshot
+GOPC_ISL_072,North Lamma Clinic,HA_GOPC,ISL,KWC,22.2083,114.02713,91,22932,False,official_snapshot
+GOPC_ISL_073,Peng Chau GOPC,HA_GOPC,ISL,KWC,22.22551,114.11298,100,25200,False,official_snapshot
+GOPC_ISL_074,Tai O Jockey Club GOPC,HA_GOPC,ISL,KWC,22.28929,113.94168,97,24444,False,official_snapshot
+EHC_ISL,Islands Elderly Health Centre,DH_EHC,ISL,KWC,22.2889,113.94164,84,21000,False,official_snapshot

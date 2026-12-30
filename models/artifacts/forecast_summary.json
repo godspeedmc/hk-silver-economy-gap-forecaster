@@ -1,0 +1,585 @@
+{
+  "forecast_horizon": {
+    "base_year": 2026,
+    "end_year": 2031
+  },
+  "scenarios": {
+    "baseline": {
+      "label": "Baseline C&SD Projection",
+      "description": "Official C&SD-calibrated 65+ and 85+ district cohort aging trajectory with current funded HA GOPC quotas and SWD RCHE licensed capacity.",
+      "hk_pop_65_plus_2026": 1962940,
+      "hk_pop_65_plus_2031": 2448127,
+      "hk_pop_85_plus_2026": 322397,
+      "hk_pop_85_plus_2031": 449280,
+      "hk_visit_deficit_2026": 0,
+      "hk_visit_deficit_2031": 0,
+      "hk_bed_deficit_2026": 24878,
+      "hk_bed_deficit_2031": 58025,
+      "hk_cumulative_visit_deficit_2026_2031": 0,
+      "hk_cumulative_bed_year_deficit_2026_2031": 244210,
+      "critical_districts_2031": 0,
+      "top_5_districts_2031": [
+        {
+          "gap_rank": 1,
+          "district_code": "KT",
+          "district_name": "Kwun Tong",
+          "ha_cluster": "KEC",
+          "demand_gap_index": 66.98,
+          "elderly_share_pct": 37.02,
+          "quota_utilization_pct": 96.08,
+          "bed_utilization_pct": 214.37,
+          "primary_care_gap_visits": -17782,
+          "rche_bed_deficit": 7943,
+          "severity_tier": "High"
+        },
+        {
+          "gap_rank": 2,
+          "district_code": "WTS",
+          "district_name": "Wong Tai Sin",
+          "ha_cluster": "KCC",
+          "demand_gap_index": 64.13,
+          "elderly_share_pct": 40.16,
+          "quota_utilization_pct": 87.74,
+          "bed_utilization_pct": 223.59,
+          "primary_care_gap_visits": -37940,
+          "rche_bed_deficit": 5323,
+          "severity_tier": "High"
+        },
+        {
+          "gap_rank": 3,
+          "district_code": "TM",
+          "district_name": "Tuen Mun",
+          "ha_cluster": "NTWC",
+          "demand_gap_index": 62.22,
+          "elderly_share_pct": 32.35,
+          "quota_utilization_pct": 99.48,
+          "bed_utilization_pct": 176.57,
+          "primary_care_gap_visits": -1571,
+          "rche_bed_deficit": 4039,
+          "severity_tier": "High"
+        },
+        {
+          "gap_rank": 4,
+          "district_code": "ST",
+          "district_name": "Sha Tin",
+          "ha_cluster": "NTEC",
+          "demand_gap_index": 61.13,
+          "elderly_share_pct": 33.37,
+          "quota_utilization_pct": 89.89,
+          "bed_utilization_pct": 190.09,
+          "primary_care_gap_visits": -46257,
+          "rche_bed_deficit": 6108,
+          "severity_tier": "High"
+        },
+        {
+          "gap_rank": 5,
+          "district_code": "SK",
+          "district_name": "Sai Kung",
+          "ha_cluster": "KEC",
+          "demand_gap_index": 60.44,
+          "elderly_share_pct": 28.96,
+          "quota_utilization_pct": 85.34,
+          "bed_utilization_pct": 244.51,
+          "primary_care_gap_visits": -46006,
+          "rche_bed_deficit": 4646,
+          "severity_tier": "High"
+        }
+      ],
+      "yearly_trajectory": [
+        {
+          "year": 2026,
+          "pop_65_plus": 1962940,
+          "pop_85_plus": 322397,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 24878,
+          "avg_demand_gap_index": 34.92,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2027,
+          "pop_65_plus": 2051448,
+          "pop_85_plus": 344497,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 30578,
+          "avg_demand_gap_index": 38.1,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2028,
+          "pop_65_plus": 2144026,
+          "pop_85_plus": 368124,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 36800,
+          "avg_demand_gap_index": 41.19,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2029,
+          "pop_65_plus": 2240864,
+          "pop_85_plus": 393385,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 43431,
+          "avg_demand_gap_index": 44.26,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2030,
+          "pop_65_plus": 2342161,
+          "pop_85_plus": 420398,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 50498,
+          "avg_demand_gap_index": 47.33,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2031,
+          "pop_65_plus": 2448127,
+          "pop_85_plus": 449280,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 58025,
+          "avg_demand_gap_index": 50.57,
+          "critical_district_count": 0
+        }
+      ]
+    },
+    "high_acuity_85_surge": {
+      "label": "High-Acuity 85+ Surge",
+      "description": "Accelerated longevity & multimorbidity scenario: +18% primary care visit intensity and +22% RCHE dependency among 85+ super-aged residents with flat public staffing.",
+      "hk_pop_65_plus_2026": 1962940,
+      "hk_pop_65_plus_2031": 2467532,
+      "hk_pop_85_plus_2026": 322397,
+      "hk_pop_85_plus_2031": 464506,
+      "hk_visit_deficit_2026": 0,
+      "hk_visit_deficit_2031": 47578,
+      "hk_bed_deficit_2026": 37862,
+      "hk_bed_deficit_2031": 81315,
+      "hk_cumulative_visit_deficit_2026_2031": 54364,
+      "hk_cumulative_bed_year_deficit_2026_2031": 352129,
+      "critical_districts_2031": 2,
+      "top_5_districts_2031": [
+        {
+          "gap_rank": 1,
+          "district_code": "KT",
+          "district_name": "Kwun Tong",
+          "ha_cluster": "KEC",
+          "demand_gap_index": 69.4,
+          "elderly_share_pct": 37.02,
+          "quota_utilization_pct": 104.01,
+          "bed_utilization_pct": 254.85,
+          "primary_care_gap_visits": 17780,
+          "rche_bed_deficit": 10542,
+          "severity_tier": "Critical"
+        },
+        {
+          "gap_rank": 2,
+          "district_code": "TM",
+          "district_name": "Tuen Mun",
+          "ha_cluster": "NTWC",
+          "demand_gap_index": 68.24,
+          "elderly_share_pct": 32.35,
+          "quota_utilization_pct": 106.9,
+          "bed_utilization_pct": 208.2,
+          "primary_care_gap_visits": 20243,
+          "rche_bed_deficit": 5595,
+          "severity_tier": "Critical"
+        },
+        {
+          "gap_rank": 3,
+          "district_code": "WTS",
+          "district_name": "Wong Tai Sin",
+          "ha_cluster": "KCC",
+          "demand_gap_index": 66.44,
+          "elderly_share_pct": 40.16,
+          "quota_utilization_pct": 95.32,
+          "bed_utilization_pct": 266.77,
+          "primary_care_gap_visits": -14134,
+          "rche_bed_deficit": 7041,
+          "severity_tier": "High"
+        },
+        {
+          "gap_rank": 4,
+          "district_code": "KWT",
+          "district_name": "Kwai Tsing",
+          "ha_cluster": "KWC",
+          "demand_gap_index": 66.4,
+          "elderly_share_pct": 35.54,
+          "quota_utilization_pct": 103.14,
+          "bed_utilization_pct": 206.17,
+          "primary_care_gap_visits": 9555,
+          "rche_bed_deficit": 5887,
+          "severity_tier": "High"
+        },
+        {
+          "gap_rank": 5,
+          "district_code": "ST",
+          "district_name": "Sha Tin",
+          "ha_cluster": "NTEC",
+          "demand_gap_index": 63.16,
+          "elderly_share_pct": 33.37,
+          "quota_utilization_pct": 96.57,
+          "bed_utilization_pct": 223.8,
+          "primary_care_gap_visits": -15321,
+          "rche_bed_deficit": 8228,
+          "severity_tier": "High"
+        }
+      ],
+      "yearly_trajectory": [
+        {
+          "year": 2026,
+          "pop_65_plus": 1962940,
+          "pop_85_plus": 322397,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 37862,
+          "avg_demand_gap_index": 39.75,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2027,
+          "pop_65_plus": 2054990,
+          "pop_85_plus": 347151,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 45509,
+          "avg_demand_gap_index": 43.08,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2028,
+          "pop_65_plus": 2151268,
+          "pop_85_plus": 373611,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 53637,
+          "avg_demand_gap_index": 46.53,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2029,
+          "pop_65_plus": 2251980,
+          "pop_85_plus": 401905,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 62295,
+          "avg_demand_gap_index": 50.02,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2030,
+          "pop_65_plus": 2357328,
+          "pop_85_plus": 432157,
+          "primary_care_visit_deficit": 6786,
+          "rche_bed_deficit": 71511,
+          "avg_demand_gap_index": 53.44,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2031,
+          "pop_65_plus": 2467532,
+          "pop_85_plus": 464506,
+          "primary_care_visit_deficit": 47578,
+          "rche_bed_deficit": 81315,
+          "avg_demand_gap_index": 56.73,
+          "critical_district_count": 2
+        }
+      ]
+    },
+    "policy_private_expansion": {
+      "label": "Policy + Private Clinic Expansion",
+      "description": "Phased HA GOPC quota lift (+2.2% YoY), SWD contract RCHE pipeline (+2.0% YoY), and PPP / private medical group clinic expansion capturing 12% of excess demand in underserved TPUs.",
+      "hk_pop_65_plus_2026": 1962940,
+      "hk_pop_65_plus_2031": 2448127,
+      "hk_pop_85_plus_2026": 322397,
+      "hk_pop_85_plus_2031": 449280,
+      "hk_visit_deficit_2026": 0,
+      "hk_visit_deficit_2031": 0,
+      "hk_bed_deficit_2026": 22005,
+      "hk_bed_deficit_2031": 48179,
+      "hk_cumulative_visit_deficit_2026_2031": 0,
+      "hk_cumulative_bed_year_deficit_2026_2031": 206439,
+      "critical_districts_2031": 0,
+      "top_5_districts_2031": [
+        {
+          "gap_rank": 1,
+          "district_code": "KT",
+          "district_name": "Kwun Tong",
+          "ha_cluster": "KEC",
+          "demand_gap_index": 61.16,
+          "elderly_share_pct": 37.02,
+          "quota_utilization_pct": 76.96,
+          "bed_utilization_pct": 193.75,
+          "primary_care_gap_visits": -113748,
+          "rche_bed_deficit": 6977,
+          "severity_tier": "High"
+        },
+        {
+          "gap_rank": 2,
+          "district_code": "WTS",
+          "district_name": "Wong Tai Sin",
+          "ha_cluster": "KCC",
+          "demand_gap_index": 58.8,
+          "elderly_share_pct": 40.16,
+          "quota_utilization_pct": 70.23,
+          "bed_utilization_pct": 201.93,
+          "primary_care_gap_visits": -100150,
+          "rche_bed_deficit": 4704,
+          "severity_tier": "High"
+        },
+        {
+          "gap_rank": 3,
+          "district_code": "SK",
+          "district_name": "Sai Kung",
+          "ha_cluster": "KEC",
+          "demand_gap_index": 55.32,
+          "elderly_share_pct": 28.96,
+          "quota_utilization_pct": 68.52,
+          "bed_utilization_pct": 221.68,
+          "primary_care_gap_visits": -107461,
+          "rche_bed_deficit": 4192,
+          "severity_tier": "High"
+        },
+        {
+          "gap_rank": 4,
+          "district_code": "TM",
+          "district_name": "Tuen Mun",
+          "ha_cluster": "NTWC",
+          "demand_gap_index": 51.57,
+          "elderly_share_pct": 32.35,
+          "quota_utilization_pct": 79.8,
+          "bed_utilization_pct": 159.92,
+          "primary_care_gap_visits": -66089,
+          "rche_bed_deficit": 3387,
+          "severity_tier": "Moderate"
+        },
+        {
+          "gap_rank": 5,
+          "district_code": "ST",
+          "district_name": "Sha Tin",
+          "ha_cluster": "NTEC",
+          "demand_gap_index": 50.72,
+          "elderly_share_pct": 33.37,
+          "quota_utilization_pct": 72.1,
+          "bed_utilization_pct": 172.17,
+          "primary_care_gap_visits": -138750,
+          "rche_bed_deficit": 5243,
+          "severity_tier": "Moderate"
+        }
+      ],
+      "yearly_trajectory": [
+        {
+          "year": 2026,
+          "pop_65_plus": 1962940,
+          "pop_85_plus": 322397,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 22005,
+          "avg_demand_gap_index": 33.42,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2027,
+          "pop_65_plus": 2051448,
+          "pop_85_plus": 344497,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 26447,
+          "avg_demand_gap_index": 35.54,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2028,
+          "pop_65_plus": 2144026,
+          "pop_85_plus": 368124,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 31226,
+          "avg_demand_gap_index": 37.61,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2029,
+          "pop_65_plus": 2240864,
+          "pop_85_plus": 393385,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 36467,
+          "avg_demand_gap_index": 39.66,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2030,
+          "pop_65_plus": 2342161,
+          "pop_85_plus": 420398,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 42115,
+          "avg_demand_gap_index": 41.7,
+          "critical_district_count": 0
+        },
+        {
+          "year": 2031,
+          "pop_65_plus": 2448127,
+          "pop_85_plus": 449280,
+          "primary_care_visit_deficit": 0,
+          "rche_bed_deficit": 48179,
+          "avg_demand_gap_index": 43.98,
+          "critical_district_count": 0
+        }
+      ]
+    }
+  },
+  "sensitivity_vs_baseline_2031": {
+    "high_acuity_85_surge": {
+      "bed_deficit_delta_2031": 23290,
+      "visit_deficit_delta_2031": 47578
+    },
+    "policy_private_expansion": {
+      "bed_deficit_delta_2031": -9846,
+      "visit_deficit_delta_2031": 0
+    }
+  },
+  "top_10_private_clinic_tpus": [
+    {
+      "site_priority_rank": 1,
+      "tpu_code": "161",
+      "tpu_name": "Chai Wan",
+      "district_code": "EST",
+      "district_name": "Eastern",
+      "cluster_tier": "Tier 1: Prime Private Clinic Hub",
+      "site_opportunity_score": 78.39,
+      "insurer_network_pressure_score": 55.2,
+      "e2sfca_composite_norm": 0.3757,
+      "nearest_gopc_minutes": 10.03,
+      "pop_65_plus_2031": 42321,
+      "est_annual_clinic_revenue_hkd_m": 10.66,
+      "recommended_new_clinics": 0.68
+    },
+    {
+      "site_priority_rank": 2,
+      "tpu_code": "423",
+      "tpu_name": "Butterfly & Wu King",
+      "district_code": "TM",
+      "district_name": "Tuen Mun",
+      "cluster_tier": "Tier 1: Prime Private Clinic Hub",
+      "site_opportunity_score": 76.65,
+      "insurer_network_pressure_score": 59.96,
+      "e2sfca_composite_norm": 0.3354,
+      "nearest_gopc_minutes": 5.43,
+      "pop_65_plus_2031": 37004,
+      "est_annual_clinic_revenue_hkd_m": 9.33,
+      "recommended_new_clinics": 0.59
+    },
+    {
+      "site_priority_rank": 3,
+      "tpu_code": "293",
+      "tpu_name": "Shun Lee & Shun Tin",
+      "district_code": "KT",
+      "district_name": "Kwun Tong",
+      "cluster_tier": "Tier 1: Prime Private Clinic Hub",
+      "site_opportunity_score": 75.79,
+      "insurer_network_pressure_score": 54.86,
+      "e2sfca_composite_norm": 0.49,
+      "nearest_gopc_minutes": 2.63,
+      "pop_65_plus_2031": 42921,
+      "est_annual_clinic_revenue_hkd_m": 10.82,
+      "recommended_new_clinics": 0.69
+    },
+    {
+      "site_priority_rank": 4,
+      "tpu_code": "163",
+      "tpu_name": "Siu Sai Wan",
+      "district_code": "EST",
+      "district_name": "Eastern",
+      "cluster_tier": "Tier 1: Prime Private Clinic Hub",
+      "site_opportunity_score": 75.64,
+      "insurer_network_pressure_score": 58.05,
+      "e2sfca_composite_norm": 0.2129,
+      "nearest_gopc_minutes": 4.59,
+      "pop_65_plus_2031": 33094,
+      "est_annual_clinic_revenue_hkd_m": 8.34,
+      "recommended_new_clinics": 0.53
+    },
+    {
+      "site_priority_rank": 5,
+      "tpu_code": "831",
+      "tpu_name": "Po Lam & Hang Hau",
+      "district_code": "SK",
+      "district_name": "Sai Kung",
+      "cluster_tier": "Tier 3: Insurer Network Watchlist",
+      "site_opportunity_score": 75.48,
+      "insurer_network_pressure_score": 61.28,
+      "e2sfca_composite_norm": 0.3733,
+      "nearest_gopc_minutes": 8.75,
+      "pop_65_plus_2031": 41918,
+      "est_annual_clinic_revenue_hkd_m": 10.56,
+      "recommended_new_clinics": 0.67
+    },
+    {
+      "site_priority_rank": 6,
+      "tpu_code": "284",
+      "tpu_name": "Tsz Wan Shan",
+      "district_code": "WTS",
+      "district_name": "Wong Tai Sin",
+      "cluster_tier": "Tier 1: Prime Private Clinic Hub",
+      "site_opportunity_score": 75.45,
+      "insurer_network_pressure_score": 54.47,
+      "e2sfca_composite_norm": 0.4906,
+      "nearest_gopc_minutes": 5.25,
+      "pop_65_plus_2031": 38066,
+      "est_annual_clinic_revenue_hkd_m": 9.59,
+      "recommended_new_clinics": 0.61
+    },
+    {
+      "site_priority_rank": 7,
+      "tpu_code": "754",
+      "tpu_name": "Sha Kok & Pok Hong",
+      "district_code": "ST",
+      "district_name": "Sha Tin",
+      "cluster_tier": "Tier 1: Prime Private Clinic Hub",
+      "site_opportunity_score": 75.1,
+      "insurer_network_pressure_score": 53.38,
+      "e2sfca_composite_norm": 0.455,
+      "nearest_gopc_minutes": 1.36,
+      "pop_65_plus_2031": 43080,
+      "est_annual_clinic_revenue_hkd_m": 10.86,
+      "recommended_new_clinics": 0.69
+    },
+    {
+      "site_priority_rank": 8,
+      "tpu_code": "757",
+      "tpu_name": "Ma On Shan Town",
+      "district_code": "ST",
+      "district_name": "Sha Tin",
+      "cluster_tier": "Tier 3: Insurer Network Watchlist",
+      "site_opportunity_score": 74.78,
+      "insurer_network_pressure_score": 59.77,
+      "e2sfca_composite_norm": 0.3429,
+      "nearest_gopc_minutes": 9.4,
+      "pop_65_plus_2031": 52239,
+      "est_annual_clinic_revenue_hkd_m": 13.16,
+      "recommended_new_clinics": 0.84
+    },
+    {
+      "site_priority_rank": 9,
+      "tpu_code": "424",
+      "tpu_name": "Leung King & Kin Sang",
+      "district_code": "TM",
+      "district_name": "Tuen Mun",
+      "cluster_tier": "Tier 1: Prime Private Clinic Hub",
+      "site_opportunity_score": 74.68,
+      "insurer_network_pressure_score": 57.5,
+      "e2sfca_composite_norm": 0.415,
+      "nearest_gopc_minutes": 5.23,
+      "pop_65_plus_2031": 36810,
+      "est_annual_clinic_revenue_hkd_m": 9.28,
+      "recommended_new_clinics": 0.59
+    },
+    {
+      "site_priority_rank": 10,
+      "tpu_code": "321",
+      "tpu_name": "Kwai Chung North & Shek Yam",
+      "district_code": "KWT",
+      "district_name": "Kwai Tsing",
+      "cluster_tier": "Tier 1: Prime Private Clinic Hub",
+      "site_opportunity_score": 74.48,
+      "insurer_network_pressure_score": 54.64,
+      "e2sfca_composite_norm": 0.4205,
+      "nearest_gopc_minutes": 6.17,
+      "pop_65_plus_2031": 37564,
+      "est_annual_clinic_revenue_hkd_m": 9.47,
+      "recommended_new_clinics": 0.6
+    }
+  ],
+  "total_private_market_opportunity_hkd_m_2031": 155.37
+}
