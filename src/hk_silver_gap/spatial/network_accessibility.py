@@ -293,6 +293,20 @@ def compute_e2sfca_accessibility(
         0.55 * _norm(out_df["e2sfca_gopc_score"]) + 0.45 * _norm(out_df["e2sfca_rche_score"])
     ).round(4)
 
+    out_df = out_df[
+        [
+            "tpu_code",
+            "district_code",
+            "e2sfca_gopc_score",
+            "e2sfca_rche_score",
+            "e2sfca_composite_norm",
+            "nearest_gopc_minutes",
+            "nearest_mtr_walk_minutes",
+            "nearest_mtr_station",
+            "reachable_gopcs_30m",
+        ]
+    ]
+
     return SpatialAccessibilityResult(
         scores_df=out_df,
         graph_nodes=graph.number_of_nodes(),

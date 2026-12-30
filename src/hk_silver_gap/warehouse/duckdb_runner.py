@@ -76,7 +76,7 @@ def _load_csv_table(conn: Any, table_name: str, csv_path: Path) -> int:
         raise FileNotFoundError(f"Missing required input snapshot: {csv_path}")
     conn.execute(f"DELETE FROM {table_name}")
     conn.execute(
-        f"INSERT INTO {table_name} SELECT * FROM read_csv_auto('{csv_path.as_posix()}', header=true)"
+        f"INSERT INTO {table_name} BY NAME SELECT * FROM read_csv_auto('{csv_path.as_posix()}', header=true)"
     )
     row = conn.execute(f"SELECT COUNT(*) FROM {table_name}").fetchone()
     return int(row[0]) if row else 0
