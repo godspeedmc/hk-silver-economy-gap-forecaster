@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from hk_silver_gap.config import REPO_ROOT
 from hk_silver_gap.export.pages_export import export_pages_json
 from hk_silver_gap.export.pbi_export import export_powerbi_tables
 from hk_silver_gap.forecast.scenario_engine import run_forecast_summary
@@ -45,7 +46,7 @@ def test_forecast_scenarios_and_exports_end_to_end(tmp_path: Path) -> None:
         assert (pbi_dir / f"{table}.parquet").exists()
         assert pbi_counts[table] > 0
 
-    # GitHub Pages JSON contract
+    # GitHub Pages JSON contract (including MTR network & 4-factor index sub-scores)
     out_json = export_pages_json(db_path=db_path, output_path=pages_json)
     assert out_json.exists()
     payload = json.loads(out_json.read_text(encoding="utf-8"))
@@ -54,3 +55,24 @@ def test_forecast_scenarios_and_exports_end_to_end(tmp_path: Path) -> None:
     assert len(payload["district_forecasts"]) == 18 * 6 * 3
     assert len(payload["tpus"]) >= 90
     assert len(payload["facilities"]) == 92
+    assert len(payload["mtr_stations"]) >= 60
+    assert len(payload["mtr_edges"]) >= 70
+    sample_fc = payload["district_forecasts"][0]
+    for key in (
+        "quota_pressure_score",
+        "bed_pressure_score",
+        "acuity_85_score",
+        "accessibility_penalty_score",
+    ):
+        assert key in sample_fc
+
+
+def test_dashboards_have_no_carto_api_key_dependencies() -> None:
+    """Regression guard ensuring neither GitHub Pages nor Streamlit relies on CARTO basemaps."""
+    pages_html = (REPO_ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+    streamlit_py = (REPO_ROOT / "app" / "streamlit_app.py").read_text(encoding="utf-8")
+
+    assert "cartocdn.com" not in pages_html
+    assert "carto.com" not in pages_html
+    assert "carto-positron" not in streamlit_py
+    assert "carto-darkmatter" not in streamlit_py

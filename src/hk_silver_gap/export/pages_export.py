@@ -32,7 +32,36 @@ def export_pages_json(
         db_path=target_db,
     )
     fac_df = query_dataframe(
-        "SELECT facility_id, facility_name, facility_type, district_code, ha_cluster, lat, lon, daily_quota_slots, annual_quota_visits, evening_weekend_clinic FROM silver_facilities_clean",
+        """
+        SELECT facility_id, facility_name, facility_type, district_code, ha_cluster,
+               lat, lon, daily_quota_slots, annual_quota_visits, evening_weekend_clinic
+        FROM silver_facilities_clean
+        """,
+        db_path=target_db,
+    )
+    mtr_stations_df = query_dataframe(
+        """
+        SELECT station_id, station_name, lines, district_code, lat, lon, is_interchange
+        FROM bronze_mtr_stations
+        ORDER BY station_id
+        """,
+        db_path=target_db,
+    )
+    mtr_edges_df = query_dataframe(
+        """
+        SELECT
+            e.from_station,
+            e.to_station,
+            e.line_code,
+            e.travel_minutes,
+            s1.lat AS from_lat,
+            s1.lon AS from_lon,
+            s2.lat AS to_lat,
+            s2.lon AS to_lon
+        FROM bronze_mtr_edges e
+        JOIN bronze_mtr_stations s1 ON e.from_station = s1.station_id
+        JOIN bronze_mtr_stations s2 ON e.to_station = s2.station_id
+        """,
         db_path=target_db,
     )
 
@@ -99,6 +128,10 @@ def export_pages_json(
                     "cumulative_bed_year_deficit",
                     "district_e2sfca_norm",
                     "avg_nearest_gopc_minutes",
+                    "quota_pressure_score",
+                    "bed_pressure_score",
+                    "acuity_85_score",
+                    "accessibility_penalty_score",
                     "demand_gap_index",
                     "gap_rank",
                     "yoy_rank_movement",
@@ -141,6 +174,8 @@ def export_pages_json(
             ].to_json(orient="records")
         ),
         "facilities": json.loads(fac_df.to_json(orient="records")),
+        "mtr_stations": json.loads(mtr_stations_df.to_json(orient="records")),
+        "mtr_edges": json.loads(mtr_edges_df.to_json(orient="records")),
     }
 
     out_file.write_text(json.dumps(payload, indent=2), encoding="utf-8")

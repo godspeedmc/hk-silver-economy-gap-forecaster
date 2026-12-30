@@ -134,7 +134,7 @@ def main() -> None:
         col_map, col_bar = st.columns([1.2, 1.0])
         with col_map:
             st.subheader(f"Healthcare Accessibility & Demand-Gap Index ({selected_year})")
-            fig_map = px.scatter_mapbox(
+            fig_map = px.scatter_map(
                 yr_slice,
                 lat="lat",
                 lon="lon",
@@ -156,7 +156,7 @@ def main() -> None:
                     "lat": False,
                     "lon": False,
                 },
-                mapbox_style="carto-positron",
+                map_style="open-street-map",
                 height=460,
             )
             fig_map.update_layout(margin={"r": 0, "t": 10, "l": 0, "b": 0})
@@ -209,7 +209,7 @@ def main() -> None:
         c1, c2 = st.columns([1.2, 1.0])
         with c1:
             st.subheader("TPU Expansion Clusters (GeoPandas + NetworkX E2SFCA + K-Means)")
-            fig_tpu_map = px.scatter_mapbox(
+            fig_tpu_map = px.scatter_map(
                 tpu_slice,
                 lat="lat",
                 lon="lon",
@@ -230,7 +230,7 @@ def main() -> None:
                     "lat": False,
                     "lon": False,
                 },
-                mapbox_style="carto-positron",
+                map_style="open-street-map",
                 height=460,
             )
             fig_tpu_map.update_layout(margin={"r": 0, "t": 10, "l": 0, "b": 0}, legend_title_text="Cluster Tier")
