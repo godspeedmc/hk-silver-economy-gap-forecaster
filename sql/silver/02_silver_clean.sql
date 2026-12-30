@@ -178,14 +178,16 @@ SELECT
     h.yoy_65_plus_growth_pct,
     h.yoy_85_plus_growth_pct,
     h.median_household_income_hkd,
-    -- Primary care public visit demand (HA GOPC + DH EHC target share = 34% of total visits)
+    -- Primary care public visit demand (HK HA GOPC + DH EHC share: ~30% under-65 acute, ~50% 65+ chronic follow-ups)
     ROUND(
-        0.34 * (
-            h.pop_under_65 * 0.42
-            + h.pop_65_74 * 3.10
-            + h.pop_75_84 * 4.85
-            + (b.b_85 + (h.pop_85_plus - b.b_85) * s.pop_85_growth_multiplier)
-              * 6.40 * s.acuity_85_visit_multiplier
+        (
+            0.30 * h.pop_under_65 * 0.42
+            + 0.50 * (
+                h.pop_65_74 * 3.10
+                + h.pop_75_84 * 4.85
+                + (b.b_85 + (h.pop_85_plus - b.b_85) * s.pop_85_growth_multiplier)
+                  * 6.40 * s.acuity_85_visit_multiplier
+            )
         ) * (1.0 - s.private_diversion_relief * LEAST(1.0, (h.year - 2025) / 5.0)),
         0
     ) AS projected_public_visits_demand,
