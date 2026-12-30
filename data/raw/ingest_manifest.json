@@ -4,7 +4,7 @@
     "status": "fallback_snapshot",
     "row_count": 144,
     "output_file": "csd_district_age_projections.csv",
-    "fetched_at_utc": "2026-12-30T09:34:41.984882+00:00",
+    "fetched_at_utc": "2026-12-30T10:01:06.193492+00:00",
     "message": "Using pinned local snapshot (144 rows) at csd_district_age_projections.csv"
   },
   {
@@ -12,7 +12,7 @@
     "status": "fallback_snapshot",
     "row_count": 92,
     "output_file": "ha_gopc_ehc_facilities.csv",
-    "fetched_at_utc": "2026-12-30T09:34:45.430598+00:00",
+    "fetched_at_utc": "2026-12-30T10:01:09.704093+00:00",
     "message": "Using pinned local snapshot (92 rows) at ha_gopc_ehc_facilities.csv"
   },
   {
@@ -20,7 +20,7 @@
     "status": "fallback_snapshot",
     "row_count": 805,
     "output_file": "swd_rche_facilities.csv",
-    "fetched_at_utc": "2026-12-30T09:34:47.413247+00:00",
+    "fetched_at_utc": "2026-12-30T10:01:11.967089+00:00",
     "message": "Using pinned local snapshot (805 rows) at swd_rche_facilities.csv"
   }
 ]
