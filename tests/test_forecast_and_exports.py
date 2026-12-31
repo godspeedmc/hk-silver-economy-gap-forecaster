@@ -76,3 +76,20 @@ def test_dashboards_have_no_carto_api_key_dependencies() -> None:
     assert "carto.com" not in pages_html
     assert "carto-positron" not in streamlit_py
     assert "carto-darkmatter" not in streamlit_py
+
+
+def test_dashboards_support_bilingual_en_zh_hk() -> None:
+    """Regression guard ensuring EN / 繁體中文 language switcher exists in both dashboards."""
+    from hk_silver_gap.i18n import STRINGS, t
+
+    pages_html = (REPO_ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+    streamlit_py = (REPO_ROOT / "app" / "streamlit_app.py").read_text(encoding="utf-8")
+
+    assert "繁體中文" in pages_html
+    assert "zh_HK" in pages_html
+    assert "label/hk/${labelCode}/wgs84" in pages_html
+    assert "hk_silver_gap.i18n" in streamlit_py
+    assert "zh_HK" in streamlit_py
+    assert set(STRINGS["en"].keys()) == set(STRINGS["zh_HK"].keys())
+    assert "繁體中文" in t("lang_button", "en")
+    assert "English" in t("lang_button", "zh_HK")

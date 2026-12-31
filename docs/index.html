@@ -24,7 +24,7 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang HK", "Microsoft JhengHei", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
@@ -45,6 +45,7 @@
     }
     h1 { font-size: 1.4rem; font-weight: 700; letter-spacing: -0.02em; }
     .subtitle { color: var(--muted); font-size: 0.86rem; margin-top: 0.25rem; }
+    .header-right { display: flex; gap: 0.55rem; flex-wrap: wrap; align-items: center; }
     .badge {
       display: inline-flex;
       align-items: center;
@@ -56,6 +57,29 @@
       background: rgba(56, 189, 248, 0.14);
       color: var(--accent);
       border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .lang-btn {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      border-radius: 999px;
+      padding: 0.24rem 0.72rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #082f49;
     }
     main { max-width: 1440px; margin: 0 auto; padding: 1.25rem 1.75rem 3rem; }
     .controls {
@@ -166,7 +190,6 @@
     }
     .map-shell { position: relative; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
     #hk-map { height: 485px; background: #0f172a; }
-    /* Dark CSS filter applied ONLY to OSM basemap tiles — markers, polylines, popups stay crisp true-color */
     #hk-map.dark-osm-tiles .leaflet-tile-pane {
       filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(88%) saturate(85%);
     }
@@ -246,11 +269,15 @@
   <header>
     <div class="header-inner">
       <div>
-        <h1>HK Silver Economy — Healthcare &amp; Elderly Care Capacity Gap Forecaster</h1>
-        <p class="subtitle">C&amp;SD 65+/85+ Projections &middot; HA GOPC (74) &amp; DH EHC (18) Quotas &middot; SWD RCHE Beds &middot; GeoPandas/NetworkX E2SFCA &amp; TPU Clustering</p>
+        <h1 id="hdr-title">HK Silver Economy — Healthcare &amp; Elderly Care Capacity Gap Forecaster</h1>
+        <p class="subtitle" id="hdr-sub">C&amp;SD 65+/85+ Projections &middot; HA GOPC (74) &amp; DH EHC (18) Quotas &middot; SWD RCHE Beds &middot; GeoPandas/NetworkX E2SFCA &amp; TPU Clustering</p>
       </div>
-      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
-        <span class="badge">Zero-API-Key Maps</span>
+      <div class="header-right">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" id="lang-en" class="lang-btn active">EN</button>
+          <button type="button" id="lang-zh" class="lang-btn">繁體中文</button>
+        </div>
+        <span class="badge" id="badge-no-key">Zero-API-Key Maps</span>
         <span class="badge" id="meta-badge">Loading pipeline snapshot...</span>
       </div>
     </div>
@@ -261,50 +288,43 @@
     <section class="controls">
       <div class="control-row">
         <div class="control-group">
-          <label>Stakeholder Persona Lens</label>
+          <label id="lbl-persona">Stakeholder Persona Lens</label>
           <div class="btn-group" id="persona-buttons"></div>
         </div>
         <div class="control-group">
-          <label>Projection Scenario</label>
+          <label id="lbl-scenario">Projection Scenario</label>
           <div class="btn-group" id="scenario-buttons"></div>
         </div>
         <div class="control-group">
-          <label>Forecast Year: <strong id="year-label">2031</strong></label>
+          <label><span id="lbl-year">Forecast Year</span>: <strong id="year-label">2031</strong></label>
           <input type="range" id="year-slider" min="2026" max="2031" value="2031" step="1" />
         </div>
       </div>
       <div class="control-row">
         <div class="control-group">
-          <label>Map Layer</label>
+          <label id="lbl-layer">Map Layer</label>
           <div class="btn-group" id="layer-buttons">
-            <button class="btn active" data-layer="districts">18 Districts (Public Gap)</button>
-            <button class="btn" data-layer="tpus">TPU Clusters (Private Clinics)</button>
-            <button class="btn" data-layer="facilities">HA GOPCs &amp; DH EHCs</button>
+            <button class="btn active" data-layer="districts" id="btn-layer-dist">18 Districts (Public Gap)</button>
+            <button class="btn" data-layer="tpus" id="btn-layer-tpu">TPU Clusters (Private Clinics)</button>
+            <button class="btn" data-layer="facilities" id="btn-layer-fac">HA GOPCs &amp; DH EHCs</button>
           </div>
         </div>
         <div class="control-group">
-          <label>Basemap (No API Key Required)</label>
+          <label id="lbl-basemap">Basemap (No API Key Required)</label>
           <div class="btn-group" id="basemap-buttons">
-            <button class="btn btn-sm active" data-bm="dark_osm">Dark OSM</button>
-            <button class="btn btn-sm" data-bm="hk_lands">HK Lands Dept Official</button>
-            <button class="btn btn-sm" data-bm="esri_dark">Esri Dark Gray</button>
+            <button class="btn btn-sm active" data-bm="dark_osm" id="btn-bm-osm">Dark OSM</button>
+            <button class="btn btn-sm" data-bm="hk_lands" id="btn-bm-hk">HK Lands Dept Official</button>
+            <button class="btn btn-sm" data-bm="esri_dark" id="btn-bm-esri">Esri Dark Gray</button>
           </div>
         </div>
         <div class="control-group">
-          <label>Filters &amp; Overlay</label>
+          <label id="lbl-filters">Filters &amp; Overlay</label>
           <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
-            <select id="region-select">
-              <option value="ALL">All Regions (18)</option>
-              <option value="Hong Kong Island">Hong Kong Island</option>
-              <option value="Kowloon">Kowloon</option>
-              <option value="New Territories">New Territories</option>
-            </select>
-            <select id="cluster-select">
-              <option value="ALL">All HA Clusters</option>
-            </select>
+            <select id="region-select"></select>
+            <select id="cluster-select"></select>
             <label style="display:flex;align-items:center;gap:0.3rem;font-size:0.78rem;text-transform:none;color:var(--text);cursor:pointer;">
               <input type="checkbox" id="mtr-toggle" checked style="accent-color:var(--accent);" />
-              MTR Rail Network
+              <span id="lbl-mtr">MTR Rail Network</span>
             </label>
           </div>
         </div>
@@ -338,7 +358,7 @@
           <span id="inspector-tier" class="pill pill-Critical">Critical</span>
         </div>
         <div class="inspector-grid" id="inspector-stats"></div>
-        <div style="font-size:0.76rem;color:var(--muted);margin-bottom:0.45rem;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;">
+        <div id="lbl-decomp" style="font-size:0.76rem;color:var(--muted);margin-bottom:0.45rem;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;">
           Demand-Gap Index Decomposition (Weighted 0–100)
         </div>
         <div id="inspector-decomp"></div>
@@ -346,16 +366,16 @@
 
         <div class="sim-box">
           <div style="display:flex;justify-content:space-between;align-items:center;">
-            <span style="font-size:0.76rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:0.04em;">Private Clinic ROI Simulator (Top 15 TPUs)</span>
+            <span id="lbl-sim" style="font-size:0.76rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:0.04em;">Private Clinic ROI Simulator (Top 15 TPUs)</span>
             <strong id="sim-rev-readout" style="color:var(--accent);font-size:0.95rem;">HK$0M</strong>
           </div>
           <div class="sim-grid">
             <label>
-              <span>Blended Fee: <strong id="fee-readout" style="color:var(--text);">HK$560</strong></span>
+              <span><span id="lbl-fee">Blended Fee</span>: <strong id="fee-readout" style="color:var(--text);">HK$560</strong></span>
               <input type="range" id="fee-slider" min="360" max="860" step="20" value="560" />
             </label>
             <label>
-              <span>Clinic Capacity/Yr: <strong id="cap-readout" style="color:var(--text);">28,000</strong></span>
+              <span><span id="lbl-cap">Clinic Capacity/Yr</span>: <strong id="cap-readout" style="color:var(--text);">28,000</strong></span>
               <input type="range" id="cap-slider" min="18000" max="38000" step="2000" value="28000" />
             </label>
           </div>
@@ -368,15 +388,15 @@
     <section class="grid-2">
       <div class="card">
         <div class="card-title">
-          <span>18-District Capacity-Gap Ranking (RANK() OVER)</span>
-          <span class="badge">Click bar to inspect</span>
+          <span id="title-rank">18-District Capacity-Gap Ranking (RANK() OVER)</span>
+          <span class="badge" id="badge-click-bar">Click bar to inspect</span>
         </div>
         <div id="rank-chart" class="chart-box"></div>
       </div>
       <div class="card">
         <div class="card-title">
-          <span>TPU Expansion Quadrant — E2SFCA Access vs. 2031 65+ Demand</span>
-          <span class="badge">Top-Left = Underserved Sweet Spot</span>
+          <span id="title-quad">TPU Expansion Quadrant — E2SFCA Access vs. 2031 65+ Demand</span>
+          <span class="badge" id="badge-sweet">Top-Left = Underserved Sweet Spot</span>
         </div>
         <div id="quad-chart" class="chart-box"></div>
       </div>
@@ -385,11 +405,11 @@
     <!-- 5-Year Scenario Trajectories -->
     <section class="grid-2">
       <div class="card">
-        <div class="card-title"><span>5-Year HK RCHE Bed Deficit by Scenario (2026–2031)</span></div>
+        <div class="card-title"><span id="title-traj-bed">5-Year HK RCHE Bed Deficit by Scenario (2026–2031)</span></div>
         <div id="traj-bed-chart" class="chart-box-sm"></div>
       </div>
       <div class="card">
-        <div class="card-title"><span>5-Year HK Primary-Care Visit Deficit by Scenario (2026–2031)</span></div>
+        <div class="card-title"><span id="title-traj-vis">5-Year HK Primary-Care Visit Deficit by Scenario (2026–2031)</span></div>
         <div id="traj-visit-chart" class="chart-box-sm"></div>
       </div>
     </section>
@@ -398,7 +418,7 @@
     <section class="grid-2">
       <div class="card">
         <div class="card-title">
-          <span>Public Planning View — 18-District Deficit Ledger</span>
+          <span id="title-dist-tbl">Public Planning View — 18-District Deficit Ledger</span>
           <div class="table-tools">
             <input type="text" id="dist-search" placeholder="Search district..." />
             <button class="btn btn-sm" id="export-dist-csv">Download CSV</button>
@@ -408,14 +428,14 @@
           <table>
             <thead>
               <tr>
-                <th data-dsort="gap_rank">Rank</th>
-                <th data-dsort="district_name">District</th>
-                <th data-dsort="ha_cluster">Cluster</th>
-                <th data-dsort="demand_gap_index">Index</th>
-                <th data-dsort="elderly_share_pct">65+ %</th>
-                <th data-dsort="quota_utilization_pct">GOPC Util</th>
-                <th data-dsort="rche_bed_deficit">RCHE Deficit</th>
-                <th data-dsort="severity_tier">Tier</th>
+                <th data-dsort="gap_rank" id="th-d-rank">Rank</th>
+                <th data-dsort="district_name" id="th-d-dist">District</th>
+                <th data-dsort="ha_cluster" id="th-d-cluster">Cluster</th>
+                <th data-dsort="demand_gap_index" id="th-d-idx">Index</th>
+                <th data-dsort="elderly_share_pct" id="th-d-65">65+ %</th>
+                <th data-dsort="quota_utilization_pct" id="th-d-util">GOPC Util</th>
+                <th data-dsort="rche_bed_deficit" id="th-d-bed">RCHE Deficit</th>
+                <th data-dsort="severity_tier" id="th-d-tier">Tier</th>
               </tr>
             </thead>
             <tbody id="district-tbody"></tbody>
@@ -436,13 +456,13 @@
             <thead>
               <tr>
                 <th data-tsort="site_priority_rank">#</th>
-                <th data-tsort="tpu_name">TPU</th>
-                <th data-tsort="district_name">District</th>
-                <th data-tsort="site_opportunity_score">Opp</th>
-                <th data-tsort="insurer_network_pressure_score">Insurer</th>
-                <th data-tsort="e2sfca_composite_norm">E2SFCA</th>
-                <th data-tsort="sim_rev">Est. Rev</th>
-                <th data-tsort="sim_clinics">Clinics</th>
+                <th data-tsort="tpu_name" id="th-t-tpu">TPU</th>
+                <th data-tsort="district_name" id="th-t-dist">District</th>
+                <th data-tsort="site_opportunity_score" id="th-t-opp">Opp</th>
+                <th data-tsort="insurer_network_pressure_score" id="th-t-ins">Insurer</th>
+                <th data-tsort="e2sfca_composite_norm" id="th-t-e2">E2SFCA</th>
+                <th data-tsort="sim_rev" id="th-t-rev">Est. Rev</th>
+                <th data-tsort="sim_clinics" id="th-t-cl">Clinics</th>
               </tr>
             </thead>
             <tbody id="tpu-tbody"></tbody>
@@ -451,12 +471,167 @@
       </div>
     </section>
 
-    <footer>
+    <footer id="footer-text">
       Data Sources: Hong Kong SAR C&amp;SD, Hospital Authority (GOPC), Department of Health (EHC), and Social Welfare Department (RCHE) via DATA.GOV.HK &middot; Maps: OpenStreetMap / HK Lands Department Geodata / Esri World Gray Canvas (Zero API Key).
     </footer>
   </main>
 
   <script>
+    const I18N = {
+      en: {
+        hdrTitle: "HK Silver Economy — Healthcare & Elderly Care Capacity Gap Forecaster",
+        hdrSub: "C&SD 65+/85+ Projections · HA GOPC (74) & DH EHC (18) Quotas · SWD RCHE Beds · GeoPandas/NetworkX E2SFCA & TPU Clustering",
+        badgeNoKey: "Zero-API-Key Maps",
+        lblPersona: "Stakeholder Persona Lens",
+        lblScenario: "Projection Scenario",
+        lblYear: "Forecast Year",
+        lblLayer: "Map Layer",
+        lblBasemap: "Basemap (No API Key Required)",
+        lblFilters: "Filters & Overlay",
+        lblMtr: "MTR Rail Network",
+        layerDist: "18 Districts (Public Gap)",
+        layerTpu: "TPU Clusters (Private Clinics)",
+        layerFac: "HA GOPCs & DH EHCs",
+        bmOsm: "Dark OSM",
+        bmHk: "HK Lands Dept Official",
+        bmEsri: "Esri Dark Gray",
+        allRegions: "All Regions (18)",
+        allClusters: "All HA Clusters",
+        regions: { "Hong Kong Island": "Hong Kong Island", "Kowloon": "Kowloon", "New Territories": "New Territories" },
+        resetSel: "Reset Selection",
+        clickMarker: "Click any marker to drill down",
+        selectedDist: "Selected District",
+        lblDecomp: "Demand-Gap Index Decomposition (Weighted 0–100)",
+        lblSim: "Private Clinic ROI Simulator (Top 15 TPUs)",
+        lblFee: "Blended Fee",
+        lblCap: "Clinic Capacity/Yr",
+        titleRank: "18-District Capacity-Gap Ranking (RANK() OVER)",
+        badgeClickBar: "Click bar to inspect",
+        titleQuad: "TPU Expansion Quadrant — E2SFCA Access vs. 2031 65+ Demand",
+        badgeSweet: "Top-Left = Underserved Sweet Spot",
+        titleTrajBed: "5-Year HK RCHE Bed Deficit by Scenario (2026–2031)",
+        titleTrajVis: "5-Year HK Primary-Care Visit Deficit by Scenario (2026–2031)",
+        titleDistTbl: "Public Planning View — 18-District Deficit Ledger",
+        searchDist: "Search district...",
+        searchTpu: "Search TPU or district...",
+        dlCsv: "Download CSV",
+        thDRank: "Rank", thDDist: "District", thDCluster: "Cluster", thDIdx: "Index", thD65: "65+ %", thDUtil: "GOPC Util", thDBed: "RCHE Deficit", thDTier: "Tier",
+        thTTpu: "TPU", thTDist: "District", thTOpp: "Opp", thTIns: "Insurer", thTE2: "E2SFCA", thTRev: "Est. Rev", thTCl: "Clinics",
+        kpiPop65: "65+ Elderly", kpiPop85Sub: "85+ Super-Aged", kpiBed: "RCHE Bed Deficit", kpiBedSub: "Shortfall vs. SWD licensed beds",
+        kpiVis: "GOPC Visit Deficit", kpiVisSub: "Annual unmet public primary visits", kpiCrit: "Critical Districts", kpiCritSub: "Demand-Gap Index ≥ 68",
+        kpiMkt: "Top-15 TPU Private Market", kpiMktSub: (c, f) => `${c} clinics @ HK$${f}/visit`,
+        simNote: (c, a) => `Supports ~${c} new full-scale private clinics across Top-15 underserved TPUs (avg HK$${a}M/TPU).`,
+        mapDistTitle: (y) => `18-District Demand-Gap Map (${y})`,
+        mapTpuTitle: "TPU Clinic Site-Selection Clusters (E2SFCA + K-Means)",
+        mapFacTitle: "HA GOPC (74) & DH Elderly Health Centres (18)",
+        legSev: "Demand-Gap Severity", legBubble: "Bubble size = 65+ Pop",
+        legTpu: "TPU Expansion Tiers", legFac: "Public Primary Care Facilities",
+        facGopc: "HA GOPC (74 clinics)", facEhc: "DH Elderly Health Centre (18)",
+        stat65: "65+ Share", statUtil: "GOPC Quota Utilization", statBed: "RCHE Bed Deficit", statE2: "E2SFCA Access / GOPC Time",
+        bedsUnit: "beds",
+        dQuota: "Primary-Care Quota Pressure (35%)", dBed: "RCHE Bed Deficit Pressure (35%)", dAcuity: "Super-Aged 85+ Acuity Share (15%)", dAccess: "Spatial E2SFCA Penalty (15%)",
+        axisIdx: "Demand-Gap Index (0–100)", axisQuadX: "E2SFCA Accessibility (Lower = More Underserved)", axisQuadY: "Projected 65+ Pop (2031)",
+        axisBeds: "Beds", axisVis: "Million Visits",
+        tpuTblFiltered: (d, n) => `Priority TPUs in ${d} (${n} units)`,
+        tpuTblAll: (n) => `Private Medical Group & Insurer View — Top TPUs (${n} shown)`,
+        updated: (dt, n) => `Updated ${dt} · 18 Districts · ${n} TPUs`,
+        footer: "Data Sources: Hong Kong SAR C&SD, Hospital Authority (GOPC), Department of Health (EHC), and Social Welfare Department (RCHE) via DATA.GOV.HK · Maps: OpenStreetMap / HK Lands Department Geodata / Esri World Gray Canvas (Zero API Key).",
+        severity: { Critical: "Critical", High: "High", Moderate: "Moderate", Stable: "Stable" },
+        scenarios: {
+          baseline: "Baseline C&SD Projection",
+          high_acuity_85_surge: "High-Acuity 85+ Surge",
+          policy_private_expansion: "Policy + Private Clinic Expansion"
+        },
+        tiers: {
+          "Tier 1: Prime Private Clinic Hub": "Tier 1: Prime Clinic Hub",
+          "Tier 2: High-Acuity RCHE Deficit Zone": "Tier 2: High-Acuity RCHE",
+          "Tier 3: Insurer Network Watchlist": "Tier 3: Insurer Watchlist",
+          "Tier 4: Well-Served Baseline": "Tier 4: Well-Served"
+        },
+        personas: {
+          public: { label: "Public Planning (HA / SWD)", summary: "Prioritizing 18-district RCHE bed shortfalls, GOPC quota overload (>120%), and 5-year capital allocation across Hospital Authority clusters." },
+          private: { label: "Private Medical Groups", summary: "Targeting Town Health, Quality HealthCare & UMP — identifying high-elderly, low-E2SFCA TPU clinic expansion hubs with live fee & capacity ROI modeling." },
+          insurer: { label: "Health Insurers (AIA / Prudential / Bupa)", summary: "Assessing outpatient network adequacy risk, 85+ chronic multimorbidity growth, and private-clinic diversion opportunities across Hong Kong." }
+        }
+      },
+      zh_HK: {
+        hdrTitle: "香港銀髮經濟 — 醫療及安老服務承載力缺口預測平台",
+        hdrSub: "政府統計處 65+/85+ 人口推算 · 醫管局普通科門診 (74) 及長者健康中心 (18) · 社署安老院舍宿位 · GeoPandas/NetworkX E2SFCA 與 TPU 選址聚類",
+        badgeNoKey: "免 API Key 地圖",
+        lblPersona: "決策者視角",
+        lblScenario: "推算情境",
+        lblYear: "預測年份",
+        lblLayer: "地圖圖層",
+        lblBasemap: "地圖底圖（免 API Key）",
+        lblFilters: "篩選及圖層疊加",
+        lblMtr: "港鐵路網",
+        layerDist: "十八區（公共缺口）",
+        layerTpu: "TPU 聚類（私營診所）",
+        layerFac: "普通科門診及長者中心",
+        bmOsm: "深色 OSM 地圖",
+        bmHk: "地政總署官方地圖",
+        bmEsri: "Esri 深灰底圖",
+        allRegions: "全港地區（18區）",
+        allClusters: "全部醫管局聯網",
+        regions: { "Hong Kong Island": "香港島", "Kowloon": "九龍", "New Territories": "新界" },
+        resetSel: "重設選取",
+        clickMarker: "點擊標記查看分區詳情",
+        selectedDist: "已選分區",
+        lblDecomp: "供需缺口指數拆解（加權 0–100）",
+        lblSim: "私營診所收益模擬器（首 15 個 TPU）",
+        lblFee: "綜合診金",
+        lblCap: "診所年應診量",
+        titleRank: "十八區承載力缺口排名（RANK() OVER）",
+        badgeClickBar: "點擊條柱查看詳情",
+        titleQuad: "TPU 拓展四象限 — E2SFCA 可達度 vs. 2031 長者需求",
+        badgeSweet: "左上象限 = 高需求低覆蓋黃金區",
+        titleTrajBed: "全港五年安老院舍宿位缺口走勢（2026–2031）",
+        titleTrajVis: "全港五年公營門診人次缺口走勢（2026–2031）",
+        titleDistTbl: "公共規劃視角 — 十八區缺口明細表",
+        searchDist: "搜尋分區或聯網...",
+        searchTpu: "搜尋 TPU 或分區...",
+        dlCsv: "下載 CSV",
+        thDRank: "排名", thDDist: "分區", thDCluster: "聯網", thDIdx: "缺口指數", thD65: "65+佔比", thDUtil: "門診負荷", thDBed: "宿位缺口", thDTier: "級別",
+        thTTpu: "規劃統計小區 (TPU)", thTDist: "分區", thTOpp: "選址評分", thTIns: "保險壓力", thTE2: "E2SFCA", thTRev: "預估收益", thTCl: "建議診所",
+        kpiPop65: "65歲以上長者", kpiPop85Sub: "85歲以上高齡長者", kpiBed: "安老宿位缺口", kpiBedSub: "對比社署持牌宿位短缺",
+        kpiVis: "普通科門診缺口", kpiVisSub: "年度未滿足公營求診人次", kpiCrit: "嚴峻缺口分區", kpiCritSub: "供需缺口指數 ≥ 68",
+        kpiMkt: "首15個TPU私營市場", kpiMktSub: (c, f) => `約 ${c} 間診所 · 診金 HK$${f}`,
+        simNote: (c, a) => `首 15 個服務不足 TPU 可支撐約 ${c} 間全規模私營診所（平均每區 HK$${a}M／年）。`,
+        mapDistTitle: (y) => `全港十八區供需缺口地圖（${y}年）`,
+        mapTpuTitle: "TPU 私營診所選址聚類（E2SFCA + K-Means）",
+        mapFacTitle: "醫管局普通科門診（74間）及長者健康中心（18間）",
+        legSev: "缺口風險級別", legBubble: "氣泡大小 = 65+ 長者人口",
+        legTpu: "TPU 拓展級別", legFac: "公營基層醫療設施",
+        facGopc: "醫管局普通科門診（74間）", facEhc: "衞生署長者健康中心（18間）",
+        stat65: "65+ 人口佔比", statUtil: "普通科門診名額負荷", statBed: "安老院舍宿位缺口", statE2: "E2SFCA 可達度 / 最近門診",
+        bedsUnit: "宿位",
+        dQuota: "基層門診名額壓力 (35%)", dBed: "安老宿位短缺壓力 (35%)", dAcuity: "85+ 高齡重症佔比 (15%)", dAccess: "E2SFCA 空間可達度懲罰 (15%)",
+        axisIdx: "供需缺口指數 (0–100)", axisQuadX: "E2SFCA 空間可達度（越低越缺乏服務）", axisQuadY: "2031 預計 65+ 長者人口",
+        axisBeds: "宿位數目", axisVis: "百萬人次",
+        tpuTblFiltered: (d, n) => `${d} 優先拓展 TPU（共 ${n} 個小區）`,
+        tpuTblAll: (n) => `私營醫療及保險視角 — 優先 TPU 名單（顯示 ${n} 個）`,
+        updated: (dt, n) => `更新於 ${dt} · 18區 · ${n} 個 TPU`,
+        footer: "數據來源：香港特區政府統計處、醫院管理局（普通科門診）、衞生署（長者健康中心）及社會福利署（安老院舍）via DATA.GOV.HK · 地圖底圖：OpenStreetMap / 香港地政總署開放地圖 / Esri（無須 API Key）。",
+        severity: { Critical: "嚴峻", High: "高風險", Moderate: "中度", Stable: "平穩" },
+        scenarios: {
+          baseline: "基準推算（統計處）",
+          high_acuity_85_surge: "高齡 85+ 需求激增",
+          policy_private_expansion: "政策擴容 + 私營分流"
+        },
+        tiers: {
+          "Tier 1: Prime Private Clinic Hub": "第一級：核心診所拓展點",
+          "Tier 2: High-Acuity RCHE Deficit Zone": "第二級：高齡宿位短缺區",
+          "Tier 3: Insurer Network Watchlist": "第三級：保險網絡關注區",
+          "Tier 4: Well-Served Baseline": "第四級：服務基準充足區"
+        },
+        personas: {
+          public: { label: "公共規劃（醫管局／社署）", summary: "聚焦十八區安老院舍宿位短缺、普通科門診超負荷（>120%）及各聯網五年資源配置優先次序。" },
+          private: { label: "私營醫療集團", summary: "針對康健、卓健、聯合醫務等集團，鎖定高長者密度、低 E2SFCA 可達度的 TPU 新診所選址並即時模擬診金收益。" },
+          insurer: { label: "醫療及人壽保險", summary: "協助友邦、保誠、保柏等保險公司評估門診網絡充足度風險、85+ 慢性病共病增長及私營診所分流潛力。" }
+        }
+      }
+    };
+
     const SEVERITY_COLOR = { Critical: "#ef4444", High: "#f97316", Moderate: "#eab308", Stable: "#10b981" };
     const TIER_COLOR = {
       "Tier 1: Prime Private Clinic Hub": "#ef4444",
@@ -468,26 +643,14 @@
       ISL: "#0071ce", TWL: "#e2231a", KTL: "#00ab4e", TKL: "#7d499d",
       EAL: "#53b7e8", TML: "#9a3820", TCL: "#f7943e", SIL: "#bac429"
     };
-    const PERSONAS = {
-      public: {
-        label: "Public Planning (HA / SWD)",
-        layer: "districts",
-        summary: "Prioritizing 18-district RCHE bed shortfalls, GOPC quota overload (>120%), and 5-year capital allocation across Hospital Authority clusters."
-      },
-      private: {
-        label: "Private Medical Groups",
-        layer: "tpus",
-        summary: "Targeting Town Health, Quality HealthCare & UMP — identifying high-elderly, low-E2SFCA TPU clinic expansion hubs with live fee & capacity ROI modeling."
-      },
-      insurer: {
-        label: "Health Insurers (AIA / Prudential / Bupa)",
-        layer: "tpus",
-        summary: "Assessing outpatient network adequacy risk, 85+ chronic multimorbidity growth, and private-clinic diversion opportunities across Hong Kong."
-      }
-    };
+    const PERSONA_LAYER = { public: "districts", private: "tpus", insurer: "tpus" };
 
     let DATA = null;
+    let savedLang = "en";
+    try { savedLang = localStorage.getItem("hk_silver_lang") || "en"; } catch (_) {}
+
     let state = {
+      lang: savedLang === "zh_HK" ? "zh_HK" : "en",
       persona: "public",
       scenario: "baseline",
       year: 2031,
@@ -512,31 +675,41 @@
     let mtrLayer = null;
     let markerLayer = null;
 
-    function fmtNum(n) { return Number(n).toLocaleString("en-US"); }
+    const tx = () => I18N[state.lang] || I18N.en;
+    const fmtNum = (n) => Number(n).toLocaleString("en-US");
+    const distLabel = (row) => state.lang === "zh_HK" ? (row.district_name_zh || row.district_name) : row.district_name;
+    const distNameByCode = (code) => {
+      const d = (DATA?.districts || []).find(x => x.district_code === code);
+      if (!d) return code;
+      return state.lang === "zh_HK" ? (d.district_name_zh || d.district_name) : d.district_name;
+    };
+
+    function buildHkLandsLayer(lang) {
+      const labelCode = lang === "zh_HK" ? "tc" : "en";
+      return L.layerGroup([
+        L.tileLayer("https://mapapi.geodata.gov.hk/gs/api/v1.0.0/xyz/basemap/wgs84/{z}/{x}/{y}.png", {
+          attribution: "&copy; Map from Lands Department, HKSAR",
+          maxZoom: 18
+        }),
+        L.tileLayer(`https://mapapi.geodata.gov.hk/gs/api/v1.0.0/xyz/label/hk/${labelCode}/wgs84/{z}/{x}/{y}.png`, {
+          maxZoom: 18
+        })
+      ]);
+    }
 
     function initMap() {
       map = L.map("hk-map", { zoomControl: true }).setView([22.345, 114.15], 11);
-
       basemapLayers = {
         dark_osm: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
           attribution: "&copy; OpenStreetMap contributors",
           maxZoom: 18
         }),
-        hk_lands: L.layerGroup([
-          L.tileLayer("https://mapapi.geodata.gov.hk/gs/api/v1.0.0/xyz/basemap/wgs84/{z}/{x}/{y}.png", {
-            attribution: "&copy; Map from Lands Department, HKSAR",
-            maxZoom: 18
-          }),
-          L.tileLayer("https://mapapi.geodata.gov.hk/gs/api/v1.0.0/xyz/label/hk/en/wgs84/{z}/{x}/{y}.png", {
-            maxZoom: 18
-          })
-        ]),
+        hk_lands: buildHkLandsLayer(state.lang),
         esri_dark: L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
           attribution: "Tiles &copy; Esri",
           maxZoom: 16
         })
       };
-
       activeBasemap = basemapLayers.dark_osm.addTo(map);
       mtrLayer = L.layerGroup().addTo(map);
       markerLayer = L.layerGroup().addTo(map);
@@ -545,12 +718,91 @@
     function switchBasemap(key) {
       if (activeBasemap) map.removeLayer(activeBasemap);
       state.basemap = key;
+      if (key === "hk_lands") basemapLayers.hk_lands = buildHkLandsLayer(state.lang);
       activeBasemap = basemapLayers[key].addTo(map);
-      const mapEl = document.getElementById("hk-map");
-      mapEl.classList.toggle("dark-osm-tiles", key === "dark_osm");
+      document.getElementById("hk-map").classList.toggle("dark-osm-tiles", key === "dark_osm");
       document.querySelectorAll("#basemap-buttons .btn").forEach(b => {
         b.classList.toggle("active", b.dataset.bm === key);
       });
+    }
+
+    function setLanguage(newLang) {
+      state.lang = newLang === "zh_HK" ? "zh_HK" : "en";
+      try { localStorage.setItem("hk_silver_lang", state.lang); } catch (_) {}
+      document.documentElement.lang = state.lang === "zh_HK" ? "zh-Hant-HK" : "en";
+      if (state.basemap === "hk_lands") switchBasemap("hk_lands");
+      if (DATA) renderAll();
+      else applyStaticLabels();
+    }
+
+    function applyStaticLabels() {
+      const t = tx();
+      document.getElementById("lang-en").classList.toggle("active", state.lang === "en");
+      document.getElementById("lang-zh").classList.toggle("active", state.lang === "zh_HK");
+      document.getElementById("hdr-title").textContent = t.hdrTitle;
+      document.getElementById("hdr-sub").textContent = t.hdrSub;
+      document.getElementById("badge-no-key").textContent = t.badgeNoKey;
+      document.getElementById("lbl-persona").textContent = t.lblPersona;
+      document.getElementById("lbl-scenario").textContent = t.lblScenario;
+      document.getElementById("lbl-year").textContent = t.lblYear;
+      document.getElementById("lbl-layer").textContent = t.lblLayer;
+      document.getElementById("lbl-basemap").textContent = t.lblBasemap;
+      document.getElementById("lbl-filters").textContent = t.lblFilters;
+      document.getElementById("lbl-mtr").textContent = t.lblMtr;
+      document.getElementById("btn-layer-dist").textContent = t.layerDist;
+      document.getElementById("btn-layer-tpu").textContent = t.layerTpu;
+      document.getElementById("btn-layer-fac").textContent = t.layerFac;
+      document.getElementById("btn-bm-osm").textContent = t.bmOsm;
+      document.getElementById("btn-bm-hk").textContent = t.bmHk;
+      document.getElementById("btn-bm-esri").textContent = t.bmEsri;
+      document.getElementById("reset-focus-btn").textContent = t.resetSel;
+      document.getElementById("map-sub").textContent = t.clickMarker;
+      document.getElementById("lbl-decomp").textContent = t.lblDecomp;
+      document.getElementById("lbl-sim").textContent = t.lblSim;
+      document.getElementById("lbl-fee").textContent = t.lblFee;
+      document.getElementById("lbl-cap").textContent = t.lblCap;
+      document.getElementById("title-rank").textContent = t.titleRank;
+      document.getElementById("badge-click-bar").textContent = t.badgeClickBar;
+      document.getElementById("title-quad").textContent = t.titleQuad;
+      document.getElementById("badge-sweet").textContent = t.badgeSweet;
+      document.getElementById("title-traj-bed").textContent = t.titleTrajBed;
+      document.getElementById("title-traj-vis").textContent = t.titleTrajVis;
+      document.getElementById("title-dist-tbl").textContent = t.titleDistTbl;
+      document.getElementById("dist-search").placeholder = t.searchDist;
+      document.getElementById("tpu-search").placeholder = t.searchTpu;
+      document.getElementById("export-dist-csv").textContent = t.dlCsv;
+      document.getElementById("export-tpu-csv").textContent = t.dlCsv;
+      document.getElementById("th-d-rank").textContent = t.thDRank;
+      document.getElementById("th-d-dist").textContent = t.thDDist;
+      document.getElementById("th-d-cluster").textContent = t.thDCluster;
+      document.getElementById("th-d-idx").textContent = t.thDIdx;
+      document.getElementById("th-d-65").textContent = t.thD65;
+      document.getElementById("th-d-util").textContent = t.thDUtil;
+      document.getElementById("th-d-bed").textContent = t.thDBed;
+      document.getElementById("th-d-tier").textContent = t.thDTier;
+      document.getElementById("th-t-tpu").textContent = t.thTTpu;
+      document.getElementById("th-t-dist").textContent = t.thTDist;
+      document.getElementById("th-t-opp").textContent = t.thTOpp;
+      document.getElementById("th-t-ins").textContent = t.thTIns;
+      document.getElementById("th-t-e2").textContent = t.thTE2;
+      document.getElementById("th-t-rev").textContent = t.thTRev;
+      document.getElementById("th-t-cl").textContent = t.thTCl;
+      document.getElementById("footer-text").textContent = t.footer;
+
+      // Refresh region dropdown options preserving selection
+      const rSel = document.getElementById("region-select");
+      rSel.innerHTML = `<option value="ALL">${t.allRegions}</option>` +
+        ["Hong Kong Island", "Kowloon", "New Territories"].map(r => `<option value="${r}">${t.regions[r]}</option>`).join("");
+      rSel.value = state.region;
+
+      if (DATA) {
+        const cSel = document.getElementById("cluster-select");
+        const clusters = [...new Set(DATA.districts.map(d => d.ha_cluster))].sort();
+        cSel.innerHTML = `<option value="ALL">${t.allClusters}</option>` +
+          clusters.map(c => `<option value="${c}">${c}</option>`).join("");
+        cSel.value = state.cluster;
+        document.getElementById("meta-badge").textContent = t.updated(DATA.generated_at_utc.slice(0, 10), DATA.tpus.length);
+      }
     }
 
     function renderMtrOverlay() {
@@ -593,15 +845,17 @@
     }
 
     function renderControls() {
+      applyStaticLabels();
+      const t = tx();
       const pBox = document.getElementById("persona-buttons");
       pBox.innerHTML = "";
-      Object.entries(PERSONAS).forEach(([k, p]) => {
+      Object.entries(t.personas).forEach(([k, p]) => {
         const b = document.createElement("button");
         b.className = "btn" + (k === state.persona ? " active" : "");
         b.textContent = p.label;
         b.onclick = () => {
           state.persona = k;
-          state.layer = p.layer;
+          state.layer = PERSONA_LAYER[k];
           if (k === "insurer") state.tpuSort = { col: "insurer_network_pressure_score", asc: false };
           else if (k === "private") state.tpuSort = { col: "site_priority_rank", asc: true };
           renderAll();
@@ -614,7 +868,7 @@
       DATA.scenarios.forEach(sc => {
         const b = document.createElement("button");
         b.className = "btn" + (sc.scenario_id === state.scenario ? " active" : "");
-        b.textContent = sc.label;
+        b.textContent = t.scenarios[sc.scenario_id] || sc.label;
         b.onclick = () => { state.scenario = sc.scenario_id; renderAll(); };
         sBox.appendChild(b);
       });
@@ -627,14 +881,15 @@
       document.getElementById("cap-readout").textContent = fmtNum(state.capacity);
       document.getElementById("reset-focus-btn").style.display = state.filterTpuBySelected ? "inline-block" : "none";
 
-      const p = PERSONAS[state.persona];
+      const p = t.personas[state.persona];
       document.getElementById("persona-banner").innerHTML = `
         <div><strong style="color:var(--accent);">${p.label}:</strong> <span style="color:var(--muted);">${p.summary}</span></div>
-        <span style="font-size:0.76rem;color:var(--muted);">Selected District: <strong style="color:var(--text);">${state.selectedDistrict}</strong></span>
+        <span style="font-size:0.76rem;color:var(--muted);">${t.selectedDist}: <strong style="color:var(--text);">${distNameByCode(state.selectedDistrict)}</strong></span>
       `;
     }
 
     function renderKPIs(rows) {
+      const t = tx();
       const pop65 = rows.reduce((a, r) => a + r.scen_pop_65_plus, 0);
       const pop85 = rows.reduce((a, r) => a + r.scen_pop_85_plus, 0);
       const bedDef = rows.reduce((a, r) => a + Math.max(0, r.rche_bed_deficit), 0);
@@ -642,19 +897,18 @@
       const crit = rows.filter(r => r.severity_tier === "Critical").length;
 
       const top15 = DATA.tpus.slice(0, 15);
-      const top15Rev = top15.reduce((a, t) => a + (t.capturable_private_visits_2031 * state.fee) / 1e6, 0);
-      const top15Clinics = top15.reduce((a, t) => a + t.capturable_private_visits_2031 / state.capacity, 0);
+      const top15Rev = top15.reduce((a, x) => a + (x.capturable_private_visits_2031 * state.fee) / 1e6, 0);
+      const top15Clinics = top15.reduce((a, x) => a + x.capturable_private_visits_2031 / state.capacity, 0);
 
-      document.getElementById("sim-rev-readout").textContent = `HK$${top15Rev.toFixed(1)}M / yr`;
-      document.getElementById("sim-note").textContent =
-        `Supports ~${top15Clinics.toFixed(1)} new full-scale private clinics across Top-15 underserved TPUs (avg HK$${(top15Rev / 15).toFixed(1)}M/TPU).`;
+      document.getElementById("sim-rev-readout").textContent = `HK$${top15Rev.toFixed(1)}M`;
+      document.getElementById("sim-note").textContent = t.simNote(top15Clinics.toFixed(1), (top15Rev / 15).toFixed(1));
 
       document.getElementById("kpi-grid").innerHTML = `
-        <div class="kpi-card"><div class="kpi-label">65+ Elderly (${state.year})</div><div class="kpi-value">${fmtNum(pop65)}</div><div class="kpi-sub">85+ Super-Aged: ${fmtNum(pop85)}</div></div>
-        <div class="kpi-card"><div class="kpi-label">RCHE Bed Deficit (${state.year})</div><div class="kpi-value" style="color:var(--high)">${fmtNum(bedDef)}</div><div class="kpi-sub">Shortfall vs. SWD licensed beds</div></div>
-        <div class="kpi-card"><div class="kpi-label">GOPC Visit Deficit (${state.year})</div><div class="kpi-value" style="color:var(--crit)">${(visitDef / 1e6).toFixed(2)}M</div><div class="kpi-sub">Annual unmet public primary visits</div></div>
-        <div class="kpi-card"><div class="kpi-label">Critical Districts</div><div class="kpi-value">${crit} / ${rows.length}</div><div class="kpi-sub">Demand-Gap Index &ge; 68</div></div>
-        <div class="kpi-card"><div class="kpi-label">Top-15 TPU Private Market</div><div class="kpi-value" style="color:var(--accent)">HK$${top15Rev.toFixed(1)}M</div><div class="kpi-sub">${top15Clinics.toFixed(1)} clinics @ HK$${state.fee}/visit</div></div>
+        <div class="kpi-card"><div class="kpi-label">${t.kpiPop65} (${state.year})</div><div class="kpi-value">${fmtNum(pop65)}</div><div class="kpi-sub">${t.kpiPop85Sub}: ${fmtNum(pop85)}</div></div>
+        <div class="kpi-card"><div class="kpi-label">${t.kpiBed} (${state.year})</div><div class="kpi-value" style="color:var(--high)">${fmtNum(bedDef)}</div><div class="kpi-sub">${t.kpiBedSub}</div></div>
+        <div class="kpi-card"><div class="kpi-label">${t.kpiVis} (${state.year})</div><div class="kpi-value" style="color:var(--crit)">${(visitDef / 1e6).toFixed(2)}M</div><div class="kpi-sub">${t.kpiVisSub}</div></div>
+        <div class="kpi-card"><div class="kpi-label">${t.kpiCrit}</div><div class="kpi-value">${crit} / ${rows.length}</div><div class="kpi-sub">${t.kpiCritSub}</div></div>
+        <div class="kpi-card"><div class="kpi-label">${t.kpiMkt}</div><div class="kpi-value" style="color:var(--accent)">HK$${top15Rev.toFixed(1)}M</div><div class="kpi-sub">${t.kpiMktSub(top15Clinics.toFixed(1), state.fee)}</div></div>
       `;
     }
 
@@ -669,20 +923,21 @@
     }
 
     function renderMap(rows, tpus) {
+      const t = tx();
       markerLayer.clearLayers();
       renderMtrOverlay();
       const distCoords = Object.fromEntries(DATA.districts.map(d => [d.district_code, d]));
       const legend = document.getElementById("map-legend");
 
       if (state.layer === "districts") {
-        document.getElementById("map-title").textContent = `18-District Demand-Gap Map (${state.year})`;
+        document.getElementById("map-title").textContent = t.mapDistTitle(state.year);
         legend.innerHTML = `
-          <strong>Demand-Gap Severity</strong>
-          <div class="legend-row"><span class="dot" style="background:#ef4444"></span>Critical (&ge; 68)</div>
-          <div class="legend-row"><span class="dot" style="background:#f97316"></span>High (54–67.9)</div>
-          <div class="legend-row"><span class="dot" style="background:#eab308"></span>Moderate (40–53.9)</div>
-          <div class="legend-row"><span class="dot" style="background:#10b981"></span>Stable (&lt; 40)</div>
-          <div style="color:var(--muted);margin-top:4px;">Bubble size = 65+ Pop</div>
+          <strong>${t.legSev}</strong>
+          <div class="legend-row"><span class="dot" style="background:#ef4444"></span>${t.severity.Critical} (&ge; 68)</div>
+          <div class="legend-row"><span class="dot" style="background:#f97316"></span>${t.severity.High} (54–67.9)</div>
+          <div class="legend-row"><span class="dot" style="background:#eab308"></span>${t.severity.Moderate} (40–53.9)</div>
+          <div class="legend-row"><span class="dot" style="background:#10b981"></span>${t.severity.Stable} (&lt; 40)</div>
+          <div style="color:var(--muted);margin-top:4px;">${t.legBubble}</div>
         `;
         rows.forEach(r => {
           const d = distCoords[r.district_code];
@@ -691,53 +946,49 @@
           const radius = Math.max(9, Math.min(25, r.scen_pop_65_plus / 9800));
           const isSel = r.district_code === state.selectedDistrict;
           const cm = L.circleMarker([d.lat, d.lon], {
-            radius,
-            color: isSel ? "#ffffff" : color,
-            fillColor: color,
-            fillOpacity: isSel ? 0.85 : 0.68,
-            weight: isSel ? 3 : 1.8
+            radius, color: isSel ? "#ffffff" : color, fillColor: color, fillOpacity: isSel ? 0.85 : 0.68, weight: isSel ? 3 : 1.8
           }).bindPopup(
             `<strong>#${r.gap_rank} ${r.district_name} (${r.district_name_zh})</strong><br/>` +
-            `Cluster: ${r.ha_cluster} &middot; Tier: <b>${r.severity_tier}</b><br/>` +
-            `Demand-Gap Index: <b>${r.demand_gap_index}</b><br/>` +
-            `65+ Share: ${r.elderly_share_pct}% &middot; GOPC Util: ${r.quota_utilization_pct}%<br/>` +
-            `RCHE Bed Deficit: <b>${fmtNum(r.rche_bed_deficit)}</b><br/>` +
-            `E2SFCA Access: ${r.district_e2sfca_norm.toFixed(2)}`
+            `${t.thDCluster}: ${r.ha_cluster} &middot; ${t.thDTier}: <b>${t.severity[r.severity_tier]}</b><br/>` +
+            `${t.thDIdx}: <b>${r.demand_gap_index}</b><br/>` +
+            `${t.thD65}: ${r.elderly_share_pct}% &middot; ${t.thDUtil}: ${r.quota_utilization_pct}%<br/>` +
+            `${t.thDBed}: <b>${fmtNum(r.rche_bed_deficit)}</b><br/>` +
+            `E2SFCA: ${r.district_e2sfca_norm.toFixed(2)}`
           );
           cm.on("click", () => selectDistrict(r.district_code, false));
           cm.addTo(markerLayer);
         });
       } else if (state.layer === "tpus") {
-        document.getElementById("map-title").textContent = "TPU Clinic Site-Selection Clusters (E2SFCA + K-Means)";
+        document.getElementById("map-title").textContent = t.mapTpuTitle;
         legend.innerHTML = `
-          <strong>TPU Expansion Tiers</strong>
-          <div class="legend-row"><span class="dot" style="background:#ef4444"></span>Tier 1: Prime Clinic Hub</div>
-          <div class="legend-row"><span class="dot" style="background:#f97316"></span>Tier 2: High-Acuity RCHE</div>
-          <div class="legend-row"><span class="dot" style="background:#eab308"></span>Tier 3: Insurer Watchlist</div>
-          <div class="legend-row"><span class="dot" style="background:#10b981"></span>Tier 4: Well-Served</div>
+          <strong>${t.legTpu}</strong>
+          <div class="legend-row"><span class="dot" style="background:#ef4444"></span>${t.tiers["Tier 1: Prime Private Clinic Hub"]}</div>
+          <div class="legend-row"><span class="dot" style="background:#f97316"></span>${t.tiers["Tier 2: High-Acuity RCHE Deficit Zone"]}</div>
+          <div class="legend-row"><span class="dot" style="background:#eab308"></span>${t.tiers["Tier 3: Insurer Network Watchlist"]}</div>
+          <div class="legend-row"><span class="dot" style="background:#10b981"></span>${t.tiers["Tier 4: Well-Served Baseline"]}</div>
         `;
-        tpus.forEach(t => {
-          const color = TIER_COLOR[t.cluster_tier] || "#38bdf8";
-          const radius = Math.max(6, Math.min(16, t.pop_65_plus_2031 / 4200));
-          const cm = L.circleMarker([t.lat, t.lon], {
+        tpus.forEach(x => {
+          const color = TIER_COLOR[x.cluster_tier] || "#38bdf8";
+          const radius = Math.max(6, Math.min(16, x.pop_65_plus_2031 / 4200));
+          const cm = L.circleMarker([x.lat, x.lon], {
             radius, color, fillColor: color, fillOpacity: 0.76, weight: 1.5
           }).bindPopup(
-            `<strong>#${t.site_priority_rank} TPU ${t.tpu_code}: ${t.tpu_name}</strong><br/>` +
-            `District: ${t.district_name}<br/>` +
-            `Cluster: <b>${t.cluster_tier}</b><br/>` +
-            `Opportunity: <b>${t.site_opportunity_score}</b> | Insurer Pressure: ${t.insurer_network_pressure_score}<br/>` +
-            `E2SFCA: ${t.e2sfca_composite_norm.toFixed(2)} | Nearest GOPC: ${t.nearest_gopc_minutes} min<br/>` +
-            `Simulated Rev: <b>HK$${t.sim_rev}M</b> (${t.sim_clinics} clinics)`
+            `<strong>#${x.site_priority_rank} TPU ${x.tpu_code}: ${x.tpu_name}</strong><br/>` +
+            `${t.thTDist}: ${distNameByCode(x.district_code)}<br/>` +
+            `${t.tiers[x.cluster_tier] || x.cluster_tier}<br/>` +
+            `${t.thTOpp}: <b>${x.site_opportunity_score}</b> | ${t.thTIns}: ${x.insurer_network_pressure_score}<br/>` +
+            `E2SFCA: ${x.e2sfca_composite_norm.toFixed(2)} | ${x.nearest_gopc_minutes} min<br/>` +
+            `${t.thTRev}: <b>HK$${x.sim_rev}M</b> (${x.sim_clinics})`
           );
-          cm.on("click", () => selectDistrict(t.district_code, false));
+          cm.on("click", () => selectDistrict(x.district_code, false));
           cm.addTo(markerLayer);
         });
       } else {
-        document.getElementById("map-title").textContent = "HA GOPC (74) & DH Elderly Health Centres (18)";
+        document.getElementById("map-title").textContent = t.mapFacTitle;
         legend.innerHTML = `
-          <strong>Public Primary Care Facilities</strong>
-          <div class="legend-row"><span class="dot" style="background:#38bdf8"></span>HA GOPC (74 clinics)</div>
-          <div class="legend-row"><span class="dot" style="background:#a855f7"></span>DH Elderly Health Centre (18)</div>
+          <strong>${t.legFac}</strong>
+          <div class="legend-row"><span class="dot" style="background:#38bdf8"></span>${t.facGopc}</div>
+          <div class="legend-row"><span class="dot" style="background:#a855f7"></span>${t.facEhc}</div>
         `;
         const allowed = new Set(rows.map(r => r.district_code));
         DATA.facilities.filter(f => allowed.has(f.district_code)).forEach(f => {
@@ -747,30 +998,31 @@
             radius: isEhc ? 7.5 : 5, color, fillColor: color, fillOpacity: 0.85, weight: 1.5
           }).bindPopup(
             `<strong>${f.facility_name}</strong><br/>` +
-            `Type: ${f.facility_type} &middot; Cluster: ${f.ha_cluster}<br/>` +
-            `Daily Quota: ${fmtNum(f.daily_quota_slots)} | Annual Visits: ${fmtNum(f.annual_quota_visits)}`
+            `${f.facility_type} &middot; ${f.ha_cluster}<br/>` +
+            `${fmtNum(f.daily_quota_slots)} / day · ${fmtNum(f.annual_quota_visits)} / yr`
           ).addTo(markerLayer);
         });
       }
     }
 
     function renderInspector() {
+      const t = tx();
       const row = DATA.district_forecasts.find(
         r => r.scenario_id === state.scenario && r.year === state.year && r.district_code === state.selectedDistrict
       ) || DATA.district_forecasts.find(r => r.scenario_id === state.scenario && r.year === state.year);
       if (!row) return;
 
       document.getElementById("inspector-title").textContent =
-        `#${row.gap_rank} ${row.district_name} (${row.district_name_zh}) · ${row.ha_cluster}`;
+        `#${row.gap_rank} ${distLabel(row)} · ${row.ha_cluster}`;
       const badge = document.getElementById("inspector-tier");
-      badge.textContent = `${row.severity_tier} (${row.demand_gap_index.toFixed(1)})`;
+      badge.textContent = `${t.severity[row.severity_tier]} (${row.demand_gap_index.toFixed(1)})`;
       badge.className = `pill pill-${row.severity_tier}`;
 
       document.getElementById("inspector-stats").innerHTML = `
-        <div class="mini-stat"><div class="mini-stat-label">65+ Share (${state.year})</div><div class="mini-stat-val">${row.elderly_share_pct}% (${fmtNum(row.scen_pop_65_plus)})</div></div>
-        <div class="mini-stat"><div class="mini-stat-label">GOPC Quota Utilization</div><div class="mini-stat-val">${row.quota_utilization_pct}%</div></div>
-        <div class="mini-stat"><div class="mini-stat-label">RCHE Bed Deficit</div><div class="mini-stat-val" style="color:var(--high)">${fmtNum(row.rche_bed_deficit)} beds</div></div>
-        <div class="mini-stat"><div class="mini-stat-label">E2SFCA Access / GOPC Time</div><div class="mini-stat-val">${row.district_e2sfca_norm.toFixed(2)} · ${row.avg_nearest_gopc_minutes.toFixed(1)}m</div></div>
+        <div class="mini-stat"><div class="mini-stat-label">${t.stat65} (${state.year})</div><div class="mini-stat-val">${row.elderly_share_pct}% (${fmtNum(row.scen_pop_65_plus)})</div></div>
+        <div class="mini-stat"><div class="mini-stat-label">${t.statUtil}</div><div class="mini-stat-val">${row.quota_utilization_pct}%</div></div>
+        <div class="mini-stat"><div class="mini-stat-label">${t.statBed}</div><div class="mini-stat-val" style="color:var(--high)">${fmtNum(row.rche_bed_deficit)} ${t.bedsUnit}</div></div>
+        <div class="mini-stat"><div class="mini-stat-label">${t.statE2}</div><div class="mini-stat-val">${row.district_e2sfca_norm.toFixed(2)} · ${row.avg_nearest_gopc_minutes.toFixed(1)}m</div></div>
       `;
 
       const qScore = row.quota_pressure_score ?? Math.min(100, Math.max(0, (row.quota_utilization_pct - 60) / 1.15));
@@ -779,10 +1031,10 @@
       const eScore = row.accessibility_penalty_score ?? Math.min(100, Math.max(0, (1 - row.district_e2sfca_norm) * 100));
 
       const parts = [
-        ["Primary-Care Quota Pressure (35%)", qScore, "#ef4444"],
-        ["RCHE Bed Deficit Pressure (35%)", bScore, "#f97316"],
-        ["Super-Aged 85+ Acuity Share (15%)", aScore, "#eab308"],
-        ["Spatial E2SFCA Penalty (15%)", eScore, "#38bdf8"]
+        [t.dQuota, qScore, "#ef4444"],
+        [t.dBed, bScore, "#f97316"],
+        [t.dAcuity, aScore, "#eab308"],
+        [t.dAccess, eScore, "#38bdf8"]
       ];
       document.getElementById("inspector-decomp").innerHTML = parts.map(([lbl, val, col]) => `
         <div class="decomp-row">
@@ -811,12 +1063,13 @@
     }
 
     function renderCharts(rows, tpus) {
+      const t = tx();
       const sorted = [...rows].sort((a, b) => a.demand_gap_index - b.demand_gap_index);
       Plotly.newPlot("rank-chart", [{
         type: "bar",
         orientation: "h",
         x: sorted.map(r => r.demand_gap_index),
-        y: sorted.map(r => r.district_name),
+        y: sorted.map(r => distLabel(r)),
         customdata: sorted.map(r => r.district_code),
         marker: {
           color: sorted.map(r => SEVERITY_COLOR[r.severity_tier] || "#38bdf8"),
@@ -831,8 +1084,8 @@
         paper_bgcolor: "rgba(0,0,0,0)",
         plot_bgcolor: "rgba(0,0,0,0)",
         font: { color: "#e2e8f0", size: 11 },
-        margin: { l: 132, r: 35, t: 10, b: 35 },
-        xaxis: { title: "Demand-Gap Index (0–100)", range: [0, 100], gridcolor: "#1e293b" },
+        margin: { l: 120, r: 35, t: 10, b: 35 },
+        xaxis: { title: t.axisIdx, range: [0, 100], gridcolor: "#1e293b" },
         yaxis: { automargin: true }
       }, { responsive: true, displayModeBar: false });
 
@@ -841,30 +1094,29 @@
         if (code) selectDistrict(code, true);
       });
 
-      // TPU Expansion Quadrant
-      const allTpus = DATA.tpus.map(t => ({
-        ...t,
-        sim_rev: Number(((t.capturable_private_visits_2031 * state.fee) / 1e6).toFixed(2))
+      const allTpus = DATA.tpus.map(x => ({
+        ...x,
+        sim_rev: Number(((x.capturable_private_visits_2031 * state.fee) / 1e6).toFixed(2))
       }));
       const medX = [...allTpus].sort((a, b) => a.e2sfca_composite_norm - b.e2sfca_composite_norm)[Math.floor(allTpus.length / 2)].e2sfca_composite_norm;
       const medY = [...allTpus].sort((a, b) => a.pop_65_plus_2031 - b.pop_65_plus_2031)[Math.floor(allTpus.length / 2)].pop_65_plus_2031;
 
       const byTier = {};
-      tpus.forEach(t => {
-        if (!byTier[t.cluster_tier]) byTier[t.cluster_tier] = [];
-        byTier[t.cluster_tier].push(t);
+      tpus.forEach(x => {
+        if (!byTier[x.cluster_tier]) byTier[x.cluster_tier] = [];
+        byTier[x.cluster_tier].push(x);
       });
       const quadTraces = Object.entries(byTier).map(([tier, arr]) => ({
         type: "scatter",
         mode: "markers",
-        name: tier.split(":")[0],
-        x: arr.map(t => t.e2sfca_composite_norm),
-        y: arr.map(t => t.pop_65_plus_2031),
-        customdata: arr.map(t => t.district_code),
-        text: arr.map(t => `TPU ${t.tpu_code} ${t.tpu_name} (${t.district_name})<br>Opp: ${t.site_opportunity_score} | Sim Rev: HK$${t.sim_rev}M`),
+        name: (t.tiers[tier] || tier).split("：")[0].split(":")[0],
+        x: arr.map(x => x.e2sfca_composite_norm),
+        y: arr.map(x => x.pop_65_plus_2031),
+        customdata: arr.map(x => x.district_code),
+        text: arr.map(x => `TPU ${x.tpu_code} ${x.tpu_name} (${distNameByCode(x.district_code)})<br>${t.thTOpp}: ${x.site_opportunity_score} | HK$${x.sim_rev}M`),
         hoverinfo: "text",
         marker: {
-          size: arr.map(t => Math.max(8, Math.min(24, t.sim_rev * 1.15))),
+          size: arr.map(x => Math.max(8, Math.min(24, x.sim_rev * 1.15))),
           color: TIER_COLOR[tier] || "#38bdf8",
           opacity: 0.82,
           line: { color: "#0f172a", width: 1 }
@@ -876,8 +1128,8 @@
         font: { color: "#e2e8f0", size: 11 },
         margin: { l: 58, r: 16, t: 16, b: 42 },
         legend: { orientation: "h", y: -0.2 },
-        xaxis: { title: "E2SFCA Accessibility (Lower = More Underserved)", gridcolor: "#1e293b", range: [0, 1.02] },
-        yaxis: { title: "Projected 65+ Pop (2031)", gridcolor: "#1e293b" },
+        xaxis: { title: t.axisQuadX, gridcolor: "#1e293b", range: [0, 1.02] },
+        yaxis: { title: t.axisQuadY, gridcolor: "#1e293b" },
         shapes: [
           { type: "line", x0: medX, x1: medX, y0: 0, y1: 60000, line: { color: "#475569", dash: "dash", width: 1 } },
           { type: "line", x0: 0, x1: 1.02, y0: medY, y1: medY, line: { color: "#475569", dash: "dash", width: 1 } },
@@ -890,23 +1142,23 @@
         if (code) selectDistrict(code, true);
       });
 
-      // 5-Year Scenarios
       const bedTraces = [];
       const visTraces = [];
       const scColors = { baseline: "#38bdf8", high_acuity_85_surge: "#ef4444", policy_private_expansion: "#10b981" };
       DATA.scenarios.forEach(sc => {
         const series = DATA.hk_trajectories[sc.scenario_id] || [];
+        const scName = t.scenarios[sc.scenario_id] || sc.label;
         bedTraces.push({
           x: series.map(s => s.year),
           y: series.map(s => s.rche_bed_deficit),
-          name: sc.label,
+          name: scName,
           mode: "lines+markers",
           line: { width: 3, color: scColors[sc.scenario_id] }
         });
         visTraces.push({
           x: series.map(s => s.year),
           y: series.map(s => s.primary_care_gap_visits / 1e6),
-          name: sc.label,
+          name: scName,
           mode: "lines+markers",
           line: { width: 3, color: scColors[sc.scenario_id] }
         });
@@ -920,8 +1172,8 @@
         xaxis: { gridcolor: "#1e293b", dtick: 1 },
         yaxis: { gridcolor: "#1e293b" }
       };
-      Plotly.newPlot("traj-bed-chart", bedTraces, { ...baseLayout, yaxis: { ...baseLayout.yaxis, title: "Beds" } }, { responsive: true, displayModeBar: false });
-      Plotly.newPlot("traj-visit-chart", visTraces, { ...baseLayout, yaxis: { ...baseLayout.yaxis, title: "Million Visits" } }, { responsive: true, displayModeBar: false });
+      Plotly.newPlot("traj-bed-chart", bedTraces, { ...baseLayout, yaxis: { ...baseLayout.yaxis, title: t.axisBeds } }, { responsive: true, displayModeBar: false });
+      Plotly.newPlot("traj-visit-chart", visTraces, { ...baseLayout, yaxis: { ...baseLayout.yaxis, title: t.axisVis } }, { responsive: true, displayModeBar: false });
     }
 
     function sortRows(arr, sortCfg) {
@@ -945,21 +1197,22 @@
     }
 
     function renderTables(rows, tpus) {
+      const t = tx();
       const dq = state.distSearch.trim().toLowerCase();
       const dFiltered = sortRows(
-        rows.filter(r => !dq || r.district_name.toLowerCase().includes(dq) || r.ha_cluster.toLowerCase().includes(dq)),
+        rows.filter(r => !dq || r.district_name.toLowerCase().includes(dq) || (r.district_name_zh || "").includes(dq) || r.ha_cluster.toLowerCase().includes(dq)),
         state.distSort
       );
       document.getElementById("district-tbody").innerHTML = dFiltered.map(r => `
         <tr data-code="${r.district_code}" class="${r.district_code === state.selectedDistrict ? 'selected-row' : ''}">
           <td><strong>#${r.gap_rank}</strong></td>
-          <td>${r.district_name}</td>
+          <td>${distLabel(r)}</td>
           <td>${r.ha_cluster}</td>
           <td><strong>${r.demand_gap_index.toFixed(1)}</strong></td>
           <td>${r.elderly_share_pct.toFixed(1)}%</td>
           <td>${r.quota_utilization_pct.toFixed(1)}%</td>
           <td>${fmtNum(r.rche_bed_deficit)}</td>
-          <td><span class="pill pill-${r.severity_tier}">${r.severity_tier}</span></td>
+          <td><span class="pill pill-${r.severity_tier}">${t.severity[r.severity_tier]}</span></td>
         </tr>
       `).join("");
       document.querySelectorAll("#district-tbody tr").forEach(tr => {
@@ -968,28 +1221,28 @@
       document.getElementById("export-dist-csv").onclick = () => downloadCsv(
         `hk_silver_districts_${state.scenario}_${state.year}.csv`,
         dFiltered,
-        ["gap_rank", "district_code", "district_name", "ha_cluster", "demand_gap_index", "elderly_share_pct", "quota_utilization_pct", "primary_care_gap_visits", "rche_bed_deficit", "severity_tier"]
+        ["gap_rank", "district_code", "district_name", "district_name_zh", "ha_cluster", "demand_gap_index", "elderly_share_pct", "quota_utilization_pct", "primary_care_gap_visits", "rche_bed_deficit", "severity_tier"]
       );
 
       const tq = state.tpuSearch.trim().toLowerCase();
       const tFiltered = sortRows(
-        tpus.filter(t => !tq || t.tpu_name.toLowerCase().includes(tq) || t.district_name.toLowerCase().includes(tq) || t.tpu_code.includes(tq)),
+        tpus.filter(x => !tq || x.tpu_name.toLowerCase().includes(tq) || x.district_name.toLowerCase().includes(tq) || distNameByCode(x.district_code).includes(tq) || x.tpu_code.includes(tq)),
         state.tpuSort
       );
       document.getElementById("tpu-table-heading").textContent = state.filterTpuBySelected
-        ? `Priority TPUs in ${state.selectedDistrict} (${tFiltered.length} units)`
-        : `Private Medical Group & Insurer View — Top TPUs (${tFiltered.length} shown)`;
+        ? t.tpuTblFiltered(distNameByCode(state.selectedDistrict), tFiltered.length)
+        : t.tpuTblAll(Math.min(25, tFiltered.length));
 
-      document.getElementById("tpu-tbody").innerHTML = tFiltered.slice(0, 25).map(t => `
-        <tr data-code="${t.district_code}">
-          <td><strong>#${t.site_priority_rank}</strong></td>
-          <td>${t.tpu_code} ${t.tpu_name}</td>
-          <td>${t.district_name}</td>
-          <td><strong>${t.site_opportunity_score.toFixed(1)}</strong></td>
-          <td>${t.insurer_network_pressure_score.toFixed(1)}</td>
-          <td>${t.e2sfca_composite_norm.toFixed(2)}</td>
-          <td>HK$${t.sim_rev.toFixed(1)}M</td>
-          <td>${t.sim_clinics.toFixed(2)}</td>
+      document.getElementById("tpu-tbody").innerHTML = tFiltered.slice(0, 25).map(x => `
+        <tr data-code="${x.district_code}">
+          <td><strong>#${x.site_priority_rank}</strong></td>
+          <td>${x.tpu_code} ${x.tpu_name}</td>
+          <td>${distNameByCode(x.district_code)}</td>
+          <td><strong>${x.site_opportunity_score.toFixed(1)}</strong></td>
+          <td>${x.insurer_network_pressure_score.toFixed(1)}</td>
+          <td>${x.e2sfca_composite_norm.toFixed(2)}</td>
+          <td>HK$${x.sim_rev.toFixed(1)}M</td>
+          <td>${x.sim_clinics.toFixed(2)}</td>
         </tr>
       `).join("");
       document.querySelectorAll("#tpu-tbody tr").forEach(tr => {
@@ -1014,6 +1267,8 @@
     }
 
     // Event bindings
+    document.getElementById("lang-en").addEventListener("click", () => setLanguage("en"));
+    document.getElementById("lang-zh").addEventListener("click", () => setLanguage("zh_HK"));
     document.getElementById("year-slider").addEventListener("input", e => { state.year = Number(e.target.value); renderAll(); });
     document.getElementById("fee-slider").addEventListener("input", e => { state.fee = Number(e.target.value); renderAll(); });
     document.getElementById("cap-slider").addEventListener("input", e => { state.capacity = Number(e.target.value); renderAll(); });
@@ -1048,21 +1303,13 @@
       });
     });
 
+    document.documentElement.lang = state.lang === "zh_HK" ? "zh-Hant-HK" : "en";
+    applyStaticLabels();
     initMap();
     fetch("data/latest.json")
       .then(r => r.json())
       .then(json => {
         DATA = json;
-        const clusters = [...new Set(json.districts.map(d => d.ha_cluster))].sort();
-        const cSel = document.getElementById("cluster-select");
-        clusters.forEach(c => {
-          const opt = document.createElement("option");
-          opt.value = c;
-          opt.textContent = c;
-          cSel.appendChild(opt);
-        });
-        document.getElementById("meta-badge").textContent =
-          `Updated ${json.generated_at_utc.slice(0, 10)} · 18 Districts · ${json.tpus.length} TPUs`;
         renderAll();
       })
       .catch(err => {
